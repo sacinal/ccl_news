@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T00:12:02-05:00",
+ "updated": "2026-11-29T00:20:39-05:00",
  "window_note": "每日自动更新 · 保留近一年",
  "items": [
   {
@@ -519,21 +519,6 @@
    "tags": [
     "CDS",
     "移民话语"
-   ],
-   "added": "2026-11-18"
-  },
-  {
-   "date": "2025-11-28",
-   "authors": "Zhang et al.",
-   "title": "From conflict to consensus: Cognitive remodeling via proximization strategies in mediation discourse—An STA triadic analysis of 10 TV mediation episodes",
-   "venue": "Discourse & Communication",
-   "url": "https://doi.org/10.1177/17504813251394185",
-   "cat": "cda",
-   "core": true,
-   "tags": [
-    "近化理论",
-    "调解话语",
-    "STA"
    ],
    "added": "2026-11-18"
   },
@@ -10524,20 +10509,6 @@
    ]
   },
   {
-   "date": "2025-11-28",
-   "added": "2026-11-25",
-   "title": "Anglicisms as Linguistic Markers of Multiculturality in Modern Military Media Discourse",
-   "authors": "Shulska et al.",
-   "venue": "Journal of Cultural Analysis and Social Change",
-   "url": "https://doi.org/10.64753/jcasc.v10i3.2450",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "战争冲突",
-    "媒体话语"
-   ]
-  },
-  {
    "date": "2026-02-17",
    "added": "2026-11-25",
    "title": "Force-dynamics and the pragmatics of counter proximisation in Iranian media discourse",
@@ -12500,20 +12471,6 @@
    ]
   },
   {
-   "date": "2025-11-28",
-   "added": "2026-11-25",
-   "title": "Translanguaging ideology? Scholars’ and practitioners’ discourses in a foreign-language education context",
-   "authors": "Tode et al.",
-   "venue": "Educational Linguistics",
-   "url": "https://doi.org/10.1515/eduling-2025-0008",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "意识形态",
-    "教育"
-   ]
-  },
-  {
    "date": "2025-12-23",
    "added": "2026-11-25",
    "title": "A CRITICAL DISCOURSE ANALYSIS OF PRESIDENT BOLA AHMED TINUBU'S INAUGURAL SPEECH",
@@ -13914,19 +13871,6 @@
    "core": false,
    "tags": [
     "极化"
-   ]
-  },
-  {
-   "date": "2025-11-28",
-   "added": "2026-11-25",
-   "title": "The Technofix Illusion. A Discourse Analysis of Norway’s Welfare Technology Policy and the Transformation of Eldercare",
-   "authors": "Ziglioli",
-   "venue": "Nordisk välfärdsforskning | Nordic Welfare Research",
-   "url": "https://doi.org/10.18261/nwr.11.1.1",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "政策话语"
    ]
   },
   {
@@ -49503,20 +49447,6 @@
    ]
   },
   {
-   "date": "2025-11-28",
-   "added": "2026-11-25",
-   "title": "Monosyllabic focus verbs disrupt reading fluency in Mandarin: evidence from eye-tracking",
-   "authors": "Zhang",
-   "venue": "Frontiers in Language Sciences",
-   "url": "https://doi.org/10.3389/flang.2025.1668351",
-   "cat": "exp",
-   "core": false,
-   "tags": [
-    "眼动",
-    "阅读"
-   ]
-  },
-  {
    "date": "2026-07-29",
    "added": "2026-11-25",
    "title": "DysGraphNet: A Multimodal Architecture CombiningHandwriting Imagery and Eye-Tracking Time-Seriesfor Dyslexia Detection",
@@ -49945,20 +49875,6 @@
     "眼动",
     "翻译口译",
     "句子加工"
-   ]
-  },
-  {
-   "date": "2025-11-28",
-   "added": "2026-11-25",
-   "title": "Reading Goals and Executive Functions in Adolescents: Three Eye-Tracking Studies on Typical Development and Neurodevelopmental Disorders",
-   "authors": "Rivero-Contreras et al.",
-   "venue": "PsyArXiv preprint",
-   "url": "https://doi.org/10.31234/osf.io/y5t8f_v1",
-   "cat": "exp",
-   "core": false,
-   "tags": [
-    "眼动",
-    "阅读"
    ]
   },
   {
@@ -54170,19 +54086,6 @@
    ]
   },
   {
-   "date": "2025-11-28",
-   "added": "2026-11-25",
-   "title": "Visual support in easy language: The impact of images on comprehension, perceived difficulty and eye movements",
-   "authors": "González-Sordé et al.",
-   "venue": "Language and Cognition",
-   "url": "https://doi.org/10.1017/langcog.2025.10042",
-   "cat": "exp",
-   "core": false,
-   "tags": [
-    "眼动"
-   ]
-  },
-  {
    "date": "2025-12-28",
    "added": "2026-11-25",
    "title": "Frontal theta synchronization facilitates the updating of statistical regularities, evidenced by predictive eye movements",
@@ -57705,6 +57608,182 @@
     "战争建构",
     "非虚构叙事",
     "翻译"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-29",
+   "title": "AI-Generated Metaphors: Literary Meaning and Reader Evaluation",
+   "authors": "Roozafzai",
+   "venue": "Dialogica",
+   "url": "https://doi.org/10.5709/dialogica-02.s2.2026-04",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "AI生成隐喻",
+    "读者评价",
+    "文学"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-29",
+   "title": "Construction of the People's Identity in Protest Posters Against the Revision of the TNI Bill: A Critical Discourse Analysis by Van Dijk",
+   "authors": "Mosfirodinillah et al.",
+   "venue": "Juwara: Jurnal Wawasan dan Aksara",
+   "url": "https://doi.org/10.58740/juwara.v6i2.799",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "抗议海报",
+    "身份建构",
+    "van Dijk"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-29",
+   "title": "Cultural Values and Religiosity in the English Textbook “Rise Up” at SDII Lukman Al Hakim Batam: A Multimodal Discourse Analysis",
+   "authors": "Bintari et al.",
+   "venue": "Jurnal Ragam Pengabdian",
+   "url": "https://doi.org/10.62710/cy2p7h10",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态话语",
+    "教材",
+    "宗教价值"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-29",
+   "title": "Digital Feminist Counter-Discourse: A Feminist Critical Discourse Study of Translingual Gender Activism in South Asia",
+   "authors": "Mahmud",
+   "venue": "Pakistan Social Sciences Review",
+   "url": "https://doi.org/10.35484/pssr.2026(10-vi)03",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "女性主义CDS",
+    "反话语",
+    "跨语言"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "added": "2026-11-29",
+   "title": "Exploring social communicative behaviour through cultural discourse for civic engagement and participatory governance",
+   "authors": "Sari",
+   "venue": "International Communication Gazette",
+   "url": "https://doi.org/10.1177/17480485261505609",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "文化话语",
+    "公民参与"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "added": "2026-11-29",
+   "title": "Framing Analysis of DPRD Inquiry Rights Coverage Against East Kalimantan Provincial Government in Online Media Arusbawah.co and Kaltimtoday.co",
+   "authors": "Sucipta et al.",
+   "venue": "Advances in Social Science, Education and Humanities Research (Atlantis Press)",
+   "url": "https://doi.org/10.2991/978-94-6239-857-3_4",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻框架",
+    "网络媒体",
+    "地方政治"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "added": "2026-11-29",
+   "title": "From Thought to Threat: Examining CSA Fantasy Expression in Incel Online Discourse",
+   "authors": "Veldhuizen Ochodnicanova et al.",
+   "venue": "Journal of Child Sexual Abuse",
+   "url": "https://doi.org/10.1080/10538712.2026.2766858",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "网络话语",
+    "非自愿独身者"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "added": "2026-11-29",
+   "title": "Guns Versus Butter: A Critical Discourse Analysis of US Foreign Military Aid and Domestic Inflation",
+   "authors": "Matrood",
+   "venue": "Journal of Frontiers in Multidisciplinary Research",
+   "url": "https://doi.org/10.54660/.jfmr.2026.7.2.461-466",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "军援",
+    "通胀"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "added": "2026-11-29",
+   "title": "Politicizing Korean Pop Culture: Hallyu as a Policymaking Metaphorical Tool",
+   "authors": "Lee",
+   "venue": "An Alternative Globalization (Brill)",
+   "url": "https://doi.org/10.1163/9789004754263-015",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "韩流",
+    "政策隐喻"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-29",
+   "title": "Subversive Political Humor And Ideological Critique As Discursive Practices In Philippine Comedians’ Media Commentaries: A Critical Discourse Analysis",
+   "authors": "Golo et al.",
+   "venue": "Sapientia Filipina Review of Education and Multidisciplinary Studies",
+   "url": "https://doi.org/10.68354/744591",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政治幽默",
+    "意识形态批判",
+    "CDA"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "added": "2026-11-29",
+   "title": "The Discourse of Return Migration",
+   "authors": "Moyo et al.",
+   "venue": "Contractualisation, Humanitarian Fatigue and the End of Solidarity (Routledge)",
+   "url": "https://doi.org/10.4324/9781003750314-1",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "回返移民",
+    "话语建构"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "title": "The Dynamic Construction of Multimodal Text-Worlds and Metaphor in Audio-visual Narratives: Developing the MTWM Framework through Maleficent: Mistress of Evil",
+   "authors": "—",
+   "venue": "Journal of the Faculty of Arts, Fayoum University",
+   "url": "https://doi.org/10.21608/jfafu.2026.544664.2702",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "文本世界",
+    "多模态隐喻",
+    "电影"
    ]
   }
  ]
