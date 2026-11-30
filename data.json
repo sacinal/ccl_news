@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:20:39-05:00",
+ "updated": "2026-11-30T00:12:52-05:00",
  "window_note": "每日自动更新 · 保留近一年",
  "items": [
   {
@@ -948,20 +948,6 @@
    "tags": [
     "语法政治",
     "混合方法"
-   ],
-   "added": "2026-11-18"
-  },
-  {
-   "date": "2025-11-29",
-   "authors": "Kumar et al.",
-   "title": "Media mediation and discourse construal of Naxalism in India",
-   "venue": "Discover Global Society",
-   "url": "https://doi.org/10.1007/s44282-025-00293-3",
-   "cat": "cda",
-   "core": false,
-   "tags": [
-    "话语识解",
-    "媒体"
    ],
    "added": "2026-11-18"
   },
@@ -11452,21 +11438,6 @@
    ]
   },
   {
-   "date": "2025-11-29",
-   "added": "2026-11-25",
-   "title": "Media discourse evolution in climate change coverage: A corpus-assisted analysis",
-   "authors": "Liu et al.",
-   "venue": "Environmental Development",
-   "url": "https://doi.org/10.1016/j.envdev.2025.101399",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "语料库",
-    "气候环境",
-    "媒体话语"
-   ]
-  },
-  {
    "date": "2026-02-02",
    "added": "2026-11-25",
    "title": "Misuse of Dakwah as Religious Tyranny in the Film Bidaah: A Critical Discourse Analysis",
@@ -14272,20 +14243,6 @@
    "tags": [
     "语料库",
     "社交媒体"
-   ]
-  },
-  {
-   "date": "2025-11-29",
-   "added": "2026-11-25",
-   "title": "REFRAMING MULTILINGUALISM IN A GLOBALIZED WORLD: TRANSLANGUAGING,LINGUISTIC INEQUALITY,AND POLICY DISCOURSES IN SOUTH ASIA",
-   "authors": "Areeba Nadeem et al.",
-   "venue": "Qualitative Research Journal for Social Studies",
-   "url": "https://doi.org/10.63878/qrjs585",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "框架",
-    "政策话语"
    ]
   },
   {
@@ -54071,21 +54028,6 @@
    ]
   },
   {
-   "date": "2025-11-29",
-   "added": "2026-11-25",
-   "title": "Aging and semantic transparency effects in Chinese reading: evidence from eye movements",
-   "authors": "Cao et al.",
-   "venue": "BMC Psychology",
-   "url": "https://doi.org/10.1186/s40359-025-03687-9",
-   "cat": "exp",
-   "core": false,
-   "tags": [
-    "眼动",
-    "汉语",
-    "阅读"
-   ]
-  },
-  {
    "date": "2025-12-28",
    "added": "2026-11-25",
    "title": "Frontal theta synchronization facilitates the updating of statistical regularities, evidenced by predictive eye movements",
@@ -57784,6 +57726,273 @@
     "文本世界",
     "多模态隐喻",
     "电影"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-11-30",
+   "title": "Reconstruction and Renaissance of Northeast China: A Multimodal Metaphor Analysis of New Media on Harbin",
+   "authors": "Li et al.",
+   "venue": "Asia Pacific Humanities",
+   "url": "https://doi.org/10.66093/aph.2025.004",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态隐喻",
+    "新媒体",
+    "城市形象"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-11-30",
+   "title": "Fields and Social Networks: Comparable Metaphors of Social Space?",
+   "authors": "Kirschbaum",
+   "venue": "Biblioteca Telles report",
+   "url": "https://doi.org/10.11132/bib.dzhs6372",
+   "cat": "theory",
+   "core": false,
+   "tags": [
+    "社会空间隐喻",
+    "社会学理论"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-30",
+   "title": "Representing Ideology in Midway (2019) Movie Posters: A Semiotic and Visual Grammar Analysis",
+   "authors": "Paulus et al.",
+   "venue": "Journal of Linguistics, Culture and Communication",
+   "url": "https://doi.org/10.61320/jolcc.v4i2.417-447",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "电影海报",
+    "视觉语法",
+    "意识形态"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-30",
+   "title": "Linguistic politics and totalitarian ideology: linguistic control in George Orwell’s 1984",
+   "authors": "Nazki",
+   "venue": "Journal of Language and Linguistics in Society",
+   "url": "https://doi.org/10.55529/jlls.61.66.76",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "意识形态",
+    "语言控制",
+    "文学"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-11-30",
+   "title": "A Socio-Cognitive Linguistic Analysis of Political Condolence Discourse: A Case Study of the American Condolences on the 28 January 2024 Attack in Northeastern Jordan",
+   "authors": "Khalil",
+   "venue": "Transcultural Journal of Humanities and Social Sciences",
+   "url": "https://doi.org/10.21608/tjhss.2026.528790.1422",
+   "cat": "cda",
+   "core": false,
+   "tags": [
+    "社会认知",
+    "政治唁电",
+    "话语"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-11-30",
+   "title": "Constructing Urban Identity: A Comparative Critical Discourse Analysis of Kazakh and Western Urban Prose",
+   "authors": "Aktanova et al.",
+   "venue": "World Journal of English Language",
+   "url": "https://doi.org/10.5430/wjel.v17n1p637",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "身份建构",
+    "城市"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "added": "2026-11-30",
+   "title": "Framing Nature Through Human Benefits: A Perspective on the Effects of Anthropocentric Framing",
+   "authors": "Kitsuki",
+   "venue": "Journal of Sustainability",
+   "url": "https://doi.org/10.55845/2w8k8460",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "框架效应",
+    "人类中心框架",
+    "环境"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "added": "2026-11-30",
+   "title": "Global Media Framing of Israel-Palestine During Board of Peace Establishment",
+   "authors": "Cahya Pratama et al.",
+   "venue": "Jurnal Hubungan Internasional",
+   "url": "https://doi.org/10.20473/jhi.v19i2.90216",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体框架",
+    "巴以冲突",
+    "新闻"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-11-30",
+   "title": "Redenomination, Power, and Legitimacy: A Political Discourse Analysis of Indonesian Currency Reform",
+   "authors": "Rahmat et al.",
+   "venue": "Indonesian Journal of Political Studies (IJPS)",
+   "url": "https://doi.org/10.15642/ijps.2026.6.1.105-124",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政治话语",
+    "合法化",
+    "权力"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "added": "2026-11-30",
+   "title": "The Discourse on Indirect Regional Head Elections in Indonesia: A Cartel Party Perspective",
+   "authors": "Syahid",
+   "venue": "DISCOURSE: Indonesian Journal of Social Studies and Education",
+   "url": "https://doi.org/10.69875/djosse.v4i1.575",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政治话语",
+    "选举"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-11-30",
+   "title": "Owning the Crisis Narrative: A Scoping Review of Media Ownership, Editorial Framing, and Democratic Accountability in the Global South",
+   "authors": "Alim et al.",
+   "venue": "Jurnal Politique",
+   "url": "https://doi.org/10.15642/politique.2026.6.2.231-266",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体框架",
+    "综述",
+    "媒体所有权"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-30",
+   "title": "Transformer models characterise affective dynamics in English twitter discourse during the FIFA World Cup",
+   "authors": "Huang et al.",
+   "venue": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-026-82121-5",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "Transformer",
+    "社交媒体",
+    "情感"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-30",
+   "title": "From Policy To Public Discourse: Media Visibility And Representation Of Gender Equality, Women’S Protection",
+   "authors": "Saeed",
+   "venue": "JOURNAL OF SOCIAL RESEARCH DEVELOPMENT",
+   "url": "https://doi.org/10.59075/jsrd.v3i2.692",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体表征",
+    "性别平等"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-30",
+   "title": "Media Discourse and Competitive Values: Axiological Transformations and Linguocognitive Mechanisms in The Contemporary Information Environment",
+   "authors": "Bakhtiyarovna",
+   "venue": "American Journal of Philological Sciences",
+   "url": "https://doi.org/10.37547/ajps/volume06issue11-06",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体话语",
+    "价值观",
+    "语言认知"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "added": "2026-11-30",
+   "title": "“Weapons” of the “Hybrid War”: Treatment of Irregular Migration in the Latvian Discourse of National Security",
+   "authors": "Griķe et al.",
+   "venue": "Letonica",
+   "url": "https://doi.org/10.35539/ltnc.2026.0063.07",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "移民",
+    "安全化",
+    "混合战争"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "added": "2026-11-30",
+   "title": "Nutrition In The Heritage Story: A Multimodal Critical Discourse Analysis Of Traditional Food Brand Corporate Storytelling On Social Media In Indonesia",
+   "authors": "Ottman et al.",
+   "venue": "Bhandar",
+   "url": "https://doi.org/10.51817/bhandar.v3i2.2644",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态CDA",
+    "品牌叙事",
+    "社交媒体"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "added": "2026-11-30",
+   "title": "Toward the Union of Generative Grammar, Cognitive Linguistics, and Emergentism in Biolinguistics",
+   "authors": "—",
+   "venue": "Toward the Union of Generative Grammar, Cognitive Linguistics, and Emergentism in Biolinguistics (Peter Lang)",
+   "url": "https://doi.org/10.3726/b24175",
+   "cat": "theory",
+   "core": false,
+   "tags": [
+    "认知语言学",
+    "生成语法",
+    "生物语言学"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "added": "2026-11-30",
+   "title": "Unpacking the politics of responsibility: a discursive critique of the normative assumptions embedded in Education for Sustainable Development",
+   "authors": "Atack et al.",
+   "venue": "Environmental Education Research",
+   "url": "https://doi.org/10.1080/13504622.2026.2765404",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "话语批评",
+    "可持续发展教育",
+    "责任"
    ]
   }
  ]
