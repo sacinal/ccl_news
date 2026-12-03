@@ -1,7 +1,230 @@
 {
- "updated": "2026-12-02T00:20:54-05:00",
+ "updated": "2026-12-03T08:09:27-05:00",
  "window_note": "每日自动更新 · 保留近一年",
  "items": [
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-03",
+   "title": "BEYOND THE LINGUISTIC MODEL: MUSIC, METAPHOR, AND INTERSEMIOTICITY",
+   "authors": "Brazioli",
+   "venue": "Muzica Academica - scientific journal",
+   "url": "https://doi.org/10.61215/ma.2026.vol.3.iss.1.06",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "音乐隐喻",
+    "跨符号性"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-03",
+   "title": "Interaction of Qur’anic Metaphors and Modern Cognition: A Conceptual Metaphor Theory Approach",
+   "authors": "Saefudin",
+   "venue": "Nawasena: Interdisciplinary Journal of Islamic Studies",
+   "url": "https://doi.org/10.67245/nawasena.v1i1.8",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "概念隐喻",
+    "宗教文本"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-03",
+   "title": "Conceptual Metaphors in the Metadiscourse of Metaphor Research Abstracts: A Corpus-Based Study of Two Leading Journals",
+   "authors": "Cui & Zhou",
+   "venue": "Journal of Literature and Art Studies",
+   "url": "https://doi.org/10.17265/2159-5836/2026.11.008",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "概念隐喻",
+    "学术元话语",
+    "语料库"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-03",
+   "title": "CONCEPTUAL METAPHOR TRANSLATION IN POLITICAL ALLEGORY: A LINGUOCOGNITIVE ANALYSIS OF GEORGE ORWELL’S ANIMAL FARM IN UZBEK",
+   "authors": "Mukhtorova Fazliddin kizi",
+   "venue": "Litterae Novae: Journal of Contemporary Literary Research",
+   "url": "https://doi.org/10.70413/ln-v01-i02-a12454",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "概念隐喻",
+    "政治寓言",
+    "翻译"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-03",
+   "title": "Framing the Hire: The Discursive Legitimation of Transgressive Behavior in College Sport Coaching",
+   "authors": "Keaton et al.",
+   "venue": "Journal of Sport Management",
+   "url": "https://doi.org/10.1123/jsm.2025-0238",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "话语合法化",
+    "体育组织",
+    "教练聘任"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-03",
+   "title": "Victims or villains? Media framing of the 2023 Israel–Hamas war in Bangladesh",
+   "authors": "Mursalin et al.",
+   "venue": "Media, War & Conflict",
+   "url": "https://doi.org/10.1177/17506352261506850",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻框架",
+    "冲突报道",
+    "孟加拉国"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-03",
+   "title": "Uncertain loyalty in authoritarian media: Elite conflict and framing during Kazakhstan’s Qandy Qantar protests",
+   "authors": "Ibadildin et al.",
+   "venue": "Media, War & Conflict",
+   "url": "https://doi.org/10.1177/17506352261506846",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体框架",
+    "抗议报道",
+    "哈萨克斯坦"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-03",
+   "title": "Framing Operation Dudula: A Discourse Analysis of Anti-Immigrant Narratives in the Daily Maverick’s 2023 Coverage",
+   "authors": "Khwebulana",
+   "venue": "OIDA International Journal of Sustainable Development",
+   "url": "https://doi.org/10.64211/oidaijsd191211",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "移民话语",
+    "媒体框架",
+    "南非"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-03",
+   "title": "Multimodal metaphor recognition method integrating visual-language alignment and neural semantic representation: semantic consistency evaluation for AIGC short-video advertising",
+   "authors": "Chen",
+   "venue": "CIDT 2026（SPIE 会议论文）",
+   "url": "https://doi.org/10.1117/12.3135459",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态隐喻",
+    "短视频广告",
+    "计算识别"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-03",
+   "title": "A controlled evaluation of large language models for metaphor-specific affect identification",
+   "authors": "He",
+   "venue": "CIDT 2026（SPIE 会议论文）",
+   "url": "https://doi.org/10.1117/12.3134476",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "大语言模型",
+    "隐喻",
+    "情感识别"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-03",
+   "title": "Framing the Canada–India Diplomatic Row",
+   "authors": "Inukonda",
+   "venue": "Narrative Conflicts in Indian Media",
+   "url": "https://doi.org/10.4324/9781003661382-6",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "国际新闻",
+    "媒体框架",
+    "外交争端"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-03",
+   "title": "The Moral, the Nativist, and the Spiritual : Framing Călin Georgescu’s Populist Propaganda in Romania’s 2024 Election",
+   "authors": "Negrea‑Busuioc & Toader",
+   "venue": "Zeszyty Prasoznawcze",
+   "url": "https://doi.org/10.4467/22996362pz.26.014.23450",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "民粹主义",
+    "政治传播",
+    "罗马尼亚"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-03",
+   "title": "Framing hope in climate communication: lessons from Doughnut Economics and local action",
+   "authors": "Hall et al.",
+   "venue": "Critical Policy Studies",
+   "url": "https://doi.org/10.1080/19460171.2026.2771344",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "气候传播",
+    "希望框架",
+    "甜甜圈经济学"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-03",
+   "title": "News framing as legitimation of COVID-19 responses in Tanzania",
+   "authors": "Kahamba et al.",
+   "venue": "Rearticulating Citizenship Amidst the COVID-19 Pandemic",
+   "url": "https://doi.org/10.4324/9781003729006-3",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体框架",
+    "合法化",
+    "坦桑尼亚"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-03",
+   "title": "How student revision reshapes the conceptual framing of argumentative essays generated by ChatGPT",
+   "authors": "Jovic & Ćirović",
+   "venue": "Discover Artificial Intelligence",
+   "url": "https://doi.org/10.1007/s44163-026-02967-6",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "概念框架",
+    "学生改写",
+    "生成式人工智能"
+   ]
+  },
   {
    "date": "2026-12-01",
    "added": "2026-12-02",
