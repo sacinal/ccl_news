@@ -1,7 +1,397 @@
 {
- "updated": "2026-12-03T08:09:27-05:00",
+ "updated": "2026-12-05T09:59:08-05:00",
  "window_note": "每日自动更新 · 保留近一年",
  "items": [
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-05",
+   "title": "Language of Climate Change Communication: Discursive Framing, Conceptual Metaphors and Strategic Localisation in the Bamenda Highlands of Cameroon",
+   "authors": "Tume",
+   "venue": "Current Research on Geography, Earth Science and Environment Vol. 11",
+   "url": "https://doi.org/10.9734/bpi/crgese/v11/8353",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "气候传播",
+    "话语框架",
+    "本地化"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-05",
+   "title": "Constructing Imminent Threat: A Proximization Analysis of The New York Times’ Coverage of Iran’s Nuclear Program",
+   "authors": "Farah Hafedh Ibrahim",
+   "venue": "مجلة ساوة للدراسات الانسانية",
+   "url": "https://doi.org/10.83972/sjh.v1i5.508",
+   "cat": "cda",
+   "core": true,
+   "tags": [
+    "趋近化理论",
+    "新闻话语",
+    "威胁建构"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-05",
+   "title": "Expressions of Collective Action Framing on Facebook: Romanian Youth NGOs in Times of Uncertainty",
+   "authors": "COSTE",
+   "venue": "Journal of Media Research",
+   "url": "https://doi.org/10.24193/jmr.56.1",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "集体行动框架",
+    "青年组织",
+    "社交媒体"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-05",
+   "title": "Framing Human–Wildlife Conflict in Japan: A Longitudinal Analysis of National Newspaper Coverage, 2010–2024",
+   "authors": "Gu & Sakanashi",
+   "venue": "Integrative Conservation",
+   "url": "https://doi.org/10.1002/inc3.70099",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻话语",
+    "人兽冲突",
+    "日本"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-05",
+   "title": "How Is the Nation Imagined Through Aerospace? A Multimodal Metaphor Analysis of China’s National Space Image in Aerospace Advertising",
+   "authors": "Li & Ding",
+   "venue": "Sage Open",
+   "url": "https://doi.org/10.1177/21582440261513840",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "多模态隐喻",
+    "国家形象",
+    "航天广告"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-05",
+   "title": "Metaphor preferences in cancer communication: A cross-sectional survey of adults with a recent cancer diagnosis",
+   "authors": "Le et al.",
+   "venue": "Patient Education and Counseling",
+   "url": "https://doi.org/10.1016/j.pec.2026.110444",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "隐喻偏好",
+    "癌症传播",
+    "横断面调查"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-05",
+   "title": "16. Conceptual Metaphors in Indigenous Ecofeminist Discourse: Kenyan and Polish Women’s Linguistic Agenda in Environmental Narratives",
+   "authors": "Keru & Mazurkiewicz-Sokołowska",
+   "venue": "Fields of Linguistics – Aktuelle Fragestellungen und Herausforderungen",
+   "url": "https://doi.org/10.14220/9783737020527.221",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "概念隐喻",
+    "生态女性主义",
+    "环境叙事"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-05",
+   "title": "Metaphorical Framing of Artificial Intelligence in Institutional Leadership Discourse : A critical Discourse Analysis of MIT President Sally Kornbluth’s Address: “Generative AI: Shaping the Future” (November 28, 2023)",
+   "authors": "Najah Hadi Obaid AL-Juboori",
+   "venue": "مجلة ساوة للدراسات الانسانية",
+   "url": "https://doi.org/10.83972/sjh.v1i5a.933",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "批评隐喻分析",
+    "人工智能",
+    "机构话语"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-05",
+   "title": "Progressive politics, heteropessimism and the femosphere: British media framings of the ‘Gen Z gender divide’",
+   "authors": "Kay & Littler",
+   "venue": "European Journal of Cultural Studies",
+   "url": "https://doi.org/10.1177/13675494261497142",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体框架",
+    "性别话语",
+    "代际叙事"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-05",
+   "title": "Beyond The Headlines: Visual Framing of Pakistan’s 2022 Floods Across Global News Agencies",
+   "authors": "Aslam et al.",
+   "venue": "Visual Communication Quarterly",
+   "url": "https://doi.org/10.1080/15551393.2026.2708696",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "视觉框架",
+    "洪灾报道",
+    "新闻图片"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-05",
+   "title": "News Photography and the Framing of Sexual Violence",
+   "authors": "Santos & Garraio",
+   "venue": "Social Sciences",
+   "url": "https://doi.org/10.3390/socsci15120839",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "新闻摄影",
+    "媒体框架",
+    "性暴力报道"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-05",
+   "title": "“They Must Leave Our Culture Alone”: Cultural Traditions, Masculinities and the Legitimisation of Social Media Hate Speech Against Black Gay Men in South Africa",
+   "authors": "Maake & Mojela",
+   "venue": "Social Sciences",
+   "url": "https://doi.org/10.3390/socsci15120844",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "话语合法化",
+    "仇恨言论",
+    "南非"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-05",
+   "title": "Where Names Carry Metaphors: The Mythonym–Metaphor Interface in Fantasy Worldbuilding",
+   "authors": "Qosimov",
+   "venue": "ANCIENT LAND",
+   "url": "https://doi.org/10.36719/2706-6185/65/63-76",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "概念隐喻",
+    "文学命名",
+    "奇幻小说"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-05",
+   "title": "Conceptual Metaphors, Characteristics and Creative Inspirations from Charlotte Brontë’s ‘Caroline Vernon’",
+   "authors": "Harling",
+   "venue": "Brontë Studies",
+   "url": "https://doi.org/10.1080/14748932.2026.2703466",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "概念隐喻",
+    "文学分析",
+    "夏洛蒂·勃朗特"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "added": "2026-12-05",
+   "title": "A statistical analysis of Nigerian newspapers coverage and framing of mental health issues post-2023 Mental Health Act",
+   "authors": "Abdulrasheed et al.",
+   "venue": "Journal of Mental Health",
+   "url": "https://doi.org/10.1080/09638237.2026.2767226",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻框架",
+    "心理健康传播",
+    "尼日利亚"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-05",
+   "title": "No future? The discursive attack and defence of the humanities and social sciences in Chile",
+   "authors": "Palma Carvajal",
+   "venue": "Critical Social Policy",
+   "url": "https://doi.org/10.1177/02610183261509105",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政策话语",
+    "人文社科",
+    "智利"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-05",
+   "title": "Gender Representation in Artificial Intelligence News: A Framing Analysis of Indonesian Online News Media",
+   "authors": "Anggreni et al.",
+   "venue": "Jurnal Komunikasi Ikatan Sarjana Komunikasi Indonesia",
+   "url": "https://doi.org/10.25008/jkiski.v11i2.1517",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体框架",
+    "性别表征",
+    "人工智能"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-05",
+   "title": "Distributional Substance and Justificatory Framing: Testing Social Investment and Rights Frames on Child Poverty Policy Preferences in Japan",
+   "authors": "Tanaka",
+   "venue": "The British Journal of Sociology",
+   "url": "https://doi.org/10.1111/1468-4446.70199",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "政策框架",
+    "社会投资",
+    "公众偏好"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-05",
+   "title": "Cognitive Metaphor Mapping in Religious, Political, and Historical Texts",
+   "authors": "Gupta et al.",
+   "venue": "Translating Meaning, Metaphor, and Culture in a Digital World",
+   "url": "https://doi.org/10.4018/979-8-2600-1730-2.ch010",
+   "cat": "theory",
+   "core": false,
+   "tags": [
+    "认知隐喻",
+    "跨语类分析",
+    "政治与宗教文本"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-05",
+   "title": "Teaching Metaphor in Professional Wine Communication: An ESP Framework for Developing Metaphorical Competence",
+   "authors": "Creed",
+   "venue": "ESP Today",
+   "url": "https://doi.org/10.18485/esptoday.2027.15.1.1",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "隐喻能力",
+    "专门用途英语",
+    "葡萄酒话语"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-05",
+   "title": "Metaphor Reconstruction and Cultural Function Transmission in the English Translation of Shan Hai Jing",
+   "authors": "Yutian & Sukur",
+   "venue": "Translating Meaning, Metaphor, and Culture in a Digital World",
+   "url": "https://doi.org/10.4018/979-8-2600-1730-2.ch012",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "隐喻翻译",
+    "山海经",
+    "文化传递"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-05",
+   "title": "The discursive logics of existential threat in electoral politics: cases of Georgia, Hungary and Germany",
+   "authors": "Lomidze",
+   "venue": "Journal of Political Ideologies",
+   "url": "https://doi.org/10.1080/13569317.2026.2773465",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "威胁建构",
+    "选举话语",
+    "比较政治"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-05",
+   "title": "When do people echo? The public resonance of framing in environmental petitions, 2015-2024",
+   "authors": "Kim et al.",
+   "venue": "Social Science Research",
+   "url": "https://doi.org/10.1016/j.ssresearch.2026.103483",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架共鸣",
+    "环境传播",
+    "公众请愿"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-05",
+   "title": "Framing AI-Enabled Scams in Indian News Media: A Corpus-Assisted Discourse Analysis",
+   "authors": "Anil Kumar",
+   "venue": "Natural Resources for Human Health",
+   "url": "https://doi.org/10.52710/nrfhh.4564",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "语料库辅助话语分析",
+    "新闻框架",
+    "人工智能诈骗"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-05",
+   "title": "Populist Science and the Discursive Politics of ‘Make America Healthy Again’",
+   "authors": "MacKendrick",
+   "venue": "Public Understanding of Science",
+   "url": "https://doi.org/10.1177/09636625261503933",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "民粹主义",
+    "科学传播",
+    "公共健康话语"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "added": "2026-12-05",
+   "title": "Hybridizing populism: discursive adaptation of the Sweden Democrats in legacy media, 2009–2025",
+   "authors": "Holt",
+   "venue": "Journal of Political Ideologies",
+   "url": "https://doi.org/10.1080/13569317.2026.2769958",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "民粹主义",
+    "话语适应",
+    "瑞典媒体"
+   ]
+  },
   {
    "date": "2026-12-03",
    "added": "2026-12-03",
