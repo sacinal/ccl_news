@@ -1,7 +1,350 @@
 {
- "updated": "2026-12-05T09:59:08-05:00",
+ "updated": "2026-12-06T08:17:20-05:00",
  "window_note": "每日自动更新 · 保留近一年",
  "items": [
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-06",
+   "title": "Metaphor on the Menu",
+   "authors": "Yujie Cai, Sharmini Abdullah",
+   "venue": "Translating Meaning, Metaphor, and Culture in a Digital World [书章]",
+   "url": "https://doi.org/10.4018/979-8-2600-1730-2.ch001",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "饮食隐喻",
+    "跨文化翻译"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-06",
+   "title": "Unhoused by Language: Between Metaphor and Description in Jeff VanderMeer’s Annihilation",
+   "authors": "Paulina Ambroży",
+   "venue": "Polish Journal for American Studies",
+   "url": "https://doi.org/10.7311/pjas.20/2026.09",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "科幻小说",
+    "隐喻与描写",
+    "文学语言"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-06",
+   "title": "Whose India Travels? Metaphor, Evidence and Silenced Carriers in William Dalrymple's The Golden Road",
+   "authors": "Abin Geo Samuel",
+   "venue": "International Journal of English Language Research Studies (IJELRS)",
+   "url": "https://doi.org/10.63090/ijelrs/3049.1894.0045",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "历史叙事",
+    "隐喻",
+    "话语消隐"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-06",
+   "title": "A Study on Linguistic Archaeology and Historical Metaphor Shifts and Their Impact on Understanding Language Evolution and Cultural Change",
+   "authors": "Sanjeev Kumar, Pardeep Kumar",
+   "venue": "Translating Meaning, Metaphor, and Culture in a Digital World [书章]",
+   "url": "https://doi.org/10.4018/979-8-2600-1730-2.ch009",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "历时隐喻",
+    "语言演变",
+    "文化变迁"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-06",
+   "title": "Contestation Of Gender Ideology in Contemporary Japanese Women’s Fiction: A Critical Discourse Analysis",
+   "authors": "Yunita El Risman, Wening Udasmoro, Aprinus Salam",
+   "venue": "Lingua Cultura",
+   "url": "https://doi.org/10.21512/lc.v20i2.15424",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "性别意识形态",
+    "日本文学",
+    "批评话语分析"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-06",
+   "title": "AI nationalism and digital imperialism: A comparative critical discourse analysis of US, Chinese, and European AI policy discourse and its reception in Pakistan’s AI policy",
+   "authors": "Sajid Abbas, Dr. Sibtain Aslam, Muhammed Umer Farooq",
+   "venue": "Insights (Bhalwal) International Journal of Humanities, Management, and Social Sciences",
+   "url": "https://doi.org/10.68156/wxwk1507",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "人工智能政策",
+    "民族主义",
+    "政策话语"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-06",
+   "title": "Decoding the Machine Persona through a Critical Discourse Analysis of Stylistic Variation and Pragmatic Strategies in Gemini and Claude",
+   "authors": "Hairul Azhar Mohamad, Muhammad Haziq Abd Rashid, Muhammad Luthfi Mohaini, Arifuddin Abdullah, Venny Karolina, Urai Salam, Omar Ibrahim",
+   "venue": "International Journal of Research and Innovation in Social Science",
+   "url": "https://doi.org/10.47772/ijriss.2026.102100264",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "大语言模型",
+    "机器人格",
+    "语用策略"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-06",
+   "title": "Young, Black, and Apparently, Too Hip-Hop: A Critical Discourse Analysis of Black Sport Media Responses to the Pathologization of Mike Tomlin’s Blackness",
+   "authors": "Sayvon J. L. Foster, Joseph L. Herman, A. Lamont Williams",
+   "venue": "Communication & Sport",
+   "url": "https://doi.org/10.1177/21674795261515959",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "体育媒体",
+    "种族话语",
+    "批评话语分析"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-06",
+   "title": "Heteronormativity and Gender Inequality in Three ESP Textbooks in Thailand: Multimodal Discourse Analysis",
+   "authors": "Akkasit Kathapant, Kriangkrai Vathanalaoha",
+   "venue": "PASAA",
+   "url": "https://doi.org/10.66947/pasaa.v74i1.872",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态话语",
+    "英语教材",
+    "性别规范"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-06",
+   "title": "Multimodal Discourse Analysis of Femvertising as Marketing Strategy",
+   "authors": "Dr. Muhammad Hussain, Bushra Rehman",
+   "venue": "Scholar Insight Journal",
+   "url": "https://doi.org/10.68024/ynx21e34",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "女性赋权广告",
+    "多模态话语",
+    "营销"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-06",
+   "title": "Nativist Rhetoric Opposing the Fujisawa Mosque by Japanese Conservative Politicians: A Multimodal Discourse Analysis",
+   "authors": "Irwan",
+   "venue": "Japanology: The Journal of Japanese Studies",
+   "url": "https://doi.org/10.20473/jjs.v13i2.102502",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "排外修辞",
+    "多模态话语",
+    "日本政治"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-06",
+   "title": "Discourse frames and their temporal associations with media attention under technological uncertainty: evidence from bitcoin–quantum discourse",
+   "authors": "Hae Sun Jung, Haein Lee",
+   "venue": "Humanities and Social Sciences Communications",
+   "url": "https://doi.org/10.1057/s41599-026-09741-0",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "科技传播",
+    "话语框架",
+    "媒体关注"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-06",
+   "title": "Multimodal Humor in Poetry Illustrations",
+   "authors": "Stephen Salel",
+   "venue": "Before Modern Manga [书章]",
+   "url": "https://doi.org/10.4324/9781003691488-8",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "诗歌插图",
+    "多模态幽默",
+    "文学"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-06",
+   "title": "From Multimodal Children’s Literature to Critical Literacy: The Mediating Roles of Multimodal Meaning-Making and Critical Dialogic Engagement",
+   "authors": "Hasriani Hasriani, Andi Hasrianti, Eka Sartika",
+   "venue": "Research Square [预印本]",
+   "url": "https://doi.org/10.21203/rs.3.rs-11696692/v1",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态意义建构",
+    "儿童文学",
+    "批判性读写"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-06",
+   "title": "The figure as an embodied position-maker in discourse",
+   "authors": "Charlotta Seiler Brylla, Ingo H. Warnke",
+   "venue": "Pragmatics and Society",
+   "url": "https://doi.org/10.1075/ps.25106.sei",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "具身话语",
+    "话语定位",
+    "语用学"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-06",
+   "title": "Artificial intelligence in sports officiating: media framing, algorithmic authority and implications for sports journalism education",
+   "authors": "Yuliia Maslova, Artur Krasnopir",
+   "venue": "Pedagogy and Psychology of Sport",
+   "url": "https://doi.org/10.12775/pps.2027.33.78126",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "体育新闻",
+    "媒体框架",
+    "算法权威"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-06",
+   "title": "Beyond the Protest Paradigm: A Multi-2Method and Comparative Global South Framework for Media Framing of Indus River Protests in Sindh, 1991–2025",
+   "authors": "Ahmed Ali Memon, Dr. Ali Nawaz Soomro, Dr. Shahida Begum",
+   "venue": "Journal for Social Science Archives",
+   "url": "https://doi.org/10.59075/jssa.v4i1.730",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "抗议报道",
+    "媒体框架",
+    "全球南方"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "added": "2026-12-06",
+   "title": "Framing Campus Sexual Misconduct Policies: Experimental Effects on Compliance Intentions Among College Men",
+   "authors": "Kirstie Boyett",
+   "venue": "Journal of Interpersonal Violence",
+   "url": "https://doi.org/10.1177/08862605261500445",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "框架实验",
+    "合规意向",
+    "校园政策"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-06",
+   "title": "Framing Ecological Degradation: Environmental News in Indonesian Digital Journalism under Prabowo–Gibran Administration",
+   "authors": "Munadhil Abdul Muqsith, Rizky Ridho Pratomo, Gibraltar Arindra Putra",
+   "venue": "Research Square [预印本]",
+   "url": "https://doi.org/10.21203/rs.3.rs-11691168/v1",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "环境新闻",
+    "生态框架",
+    "印尼媒体"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-06",
+   "title": "Human-AI Translation of Figurative Language",
+   "authors": "Xakkulov Yunusjon, R. N. Ravikumar, Kishin Khajiboyev, S. Aarthi, Xasanov Raxmatulla Srajovich",
+   "venue": "Translating Meaning, Metaphor, and Culture in a Digital World [书章]",
+   "url": "https://doi.org/10.4018/979-8-2600-1730-2.ch008",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "人工智能翻译",
+    "比喻语言"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-06",
+   "title": "Human Translators and AI in Translating Figurative Language",
+   "authors": "Nazifah Hamidun, Nurul Naimah Rose, Aida Shakila Ishak, Afifah Hanani Yusuf, Sharmini Abdullah",
+   "venue": "Translating Meaning, Metaphor, and Culture in a Digital World [书章]",
+   "url": "https://doi.org/10.4018/979-8-2600-1730-2.ch007",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "人工智能翻译",
+    "比喻语言",
+    "译者比较"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "added": "2026-12-06",
+   "title": "Human vs. AI in Translating Figurative Language and Machine Translation",
+   "authors": "Lilik Herawati, Rahmah Purwahida",
+   "venue": "Translating Meaning, Metaphor, and Culture in a Digital World [书章]",
+   "url": "https://doi.org/10.4018/979-8-2600-1730-2.ch004",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "机器翻译",
+    "比喻语言",
+    "人机比较"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "added": "2026-12-06",
+   "title": "Legitimacy in the making: internal discursive processes and strategic activity legitimation in public organizations",
+   "authors": "Laura Porta, Michela Arnaboldi",
+   "venue": "Public Management Review",
+   "url": "https://doi.org/10.1080/14719037.2026.2772903",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "话语正当化",
+    "公共组织",
+    "战略活动"
+   ]
+  },
   {
    "date": "2026-12-04",
    "added": "2026-12-05",
