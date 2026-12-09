@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:13:18-05:00",
+ "updated": "2026-12-09T00:12:19-05:00",
  "window_note": "每日自动更新 · 保留近一年",
  "items": [
   {
@@ -13076,21 +13076,6 @@
    ]
   },
   {
-   "date": "2025-12-08",
-   "added": "2026-11-25",
-   "title": "Language and Symbols in Indonesian Political Hate Speech: A Critical Discourse Analysis",
-   "authors": "Tarigan",
-   "venue": "Journal of Linguistics, Culture and Communication",
-   "url": "https://doi.org/10.61320/jolcc.v3i2.321-343",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "演讲",
-    "政治话语"
-   ]
-  },
-  {
    "date": "2026-03-10",
    "added": "2026-11-25",
    "title": "Civilian suffering: A corpus-assisted discourse analysis of Al Jazeera’s reporting Penderitaan Warga Sipil: Analisis Wacana Berbasis Korpus atas Laporan Al Jazeera",
@@ -14135,21 +14120,6 @@
     "CDA",
     "性别",
     "媒体话语"
-   ]
-  },
-  {
-   "date": "2025-12-08",
-   "added": "2026-11-25",
-   "title": "Polarization and Politicization in Media Discourse: Comparing Climate Change Narratives in Italy and the U.S.",
-   "authors": "De Luca et al.",
-   "venue": "Social Sciences",
-   "url": "https://doi.org/10.3390/socsci14120702",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "气候环境",
-    "媒体话语",
-    "政治话语"
    ]
   },
   {
@@ -15355,19 +15325,6 @@
    ]
   },
   {
-   "date": "2025-12-08",
-   "added": "2026-11-25",
-   "title": "CRITICAL DISCOURSE ANALYSIS AND SYSTEMIC FUNCTIONAL LINGUISTICS IN EMPIRICAL RESEARCH: A SYSTEMATIC LITERATURE REVIEW",
-   "authors": "Alameda-Hernández et al.",
-   "venue": "English Studies at NBU",
-   "url": "https://doi.org/10.33919/esnbu.25.2.6",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA"
-   ]
-  },
-  {
    "date": "2025-12-12",
    "added": "2026-11-25",
    "title": "A Discursive Turn in Journalism Studies? A Systematic Review of Discourse Analysis in Leading Journalism Journals",
@@ -16514,20 +16471,6 @@
    ]
   },
   {
-   "date": "2025-12-08",
-   "added": "2026-11-25",
-   "title": "‘Motives unknown’: A critical discourse analysis of the Bondi attack – terrorism, mental health or misogyny?",
-   "authors": "Mulvogue et al.",
-   "venue": "Psychology of Women and Equalities Section Review",
-   "url": "https://doi.org/10.53841/bpspowe.2025.8.2.6",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "性别"
-   ]
-  },
-  {
    "date": "2026-02-28",
    "added": "2026-11-25",
    "title": "EXPLOITATION OF WOMEN IN A THOUSAND SPLENDID SUNS (NOVEL) BY KHALED HOSSEINI: FEMINIST DISCOURSE ANALYSIS",
@@ -16738,21 +16681,6 @@
    "core": false,
    "tags": [
     "政治话语"
-   ]
-  },
-  {
-   "date": "2025-12-08",
-   "added": "2026-11-25",
-   "title": "How Accreditation Policies Can Contribute to Improving the Quality of Education: A Critical Discourse Analysis",
-   "authors": "Wahyuni et al.",
-   "venue": "KnE Social Sciences",
-   "url": "https://doi.org/10.18502/kss.v10i30.20339",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "政策话语",
-    "教育"
    ]
   },
   {
@@ -17292,19 +17220,6 @@
    "core": false,
    "tags": [
     "性别"
-   ]
-  },
-  {
-   "date": "2025-12-08",
-   "added": "2026-11-25",
-   "title": "The Joint Research Centre of the EU Commission: An Ideological Dispositif for Whom? A Critical and Positive Discourse Analysis",
-   "authors": "Conoscenti",
-   "venue": "De Europa",
-   "url": "https://doi.org/10.13135/2611-853x/13015",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "意识形态"
    ]
   },
   {
@@ -55081,21 +54996,6 @@
    ]
   },
   {
-   "date": "2025-12-08",
-   "added": "2026-11-25",
-   "title": "Eye movements when reading Arabic numbers in sentences",
-   "authors": "de Chambrier et al.",
-   "venue": "Acta Psychologica",
-   "url": "https://doi.org/10.1016/j.actpsy.2025.106062",
-   "cat": "exp",
-   "core": false,
-   "tags": [
-    "眼动",
-    "句子加工",
-    "阅读"
-   ]
-  },
-  {
    "date": "2026-04-16",
    "added": "2026-11-25",
    "title": "Eye Movements Reflect Listening Effort and Visualizable Speech",
@@ -55107,20 +55007,6 @@
    "tags": [
     "眼动",
     "口语"
-   ]
-  },
-  {
-   "date": "2025-12-08",
-   "added": "2026-11-25",
-   "title": "Eye movements are guided by morphological complexity in traditional Mongolian reading",
-   "authors": "Yan et al.",
-   "venue": "Psychonomic Bulletin & Review",
-   "url": "https://doi.org/10.3758/s13423-025-02809-z",
-   "cat": "exp",
-   "core": false,
-   "tags": [
-    "眼动",
-    "阅读"
    ]
   },
   {
@@ -61992,6 +61878,420 @@
    "tags": [
     "书评",
     "先知书隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Metaphors of integrity work at Meta",
+   "authors": "Valderrama Barragán",
+   "venue": "New Media & Society",
+   "url": "https://doi.org/10.1177/14614448261510603",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "企业话语",
+    "平台治理",
+    "隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Metaphorical Meaning: How Translation and AI Tools Interpret Metaphorical Expressions",
+   "authors": "Nguyen",
+   "venue": "Technium Social Sciences Journal",
+   "url": "https://doi.org/10.47577/tssj.v90i1.13939",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "隐喻翻译",
+    "AI工具"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "‘As a miscarriage’. The meaning and function of the metaphor in 1 Cor 15:1-11 in light of Num 12:12 (LXX)",
+   "authors": "Gieniusz",
+   "venue": "The Biblical Annals",
+   "url": "https://doi.org/10.31743/ba.557",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "圣经隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "The Magic of the Chariot Race: A Zoroastrian Metaphor for Perfecting the World",
+   "authors": "Hintze",
+   "venue": "The Final Frontier (Brill)",
+   "url": "https://doi.org/10.1163/9789004775084-003",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "宗教隐喻",
+    "琐罗亚斯德教"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Fragrances and Crowns: Metaphors of Scent and Royalty in Zoroastrian and Manichaean Eschatology",
+   "authors": "Piras",
+   "venue": "The Final Frontier (Brill)",
+   "url": "https://doi.org/10.1163/9789004775084-010",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "宗教隐喻",
+    "感官隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Eschatologia Iranica VII: The Metaphorical Landscape of Darkness in the Young Avesta (A CMT-based Study)",
+   "authors": "Mohtashami",
+   "venue": "The Final Frontier (Brill)",
+   "url": "https://doi.org/10.1163/9789004775084-013",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "概念隐喻",
+    "黑暗隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "added": "2026-12-09",
+   "title": "The translation of literary metaphors: Girls of Riyadh as a case study",
+   "authors": "Alghbban",
+   "venue": "رسالة المشرق",
+   "url": "https://doi.org/10.21608/rmshreq.2026.543703",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "文学隐喻",
+    "翻译"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Permeable Boundaries: Volubilism, Parasitism and Composting as Botanical Metaphors for Intertextuality",
+   "authors": "Ghiță",
+   "venue": "Analele Universității de Vest. Seria Științe Filologice",
+   "url": "https://doi.org/10.35923/autfil.64-1.13",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "植物隐喻",
+    "互文性"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "A Study of Metaphor in Pride and Prejudice: From the Perspective of Cognitive Pragmatic Inference Perspective",
+   "authors": "Fang",
+   "venue": "Communications in Humanities Research",
+   "url": "https://doi.org/10.54254/2753-7064/2026.39940",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "文学隐喻",
+    "认知语用"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Critical Portmanteau Decomposition: A Method of Rhetorical Analysis",
+   "authors": "Werner et al.",
+   "venue": "Portmanteaus (Springer)",
+   "url": "https://doi.org/10.1007/978-3-032-28326-9_4",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "混成词",
+    "修辞分析"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Rhetorical-Linguistic Conditions and Impact",
+   "authors": "Werner et al.",
+   "venue": "Portmanteaus (Springer)",
+   "url": "https://doi.org/10.1007/978-3-032-28326-9_2",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "混成词",
+    "修辞"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "The trivialization of political discourse on TikTok: politainment in polarized Ecuador",
+   "authors": "Palos Pons et al.",
+   "venue": "Frontiers in Political Science",
+   "url": "https://doi.org/10.3389/fpos.2026.1957499",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政治话语",
+    "TikTok",
+    "娱乐化"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "added": "2026-12-09",
+   "title": "The interpretation of yani in Turkish-English diplomatic discourse: A qualitative analysis of Antalya diplomacy forum events",
+   "authors": "Baydal",
+   "venue": "English Studies at NBU",
+   "url": "https://doi.org/10.33919/esnbu.26.2.7",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "外交话语",
+    "口译"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Political communication, media framing and agenda-setting: A study of Telugu television news and digital journalism in Telangana",
+   "authors": "Daida",
+   "venue": "International Journal of Social Science and Humanities",
+   "url": "https://doi.org/10.66856/ijssh.2025.7.5.8171",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体框架",
+    "议程设置"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Homophily, Framing, and Echo-Chamber Effects in Social Media",
+   "authors": "Liu",
+   "venue": "Communications in Humanities Research",
+   "url": "https://doi.org/10.54254/2753-7064/2026.39871",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "回音室",
+    "社交媒体"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "added": "2026-12-09",
+   "title": "Gender salience and direct audience recruitment in women's stand-up comedy: Chinese televised competition and English-language club routines",
+   "authors": "Yang",
+   "venue": "Discourse, Context & Media",
+   "url": "https://doi.org/10.1016/j.dcm.2026.101082",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "脱口秀",
+    "性别",
+    "受众"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "From Fact to Friction: Complexity Framing Undermines Support for Climate Action",
+   "authors": "Taavila et al.",
+   "venue": "PsyArXiv preprint",
+   "url": "https://doi.org/10.31234/3f3cu",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "框架效应",
+    "气候"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Multimodal Resources and Discourse Strategies in Nigerian Banks' Fraud Awareness Campaigns on X",
+   "authors": "Obisesan",
+   "venue": "SSRN preprint",
+   "url": "https://doi.org/10.2139/ssrn.7757941",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "反诈宣传",
+    "X平台"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Multimodal Critical Discourse Analysis of English Language Instructional Charts in Selected Secondary Schools in Ogbomoso",
+   "authors": "Fagbemi",
+   "venue": "SSRN preprint",
+   "url": "https://doi.org/10.2139/ssrn.7758399",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态CDA",
+    "教学图表"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "added": "2026-12-09",
+   "title": "An Examination of DARUSO Mlimani Multimodal Election Poster Designs for 2020/2021",
+   "authors": "Keya",
+   "venue": "Journal of Humanities and Social Sciences",
+   "url": "https://doi.org/10.65085/2467-4745.1453",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "竞选海报"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Translation on display: Multilingual texts on multimodal museum space",
+   "authors": "Pekel",
+   "venue": "Across Languages and Cultures",
+   "url": "https://doi.org/10.1556/084.2026.01659",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "博物馆",
+    "翻译"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Understanding Compliments in Multimodal Communication",
+   "authors": "Xie",
+   "venue": "Springer (Advances in (Im)politeness Studies)",
+   "url": "https://doi.org/10.1007/978-3-032-29766-2",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "恭维语",
+    "专著"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "“Fake, Fake, Too Fake”: Facial Expressions in Multimodal Compliment",
+   "authors": "Xie",
+   "venue": "Understanding Compliments in Multimodal Communication (Springer)",
+   "url": "https://doi.org/10.1007/978-3-032-29766-2_7",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "面部表情"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Body Movements in Multimodal Compliment",
+   "authors": "Xie",
+   "venue": "Understanding Compliments in Multimodal Communication (Springer)",
+   "url": "https://doi.org/10.1007/978-3-032-29766-2_9",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "身体动作"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Multimodal Compliment Perception Model",
+   "authors": "Xie",
+   "venue": "Understanding Compliments in Multimodal Communication (Springer)",
+   "url": "https://doi.org/10.1007/978-3-032-29766-2_10",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "感知模型"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-09",
+   "title": "Disambiguation of novel words in Spanish-speaking Mexican children: Eye-tracking evidence from both the laboratory and the field",
+   "authors": "Mulík et al.",
+   "venue": "Journal of Experimental Child Psychology",
+   "url": "https://doi.org/10.1016/j.jecp.2026.106722",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "眼动",
+    "儿童词汇学习"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Spatial working memory load reduces predictive eye movements in the visual world during native language comprehension",
+   "authors": "Wang et al.",
+   "venue": "Language, Cognition and Neuroscience",
+   "url": "https://doi.org/10.1080/23273798.2026.2774215",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "眼动",
+    "视觉情境",
+    "预测加工"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "title": "Eye-Tracking Evidence on Second-Language Subtitle Processing and Learning: A Narrative Review",
+   "authors": "Romero-Ortells et al.",
+   "venue": "Journal of Eye Movement Research",
+   "url": "https://doi.org/10.3390/jemr19060140",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "眼动",
+    "字幕",
+    "二语"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "added": "2026-12-09",
+   "title": "What Does the Reading in Reading Assessment Look Like? Distinguishing Second-language Reading Tasks Using Eye-tracking",
+   "authors": "Tywoniw",
+   "venue": "International Journal of TESOL Studies",
+   "url": "https://doi.org/10.58304/ijts.261128",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "眼动",
+    "二语阅读"
    ]
   }
  ]
