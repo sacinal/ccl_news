@@ -50,13 +50,6 @@ main{flex:1;min-height:0;position:relative;padding:8px 14px 24px}
 .card.back1{transform:translateY(9px) scale(.965)}.card.back2{transform:translateY(18px) scale(.93)}
 .card.back1>*,.card.back2>*{visibility:hidden}
 .card.fly{transition:transform .32s ease-out,opacity .32s}.card.snap{transition:transform .2s ease-out}
-.hero{position:relative;flex:none;height:clamp(110px,24vh,210px);background:#fff;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
-.hero img{max-width:100%;max-height:100%;object-fit:contain;pointer-events:none}
-.hero.art{background:var(--c)}
-.hero.art svg{position:absolute;inset:0;width:100%;height:100%}
-.hero .kw{position:relative;color:#fff;font-size:clamp(24px,7vw,34px);font-weight:800;letter-spacing:.04em;text-shadow:0 2px 12px rgba(0,0,0,.25);padding:0 18px;text-align:center;line-height:1.2}
-.hero:has(img){cursor:zoom-in}
-.credit{position:absolute;right:8px;bottom:6px;font-size:11px;color:#555;background:rgba(255,255,255,.85);border-radius:6px;padding:1px 6px}
 .body{flex:1;min-height:0;display:flex;flex-direction:column;padding:14px 18px 14px}
 .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--mute)}
 .cat{color:#fff;border-radius:6px;padding:1px 8px;font-size:13px}
@@ -71,6 +64,9 @@ main{flex:1;min-height:0;position:relative;padding:8px 14px 24px}
 .abs b{font-weight:700}
 .abs .hint{color:var(--mute);font-size:14px}.abs .src{display:block;color:var(--mute);font-size:12px;margin-top:6px}
 .row{display:flex;gap:8px;margin-top:10px}
+.zh{font-size:clamp(16px,4.4vw,19px);font-weight:600;color:var(--acc);margin:0 0 6px;line-height:1.45}
+.zh.wait{color:var(--mute);font-weight:400}
+.row button[aria-pressed=true]{background:var(--soft);border-color:var(--acc);color:var(--acc)}
 .row a,.row button{flex:1;text-align:center;border:1px solid var(--line);background:transparent;border-radius:12px;min-height:44px;display:flex;align-items:center;justify-content:center;font-size:15px;color:var(--ink);text-decoration:none}
 .stamp{position:absolute;top:24px;z-index:2;padding:4px 12px;border:4px solid;border-radius:10px;font-size:28px;font-weight:800;opacity:0;pointer-events:none;background:rgba(255,255,255,.75)}
 .stamp.like{left:20px;color:var(--like);transform:rotate(-12deg)}.stamp.nope{right:20px;color:var(--nope);transform:rotate(12deg)}
@@ -156,7 +152,6 @@ nav{display:flex;justify-content:center;gap:18px;padding:6px 0 14px}
   <div class="list" id="statBody"></div>
 </div></div>
 <div class="celebrate" id="cele"><div><div id="celeIcon"></div><h4 id="celeT"></h4><p id="celeP"></p><button class="go" id="celeOk">继续刷</button></div></div>
-<div class="celebrate" id="lb" role="dialog" aria-label="查看大图"><img id="lbImg" alt="论文原图" style="max-width:100%;max-height:88vh;background:#fff;border-radius:10px"></div>
 <canvas id="fx"></canvas>
 <div class="toast" id="toast"></div>
 <script>
@@ -178,7 +173,8 @@ const BADGES=[
  ["eye5","眼动迷","收藏 5 篇眼动研究",g=>(g.eyeFav||0)>=5],
  ["q10","答题王","小测验答对 10 题",g=>(g.qRight||0)>=10],
  ["owl","夜读者","在 23 点到 4 点之间刷卡",g=>!!g.owl],
- ["fig","看图说话","刷到 20 张带原图的卡片",g=>(g.figSeen||0)>=20]];
+ ["zh10","双语读者","用「中文」看了 10 个标题",g=>(g.zhUsed||0)>=10]
+];
 const $=id=>document.getElementById(id);
 const store={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -187,9 +183,9 @@ const ymd=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+Stri
 const today=()=>ymd(new Date());
 const dayShift=(s,n)=>{const d=new Date(s+"T12:00:00");d.setDate(d.getDate()+n);return ymd(d)};
 const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
-let ITEMS=[],JOUR={},FIGS={},FAVS=new Set(store.get("ccl_favs",[])),SEEN=store.get("ccl_swipe_seen",{}),HIST=[],QUEUE=[],LATEST="",sinceQuiz=0,QUIZ=null;
+let ITEMS=[],JOUR={},FAVS=new Set(store.get("ccl_favs",[])),SEEN=store.get("ccl_swipe_seen",{}),HIST=[],QUEUE=[],LATEST="",sinceQuiz=0,QUIZ=null;
 const F=Object.assign({cats:[],core:false,range:"30"},store.get("ccl_swipe_filter",{}));
-const G=Object.assign({xp:0,total:0,goal:20,log:{},badges:{},cats:{},favTotal:0,coreFav:0,eyeFav:0,qRight:0,qTotal:0,goalsMet:0,bestStreak:0,owl:false,figSeen:0},store.get("ccl_game",{}));
+const G=Object.assign({xp:0,total:0,goal:20,log:{},badges:{},cats:{},favTotal:0,coreFav:0,eyeFav:0,qRight:0,qTotal:0,goalsMet:0,bestStreak:0,owl:false,zhUsed:0},store.get("ccl_game",{}));
 const saveG=()=>store.set("ccl_game",G);
 function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("show"),1900)}
 const buzz=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
@@ -220,7 +216,6 @@ function countSwipe(it,fav){
   const wasMet=t.n>=t.goal;t.n++;G.total++;if(fav){t.fav++;G.favTotal++;if(it.core)G.coreFav++;if((it.tags||[])[0]==="眼动")G.eyeFav++}
   G.cats[it.cat]=(G.cats[it.cat]||0)+1;
   const h=new Date().getHours();if(h>=23||h<4)G.owl=true;
-  if(FIGS[doiOf(it).toLowerCase()])G.figSeen++;
   const r=$("like").getBoundingClientRect();addXP(fav?3:1,r.left+6,r.top-24);
   if(!wasMet&&t.n>=t.goal){G.goalsMet++;addXP(10);const s=streak();G.bestStreak=Math.max(G.bestStreak,s);buzz([30,60,30]);celebrate("goal","今日目标完成！","连续打卡 "+s+" 天 · 额外 +10 XP")}
   checkBadges();saveG();hud();
@@ -232,7 +227,6 @@ function celebrate(kind,title,p){
   $("celeT").textContent=title;$("celeP").textContent=p;$("cele").classList.add("open");confetti();
 }
 $("celeOk").addEventListener("click",()=>$("cele").classList.remove("open"));
-$("lb").addEventListener("click",()=>$("lb").classList.remove("open"));
 function confetti(){
   if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
   const c=$("fx"),x=c.getContext("2d"),W=c.width=innerWidth,H=c.height=innerHeight,cols=Object.values(CATS).map(v=>v[1]).concat(["#f0b23a","#e8590c"]);
@@ -240,29 +234,19 @@ function confetti(){
   let f=0;(function tick(){x.clearRect(0,0,W,H);for(const p of P){p.vy+=.35;p.x+=p.vx;p.y+=p.vy;p.a+=.2;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore()}if(++f<110)requestAnimationFrame(tick);else x.clearRect(0,0,W,H)})();
 }
 /* ---------- 卡片 ---------- */
-function art(it){
-  const c=(CATS[it.cat]||["","#777"])[1],h=hash(it.url),kw=(it.tags||[])[0]||(CATS[it.cat]||["文献"])[0];
-  let shapes="";for(let i=0;i<7;i++){const s=hash(it.url+i),x=s%400,y=(s>>>9)%200,r=20+(s>>>17)%70,o=(.08+((s>>>5)%10)/60).toFixed(2);shapes+=i%3?`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" opacity="${o}"/>`:`<path d="M${x-r} ${y} q ${r} ${-r} ${2*r} 0 t ${2*r} 0" stroke="#fff" stroke-width="6" fill="none" opacity="${o}"/>`}
-  return `<div class="hero art" style="--c:${c}"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g${h}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient></defs><rect width="400" height="200" fill="url(#g${h})"/>${shapes}</svg><span class="kw">${esc(kw)}</span></div>`;
-}
-function hero(it){
-  const f=FIGS[doiOf(it).toLowerCase()];
-  if(!f)return art(it);
-  return `<div class="hero" data-art="${esc(it.url)}"><img src="${esc(f.img)}" alt="论文 Figure 1" referrerpolicy="no-referrer"><span class="credit">原论文 ${esc(f.fig||"Figure 1")} · ${esc(String(f.lic||"").toUpperCase())}</span></div>`;
-}
 function cardHTML(it,k){
   const c=CATS[it.cat]||["其他","#777"],isNew=(it.added||it.date)===LATEST;
   return `<div class="card ${k?"back"+k:""}" data-url="${esc(it.url)}">
   <div class="stamp like">收藏</div><div class="stamp nope">跳过</div>
-  ${hero(it)}
   <div class="body">
   <div class="meta"><span class="cat" style="background:${c[1]}">${esc(c[0])}</span>${it.core?'<span class="core">★ 核心</span>':""}${isNew?'<span class="new">今日新增</span>':""}<span>${esc(it.date)}</span>${idxOf(it.venue).map(x=>`<span class="idx">${esc(x)}</span>`).join("")}</div>
   <h2>${esc(it.title)}</h2>
+  <p class="zh" hidden></p>
   <p class="au">${esc(it.authors||"—")}</p>
   <p class="venue">${esc(it.venue)}</p>
   <div class="tags">${(it.tags||[]).map(t=>`<span>${esc(t)}</span>`).join("")}</div>
   <div class="abs"><span class="hint">摘要加载中…</span></div>
-  <div class="row"><button type="button" data-cite>复制引用</button><a href="${esc(it.url)}" target="_blank" rel="noopener">打开原文 ↗</a></div>
+  <div class="row"><button type="button" data-zh aria-pressed="false">中文</button><a href="${esc(it.url)}" target="_blank" rel="noopener">打开原文 ↗</a></div>
   </div></div>`;
 }
 /* ---------- 小测验 ---------- */
@@ -297,8 +281,8 @@ function render(){
   if(QUIZ){d.innerHTML=quizHTML(QUIZ);bindQuiz();return}
   if(!QUEUE.length){d.innerHTML=`<div class="empty"><b>这一叠刷完了</b><span>在「筛选」里放宽范围，或点 ⟲ 把跳过的放回来。</span></div>`;return}
   d.innerHTML=QUEUE.slice(0,3).map((it,k)=>cardHTML(it,k)).reverse().join("");
-  d.querySelectorAll(".hero img").forEach(img=>img.addEventListener("error",()=>{const h=img.closest(".hero"),it=ITEMS.find(x=>x.url===h.dataset.art);if(it)h.outerHTML=art(it)}));
   const top=d.querySelector(".card:last-child");bind(top);showAbs(top);
+  if(zhOn){const b=top.querySelector("[data-zh]");b.setAttribute("aria-pressed",true);b.textContent="原文标题";showZh(top)}
 }
 function bindQuiz(){
   const card=$("deck").querySelector(".card"),q=QUIZ;let done=false;
@@ -326,6 +310,28 @@ async function showAbs(card){
   if(r.text){const m=r.text.match(/^[\s\S]{20,260}?[.!?](\s|$)/),first=m?m[0]:"",rest=r.text.slice(first.length);box.innerHTML="";const b=document.createElement("b");b.textContent=first;box.appendChild(b);box.appendChild(document.createTextNode(rest));const s=document.createElement("span");s.className="src";s.textContent="摘要来源："+r.src;box.appendChild(s)}
   else box.innerHTML=`<span class="hint">${r.err==="net"?"网络取不到摘要，稍后再试。":"出版方没有提交摘要，点「打开原文」看吧。"}</span>`;
 }
+/* ---------- 标题翻译（MyMemory 免费机器翻译，结果缓存在本机） ---------- */
+let zhOn=store.get("ccl_zh_on",false);
+async function getZh(title){
+  const key="ccl_zh_"+hash(title),c=store.get(key,null);if(c)return c;
+  const t=/[a-z]/.test(title)?title:title.toLowerCase().replace(/(^|[.:?!]\s+)([a-z])/g,(m,a,b)=>a+b.toUpperCase());
+  const j=await fetchJSON("https://api.mymemory.translated.net/get?langpair=en|zh-CN&de=sacinal@users.noreply.github.com&q="+encodeURIComponent(t.slice(0,480)));
+  const z=j&&j.responseStatus==200&&j.responseData&&j.responseData.translatedText;
+  if(z&&/MYMEMORY WARNING/i.test(z))throw new Error("quota");
+  if(z&&!/QUERY LENGTH/i.test(z)){store.set(key,z);return z}
+  throw new Error("fail");
+}
+async function showZh(card){
+  const p=card.querySelector(".zh"),it=ITEMS.find(x=>x.url===card.dataset.url);if(!p||!it)return;
+  p.hidden=false;if(p.dataset.done)return;p.className="zh wait";p.textContent="翻译中…";
+  try{const z=await getZh(it.title);if(!card.isConnected)return;p.className="zh";p.textContent=z;p.dataset.done=1;G.zhUsed=(G.zhUsed||0)+1;checkBadges();saveG()}
+  catch(e){p.className="zh wait";p.textContent=e.message==="quota"?"今天的免费翻译额度用完了，明天自动恢复（已翻过的标题仍可显示）。":"翻译没连上，点「原文标题」再点「中文」重试。"}
+}
+function toggleZh(card){
+  zhOn=!zhOn;store.set("ccl_zh_on",zhOn);
+  const b=card.querySelector("[data-zh]");b.setAttribute("aria-pressed",zhOn);b.textContent=zhOn?"原文标题":"中文";
+  if(zhOn)showZh(card);else card.querySelector(".zh").hidden=true;
+}
 function decide(dir){
   if(document.querySelector(".celebrate.open"))return;
   if(QUIZ){if(!$("qgo").hidden){QUIZ=null;render()}return}
@@ -345,9 +351,8 @@ function undo(){
 }
 function bind(card){
   if(!card)return;
-  card.querySelector("[data-cite]").addEventListener("click",async()=>{const it=QUEUE[0];if(!it)return;try{await navigator.clipboard.writeText(`${it.authors} (${it.date.slice(0,4)}). ${it.title}. ${it.venue}. doi: ${doiOf(it)}`);toast("已复制引用")}catch(e){toast("浏览器不让复制")}});
+  card.querySelector("[data-zh]").addEventListener("click",()=>toggleZh(card));
   let x0=0,y0=0,dx=0,drag=false,id=null;
-  const hi=card.querySelector(".hero img");if(hi)hi.parentElement.addEventListener("click",()=>{if(Math.abs(dx)>6)return;$("lbImg").src=hi.src;$("lb").classList.add("open")});
   const L=card.querySelector(".stamp.like"),N=card.querySelector(".stamp.nope");
   card.addEventListener("pointerdown",e=>{if(e.target.closest("a,button,.abs"))return;drag=true;id=e.pointerId;x0=e.clientX;y0=e.clientY;dx=0;card.classList.remove("snap")});
   card.addEventListener("pointermove",e=>{if(!drag||e.pointerId!==id)return;dx=e.clientX-x0;const dy=e.clientY-y0;if(Math.abs(dx)<8&&Math.abs(dy)>Math.abs(dx))return;try{card.setPointerCapture(id)}catch(_){}
@@ -372,6 +377,7 @@ $("like").addEventListener("click",()=>decide(1));
 $("nope").addEventListener("click",()=>decide(-1));
 $("undo").addEventListener("click",undo);
 $("reset").addEventListener("click",()=>{SEEN={};store.set("ccl_swipe_seen",SEEN);HIST=[];QUIZ=null;build();toast("跳过的已全部放回")});
+
 const favRows=()=>ITEMS.filter(it=>FAVS.has(it.url));
 function openFav(){
   const rows=favRows();
@@ -410,8 +416,8 @@ $("statBody").addEventListener("click",e=>{const b=e.target.closest("[data-goal]
 document.querySelectorAll(".sheet").forEach(s=>s.addEventListener("click",e=>{if(e.target===s||e.target.closest("[data-close]"))s.classList.remove("open")}));
 document.addEventListener("keydown",e=>{if(document.querySelector(".sheet.open,.celebrate.open"))return;if(e.key==="ArrowRight")decide(1);else if(e.key==="ArrowLeft")decide(-1);else if(e.key==="z"||e.key==="Z")undo()});
 /* ---------- 启动 ---------- */
-Promise.all([fetch("data.json",{cache:"no-store"}).then(r=>r.json()),fetch("journals.json").then(r=>r.ok?r.json():null).catch(()=>null),fetch("figs.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,j,f])=>{
-  JOUR=(j&&j.journals)||{};FIGS=f||{};
+Promise.all([fetch("data.json",{cache:"no-store"}).then(r=>r.json()),fetch("journals.json").then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,j])=>{
+  JOUR=(j&&j.journals)||{};
   const all=d.items||[];LATEST=all.reduce((m,x)=>(x.added||x.date)>m?(x.added||x.date):m,"");
   const key=x=>((x.added||x.date)===LATEST?"1":"0")+x.date;
   ITEMS=all.slice().sort((a,b)=>key(b).localeCompare(key(a)));
