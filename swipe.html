@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>刷文献 · 批评认知语言学</title>
+<meta name="claude:search" content="一个像刷短视频或交友软件那样左右滑动的文献卡片页：每张卡片是一篇隐喻、话语分析或眼动研究的新论文，右滑收藏，左滑跳过，点开可看摘要和原文链接。收藏夹可复制成列表。也叫文献刷卡、论文速览、swipe 阅读器。">
+<meta name="theme-color" content="#8a3b2e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="刷文献">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<style>
+/* VOICE: 轻快、像随手翻卡片，但信息准确克制
+   IDEA: 一叠图书馆索引卡，一张张往左右甩
+   PICTURE: 屏幕中央的卡片叠本身
+   COLOUR/TYPE: 站点的砖红做主色，白卡、暖灰底；系统中文字体
+   LAYOUT: 顶栏 / 卡片叠 / 底部四个圆按钮，手机单列 */
+:root{color-scheme:light dark;--bg:light-dark(#efece6,#141617);--card:light-dark(#fff,#1f2326);--ink:light-dark(#1d2327,#e8eaeb);--mute:light-dark(#6b7378,#9aa3a8);--line:light-dark(#e2ded6,#30363a);--acc:light-dark(#8a3b2e,#e48f7c);--like:#1f8a5b;--nope:#b23b3b;--star:light-dark(#b97400,#f0b23a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;overflow:hidden;display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header{display:flex;align-items:center;gap:8px;padding:10px 14px 6px;max-width:560px;width:100%;margin:0 auto}
+header h1{font-size:19px;margin:0;flex:1;letter-spacing:.02em}
+header h1 small{font-weight:400;color:var(--mute);font-size:13px;margin-left:6px}
+.tb{border:1px solid var(--line);background:var(--card);border-radius:22px;min-height:40px;padding:0 14px;font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.tb b{color:var(--acc)}
+#filters{position:absolute;z-index:6;left:50%;transform:translateX(-50%);top:calc(58px + env(safe-area-inset-top));max-width:540px;width:calc(100% - 20px);padding:14px;display:none;flex-wrap:wrap;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+#filters.open{display:flex}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:18px;padding:6px 12px;font-size:14px;min-height:36px}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.sep{flex-basis:100%;height:0}
+main{flex:1;min-height:0;position:relative;max-width:560px;width:100%;margin:0 auto;padding:8px 14px 26px}
+#deck{position:relative;height:100%}
+.card{position:absolute;inset:0;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.10);padding:20px 20px 16px;display:flex;flex-direction:column;overflow:hidden;touch-action:pan-y;user-select:none;will-change:transform}
+.card.back1{transform:translateY(10px) scale(.965)}
+.card.back2{transform:translateY(20px) scale(.93)}
+.card.back1>*,.card.back2>*{visibility:hidden}
+.card.fly{transition:transform .32s ease-out,opacity .32s}
+.card.snap{transition:transform .2s ease-out}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--mute)}
+.cat{color:#fff;border-radius:6px;padding:2px 8px;font-size:13px}
+.idx{border:1px solid var(--acc);color:var(--acc);border-radius:6px;padding:0 6px;font-size:12px}
+.core{color:var(--star);font-weight:700}
+.new{color:var(--like);font-weight:700}
+.card h2{font-size:clamp(20px,5.4vw,26px);line-height:1.3;margin:14px 0 8px;text-wrap:balance;overflow-wrap:anywhere}
+.au{font-size:15px;color:var(--mute);margin:0}
+.venue{font-size:15px;font-style:italic;margin:2px 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tags span{background:light-dark(#f4ece9,#2e2220);color:var(--acc);border-radius:12px;padding:2px 10px;font-size:13px}
+.abs{flex:1;min-height:0;overflow-y:auto;font-size:15px;line-height:1.65;border-top:1px dashed var(--line);padding-top:10px;color:var(--ink);overscroll-behavior:contain}
+.abs .hint{color:var(--mute);font-size:14px}
+.abs .src{display:block;color:var(--mute);font-size:13px;margin-top:6px}
+.card .row{display:flex;gap:8px;margin-top:10px}
+.card .row a,.card .row button{flex:1;text-align:center;border:1px solid var(--line);background:transparent;border-radius:12px;min-height:44px;display:flex;align-items:center;justify-content:center;font-size:15px;color:var(--ink);text-decoration:none}
+.stamp{position:absolute;top:26px;padding:4px 12px;border:4px solid;border-radius:10px;font-size:28px;font-weight:800;opacity:0;pointer-events:none;transform:rotate(-12deg)}
+.stamp.like{left:22px;color:var(--like)}
+.stamp.nope{right:22px;color:var(--nope);transform:rotate(12deg)}
+.empty{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;color:var(--mute);padding:20px}
+.empty b{color:var(--ink);font-size:20px}
+nav{display:flex;justify-content:center;gap:18px;padding:14px 0 16px}
+.rb{width:58px;height:58px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:24px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.rb.sm{width:46px;height:46px;font-size:18px;align-self:center}
+.rb.no{color:var(--nope)}.rb.yes{color:var(--like)}
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;align-items:flex-end;justify-content:center;z-index:10}
+.sheet.open{display:flex}
+.sheet>div{background:var(--card);width:100%;max-width:560px;max-height:82vh;border-radius:18px 18px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
+.sheet h3{margin:0 0 8px;font-size:18px;display:flex;align-items:center;gap:8px}
+.sheet h3 span{flex:1}
+.list{overflow-y:auto;flex:1}
+.li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:flex-start}
+.li div{flex:1}
+.li a{color:var(--ink);text-decoration:none;font-weight:600}
+.li p{margin:2px 0 0;font-size:13px;color:var(--mute)}
+.li button{border:0;background:none;color:var(--mute);min-width:44px;min-height:44px}
+.toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
+.toast.show{opacity:1}
+.help{font-size:13px;color:var(--mute);text-align:center;margin:0 0 4px}
+@media (prefers-reduced-motion:reduce){.card.fly,.card.snap{transition:none}}
+@media (min-height:820px){main{max-height:640px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>刷文献<small id="count">载入中…</small></h1>
+  <button class="tb" id="fBtn" aria-expanded="false">筛选</button>
+  <button class="tb" id="favBtn">收藏 <b id="favN">0</b></button>
+</header>
+<div id="filters" role="group" aria-label="筛选"></div>
+<main><div id="deck"></div></main>
+<p class="help">右滑收藏 · 左滑跳过 · 键盘 ← → 也行，Z 撤销</p>
+<nav>
+  <button class="rb sm" id="undo" title="撤销" aria-label="撤销">↶</button>
+  <button class="rb no" id="nope" title="跳过" aria-label="跳过">✕</button>
+  <button class="rb yes" id="like" title="收藏" aria-label="收藏">♥</button>
+  <button class="rb sm" id="reset" title="重新开始" aria-label="把跳过的重新放回">⟲</button>
+</nav>
+<div class="sheet" id="favSheet"><div>
+  <h3><span>我的收藏</span><button class="tb" id="copyFav">复制列表</button><button class="tb" id="closeFav">关闭</button></h3>
+  <div class="list" id="favList"></div>
+</div></div>
+<div class="toast" id="toast"></div>
+<script>
+{
+const CATS={cda:["认知CDA·识解","#6a4c93"],metaphor:["批评隐喻·框架","#8a3b2e"],multi:["多模态","#1f7a8c"],exp:["实验·计算·眼动","#2f6f3e"],lex:["词汇·文学隐喻","#a0662a"],theory:["理论·综述","#4a5568"],adj:["话语研究","#5b6c9e"]};
+const RANGES=[["7","近 7 天"],["30","近 30 天"],["120","近 4 个月"],["all","全部"]];
+const $=id=>document.getElementById(id);
+const store={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const doiOf=it=>(it.url||"").replace(/^https?:\/\/(dx\.)?doi\.org\//i,"");
+const today=()=>{try{return new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York"}).format(new Date())}catch(e){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}};
+const addDays=(s,n)=>{const d=new Date(s+"T12:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+let ITEMS=[],JOUR={},FAVS=new Set(store.get("ccl_favs",[])),SEEN=store.get("ccl_swipe_seen",{}),HIST=[],QUEUE=[],LATEST="";
+const F=Object.assign({cats:[],core:false,range:"30"},store.get("ccl_swipe_filter",{}));
+function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("show"),1600)}
+function idxOf(v){const j=JOUR[String(v||"").toLowerCase().trim()];return j&&j.idx?j.idx:[]}
+function build(){
+  const from=F.range==="all"?"":addDays(today(),-Number(F.range));
+  QUEUE=ITEMS.filter(it=>!SEEN[it.url]&&!FAVS.has(it.url)&&(!F.cats.length||F.cats.includes(it.cat))&&(!F.core||it.core)&&(!from||it.date>=from));
+  $("count").textContent="还剩 "+QUEUE.length+" 篇";
+  $("favN").textContent=FAVS.size;
+  render();
+}
+function cardHTML(it,k){
+  const c=CATS[it.cat]||["其他","#777"];
+  const isNew=(it.added||it.date)===LATEST;
+  return `<div class="card ${k?"back"+k:""}" data-url="${esc(it.url)}">
+  <div class="stamp like">收藏</div><div class="stamp nope">跳过</div>
+  <div class="meta"><span class="cat" style="background:${c[1]}">${esc(c[0])}</span>${it.core?'<span class="core">★ 核心</span>':""}${isNew?'<span class="new">今日新增</span>':""}<span>${esc(it.date)}</span>${idxOf(it.venue).map(x=>`<span class="idx">${esc(x)}</span>`).join("")}</div>
+  <h2>${esc(it.title)}</h2>
+  <p class="au">${esc(it.authors||"—")}</p>
+  <p class="venue">${esc(it.venue)}</p>
+  <div class="tags">${(it.tags||[]).map(t=>`<span>${esc(t)}</span>`).join("")}</div>
+  <div class="abs"><span class="hint">摘要加载中…</span></div>
+  <div class="row"><button type="button" data-abs>看摘要</button><a href="${esc(it.url)}" target="_blank" rel="noopener">打开原文 ↗</a></div>
+</div>`;
+}
+function render(){
+  const d=$("deck");
+  if(!QUEUE.length){d.innerHTML=`<div class="empty"><b>这一叠刷完了</b><span>可以在「筛选」里放宽范围，或点 ⟲ 把跳过的重新放回来。</span></div>`;return}
+  d.innerHTML=QUEUE.slice(0,3).map((it,k)=>cardHTML(it,k)).reverse().join("");
+  const top=d.querySelector(".card:last-child");bind(top);showAbs(top);
+}
+async function fetchJSON(u){const c=new AbortController(),t=setTimeout(()=>c.abort(),9000);try{const r=await fetch(u,{signal:c.signal});return r.ok?await r.json():null}finally{clearTimeout(t)}}
+function strip(h){const t=document.createElement("div");t.innerHTML=String(h).replace(/<jats:title>[\s\S]*?<\/jats:title>/gi,"").replace(/<\/(jats:)?p>/gi,"\n\n").replace(/<[^>]+>/g," ");return(t.textContent||"").replace(/[ \t]+/g," ").trim()}
+async function getAbs(it){
+  const doi=doiOf(it),key="ccl_abs_"+doi.toLowerCase(),c=store.get(key,null);if(c)return c;
+  let r=null,err=0;
+  try{const j=await fetchJSON("https://api.crossref.org/works/"+encodeURIComponent(doi)+"?mailto=ccl-digest@users.noreply.github.com");const a=j&&j.message&&j.message.abstract;if(a){const s=strip(a);if(s.length>40)r={text:s,src:"Crossref（出版方提交）"}}}catch(e){err++}
+  if(!r){try{const j=await fetchJSON("https://api.openalex.org/works/https://doi.org/"+doi+"?select=abstract_inverted_index");const w=[];for(const[k,ps]of Object.entries((j&&j.abstract_inverted_index)||{}))for(const p of ps)w[p]=k;const s=w.filter(Boolean).join(" ");if(s.length>40)r={text:s,src:"OpenAlex"}}catch(e){err++}}
+  if(r){store.set(key,r);return r}
+  return{err:err>=2?"net":"none"};
+}
+async function showAbs(card){
+  const box=card.querySelector(".abs"),it=QUEUE[0];if(!it||card.dataset.loaded)return;
+  card.dataset.loaded=1;box.innerHTML='<span class="hint">正在获取摘要…</span>';
+  const r=await getAbs(it);
+  if(r.text){box.textContent=r.text;const s=document.createElement("span");s.className="src";s.textContent="摘要来源："+r.src;box.appendChild(s)}
+  else{box.innerHTML=`<span class="hint">${r.err==="net"?"网络取不到摘要（在 Claude 里打开时外部接口可能被拦截，换到网页版试试）。":"出版方没有提交摘要，点「打开原文」看吧。"}</span>`;delete card.dataset.loaded}
+}
+function decide(dir){
+  const it=QUEUE[0];if(!it)return;
+  const card=$("deck").querySelector(".card:last-child");
+  if(dir>0){FAVS.add(it.url);store.set("ccl_favs",[...FAVS]);toast("已收藏")}else{SEEN[it.url]=Date.now();store.set("ccl_swipe_seen",SEEN)}
+  HIST.push({url:it.url,dir});
+  const go=()=>{QUEUE.shift();$("count").textContent="还剩 "+QUEUE.length+" 篇";$("favN").textContent=FAVS.size;render()};
+  if(card){card.classList.add("fly");card.style.transform=`translate(${dir*window.innerWidth}px,40px) rotate(${dir*24}deg)`;card.style.opacity="0";setTimeout(go,280)}else go();
+}
+function undo(){
+  const h=HIST.pop();if(!h){toast("没有可撤销的");return}
+  if(h.dir>0){FAVS.delete(h.url);store.set("ccl_favs",[...FAVS])}else{delete SEEN[h.url];store.set("ccl_swipe_seen",SEEN)}
+  const it=ITEMS.find(x=>x.url===h.url);if(it)QUEUE.unshift(it);
+  $("count").textContent="还剩 "+QUEUE.length+" 篇";$("favN").textContent=FAVS.size;render();
+}
+function bind(card){
+  if(!card)return;
+  card.querySelector("[data-abs]").addEventListener("click",()=>showAbs(card));
+  const L=card.querySelector(".stamp.like"),N=card.querySelector(".stamp.nope");
+  let x0=0,y0=0,dx=0,drag=false,id=null;
+  card.addEventListener("pointerdown",e=>{if(e.target.closest("a,button,.abs"))return;drag=true;id=e.pointerId;x0=e.clientX;y0=e.clientY;dx=0;card.classList.remove("snap")});
+  card.addEventListener("pointermove",e=>{if(!drag||e.pointerId!==id)return;dx=e.clientX-x0;const dy=e.clientY-y0;if(Math.abs(dx)<8&&Math.abs(dy)>Math.abs(dx))return;try{card.setPointerCapture(id)}catch(_){}
+    card.style.transform=`translate(${dx}px,${dy*0.2}px) rotate(${dx/18}deg)`;L.style.opacity=Math.max(0,Math.min(1,dx/90));N.style.opacity=Math.max(0,Math.min(1,-dx/90))});
+  const end=()=>{if(!drag)return;drag=false;if(Math.abs(dx)>window.innerWidth*0.22||Math.abs(dx)>110){decide(dx>0?1:-1)}else{card.classList.add("snap");card.style.transform="";L.style.opacity=0;N.style.opacity=0}};
+  card.addEventListener("pointerup",end);card.addEventListener("pointercancel",end);
+}
+function filtersUI(){
+  const chip=(k,lab,on)=>`<button class="chip" data-k="${k}" aria-pressed="${on}">${esc(lab)}</button>`;
+  $("filters").innerHTML=Object.entries(CATS).map(([k,v])=>chip("cat:"+k,v[0],F.cats.includes(k))).join("")+'<span class="sep"></span>'+
+    RANGES.map(([k,v])=>chip("range:"+k,v,F.range===k)).join("")+chip("core","只看 ★ 核心",F.core)+'<span class="sep"></span><button class="tb" id="fDone">完成</button>';
+}
+$("filters").addEventListener("click",e=>{
+  if(e.target.id==="fDone"){$("filters").classList.remove("open");$("fBtn").setAttribute("aria-expanded",false);return}
+  const b=e.target.closest(".chip");if(!b)return;const[k,v]=b.dataset.k.split(":");
+  if(k==="cat"){F.cats=F.cats.includes(v)?F.cats.filter(x=>x!==v):[...F.cats,v]}else if(k==="range"){F.range=v}else{F.core=!F.core}
+  store.set("ccl_swipe_filter",F);filtersUI();HIST=[];build();
+});
+$("fBtn").addEventListener("click",()=>{const o=$("filters").classList.toggle("open");$("fBtn").setAttribute("aria-expanded",o)});
+$("like").addEventListener("click",()=>decide(1));
+$("nope").addEventListener("click",()=>decide(-1));
+$("undo").addEventListener("click",undo);
+$("reset").addEventListener("click",()=>{SEEN={};store.set("ccl_swipe_seen",SEEN);HIST=[];build();toast("跳过的已全部放回")});
+function favRows(){return ITEMS.filter(it=>FAVS.has(it.url))}
+function openFav(){
+  const rows=favRows();
+  $("favList").innerHTML=rows.length?rows.map(it=>`<div class="li"><div><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a><p>${esc(it.authors)} · ${esc(it.venue)} · ${esc(it.date)}</p></div><button data-rm="${esc(it.url)}" aria-label="移出收藏">✕</button></div>`).join(""):'<p class="help">还没有收藏，右滑一张试试。</p>';
+  $("favSheet").classList.add("open");
+}
+$("favBtn").addEventListener("click",openFav);
+$("closeFav").addEventListener("click",()=>$("favSheet").classList.remove("open"));
+$("favSheet").addEventListener("click",e=>{if(e.target===$("favSheet"))$("favSheet").classList.remove("open");const b=e.target.closest("[data-rm]");if(b){FAVS.delete(b.dataset.rm);store.set("ccl_favs",[...FAVS]);openFav();build()}});
+$("copyFav").addEventListener("click",async()=>{
+  const txt=favRows().map(it=>`${it.authors} (${it.date.slice(0,4)}). ${it.title}. ${it.venue}. doi: ${doiOf(it)}`).join("\n");
+  if(!txt){toast("收藏是空的");return}
+  try{await navigator.clipboard.writeText(txt);toast("已复制 "+favRows().length+" 条")}catch(e){toast("浏览器不让复制，请长按手动选")}
+});
+document.addEventListener("keydown",e=>{if($("favSheet").classList.contains("open"))return;if(e.key==="ArrowRight")decide(1);else if(e.key==="ArrowLeft")decide(-1);else if(e.key==="z"||e.key==="Z")undo();else if(e.key===" "){e.preventDefault();const c=$("deck").querySelector(".card:last-child");if(c)showAbs(c)}});
+Promise.all([fetch("data.json",{cache:"no-store"}).then(r=>r.json()),fetch("journals.json").then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,j])=>{
+  JOUR=(j&&j.journals)||{};
+  ITEMS=(d.items||[]).slice().sort((a,b)=>((b.added||b.date)+b.date).localeCompare((a.added||a.date)+a.date));
+  LATEST=ITEMS.length?(ITEMS[0].added||ITEMS[0].date):"";
+  filtersUI();build();
+}).catch(()=>{$("deck").innerHTML='<div class="empty"><b>数据没载入</b><span>刷新一下试试。</span></div>';$("count").textContent=""});
+}
+</script>
+</body>
+</html>
