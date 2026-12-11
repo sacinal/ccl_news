@@ -1,8 +1,7 @@
 name: Update figures for swipe reader
 on:
-  push:
-    branches: [main]
-    paths: [data.json]
+  schedule:
+    - cron: "17 9 * * *"   # 每天 UTC 9:17（美东凌晨 4 点左右），在每日更新任务推送完之后跑，避免推送冲突
   workflow_dispatch:
 permissions:
   contents: write
