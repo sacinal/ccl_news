@@ -89,10 +89,20 @@ nav{display:flex;justify-content:center;gap:18px;padding:6px 0 14px}
 .sheet>div{background:var(--card);width:100%;max-width:560px;max-height:86vh;border-radius:18px 18px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
 .sheet h3{margin:0 0 8px;font-size:18px;display:flex;align-items:center;gap:8px}.sheet h3 span{flex:1}
 .list{overflow-y:auto;flex:1}
-.li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:flex-start}
-.li div{flex:1}.li a{color:var(--ink);text-decoration:none;font-weight:600}
-.li p{margin:2px 0 0;font-size:13px;color:var(--mute)}
-.li button{border:0;background:none;color:var(--mute);min-width:44px;min-height:44px}
+.li{padding:12px 0;border-bottom:1px solid var(--line)}
+.li .m{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;color:var(--mute);margin-bottom:4px}
+.li .t{font-weight:600;font-size:15px;line-height:1.4;overflow-wrap:anywhere}
+.li .z{font-size:14px;color:var(--acc);margin-top:2px}
+.li p{margin:3px 0 0;font-size:13px;color:var(--mute)}
+.li .acts{display:flex;gap:6px;margin-top:8px}
+.li .acts>*{flex:1;min-height:38px;border:1px solid var(--line);border-radius:10px;background:transparent;font-size:14px;color:var(--ink);text-decoration:none;display:flex;align-items:center;justify-content:center}
+.li .acts .rm{flex:0 0 64px;color:var(--mute)}
+.fbar{display:flex;gap:6px;margin-bottom:8px}
+.fbar input{flex:1;min-height:40px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font-size:16px;background:var(--bg);color:var(--ink)}
+.fbar select{min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:14px;padding:0 6px}
+.fcats{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;margin-bottom:4px}.fcats .chip{flex:none}
+.exp{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 10px}
+.exp .tb{flex:1;justify-content:center}
 .big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 14px}
 .big div{background:var(--soft);border-radius:14px;padding:10px;text-align:center}
 .big b{display:block;font-size:26px;line-height:1.1;color:var(--acc)}.big span{font-size:12px;color:var(--mute)}
@@ -144,7 +154,11 @@ nav{display:flex;justify-content:center;gap:18px;padding:6px 0 14px}
   <button class="rb sm" id="reset" title="把跳过的放回来" aria-label="把跳过的重新放回">⟲</button>
 </nav>
 <div class="sheet" id="favSheet"><div>
-  <h3><span>我的收藏</span><button class="tb" id="copyFav">复制列表</button><button class="tb" data-close>关闭</button></h3>
+  <h3><span id="favTitle">我的收藏</span><button class="tb" data-close>关闭</button></h3>
+  <div class="fbar"><input id="favQ" type="search" placeholder="搜标题、作者、期刊、标签" aria-label="搜索收藏"><select id="favSort" aria-label="排序"><option value="fav">最近收藏</option><option value="date">发表日期</option><option value="cat">按类别</option></select></div>
+  <div class="fcats" id="favCats"></div>
+  <div class="exp"><button class="tb" data-exp="cite">复制全部</button><button class="tb" data-exp="doi">只复制 DOI</button><button class="tb" data-exp="link">只复制链接</button></div>
+  <p class="ringtxt" style="margin:-4px 0 8px;font-weight:400">复制的是当前筛选出的收藏。DOI 列表可以粘进 Zotero 的「通过标识符添加」一次导入。</p>
   <div class="list" id="favList"></div>
 </div></div>
 <div class="sheet" id="statSheet"><div>
@@ -183,6 +197,7 @@ const ymd=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+Stri
 const today=()=>ymd(new Date());
 const dayShift=(s,n)=>{const d=new Date(s+"T12:00:00");d.setDate(d.getDate()+n);return ymd(d)};
 const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
+let FT=store.get("ccl_fav_time",{}),FQ="",FCAT="";
 let ITEMS=[],JOUR={},FAVS=new Set(store.get("ccl_favs",[])),SEEN=store.get("ccl_swipe_seen",{}),HIST=[],QUEUE=[],LATEST="",sinceQuiz=0,QUIZ=null;
 const F=Object.assign({cats:[],core:false,range:"30"},store.get("ccl_swipe_filter",{}));
 const G=Object.assign({xp:0,total:0,goal:20,log:{},badges:{},cats:{},favTotal:0,coreFav:0,eyeFav:0,qRight:0,qTotal:0,goalsMet:0,bestStreak:0,owl:false,zhUsed:0},store.get("ccl_game",{}));
@@ -246,7 +261,7 @@ function cardHTML(it,k){
   <p class="venue">${esc(it.venue)}</p>
   <div class="tags">${(it.tags||[]).map(t=>`<span>${esc(t)}</span>`).join("")}</div>
   <div class="abs"><span class="hint">摘要加载中…</span></div>
-  <div class="row"><button type="button" data-zh aria-pressed="false">中文</button><a href="${esc(it.url)}" target="_blank" rel="noopener">打开原文 ↗</a></div>
+  <div class="row"><button type="button" data-zh aria-pressed="false">中文</button><button type="button" data-copy>复制</button><a href="${esc(it.url)}" target="_blank" rel="noopener">打开原文 ↗</a></div>
   </div></div>`;
 }
 /* ---------- 小测验 ---------- */
@@ -337,7 +352,7 @@ function decide(dir){
   if(QUIZ){if(!$("qgo").hidden){QUIZ=null;render()}return}
   const it=QUEUE[0];if(!it)return;
   const card=$("deck").querySelector(".card:last-child");
-  if(dir>0){FAVS.add(it.url);store.set("ccl_favs",[...FAVS]);toast("已收藏")}else{SEEN[it.url]=Date.now();store.set("ccl_swipe_seen",SEEN)}
+  if(dir>0){FAVS.add(it.url);store.set("ccl_favs",[...FAVS]);FT[it.url]=Date.now();store.set("ccl_fav_time",FT);toast("已收藏")}else{SEEN[it.url]=Date.now();store.set("ccl_swipe_seen",SEEN)}
   HIST.push({url:it.url,dir});buzz(12);countSwipe(it,dir>0);
   const go=()=>{QUEUE.shift();counts();sinceQuiz++;if(sinceQuiz>=8&&QUEUE.length){sinceQuiz=0;QUIZ=makeQuiz()}render()};
   if(card){card.classList.add("fly");card.style.transform=`translate(${dir*innerWidth}px,40px) rotate(${dir*24}deg)`;card.style.opacity="0";setTimeout(go,260)}else go();
@@ -352,6 +367,7 @@ function undo(){
 function bind(card){
   if(!card)return;
   card.querySelector("[data-zh]").addEventListener("click",()=>toggleZh(card));
+  card.querySelector("[data-copy]").addEventListener("click",()=>{const it=ITEMS.find(x=>x.url===card.dataset.url);if(it)copyText(oneCite(it),"已复制标题、出处和链接，可以粘到电脑上打开")});
   let x0=0,y0=0,dx=0,drag=false,id=null;
   const L=card.querySelector(".stamp.like"),N=card.querySelector(".stamp.nope");
   card.addEventListener("pointerdown",e=>{if(e.target.closest("a,button,.abs"))return;drag=true;id=e.pointerId;x0=e.clientX;y0=e.clientY;dx=0;card.classList.remove("snap")});
@@ -379,17 +395,44 @@ $("undo").addEventListener("click",undo);
 $("reset").addEventListener("click",()=>{SEEN={};store.set("ccl_swipe_seen",SEEN);HIST=[];QUIZ=null;build();toast("跳过的已全部放回")});
 
 const favRows=()=>ITEMS.filter(it=>FAVS.has(it.url));
-function openFav(){
-  const rows=favRows();
-  $("favList").innerHTML=rows.length?rows.map(it=>`<div class="li"><div><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a><p>${esc(it.authors)} · ${esc(it.venue)} · ${esc(it.date)}</p></div><button data-rm="${esc(it.url)}" aria-label="移出收藏">✕</button></div>`).join(""):'<p class="ringtxt">还没有收藏，右滑一张试试。</p>';
-  $("favSheet").classList.add("open");
+function zhCached(t){return store.get("ccl_zh_"+hash(t),null)}
+function oneCite(it){return `${it.title}\n${it.authors||"—"} (${it.date.slice(0,4)}). ${it.venue}.\n${it.url}`}
+async function copyText(txt,msg){
+  let ok=false;
+  try{await navigator.clipboard.writeText(txt);ok=true}catch(e){}
+  if(!ok){try{const ta=document.createElement("textarea");ta.value=txt;ta.setAttribute("readonly","");ta.style.cssText="position:fixed;top:0;left:0;opacity:0";document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,txt.length);ok=document.execCommand("copy");ta.remove()}catch(e){}}
+  toast(ok?msg:"复制失败，请长按文字手动复制");
 }
+function favView(){
+  const q=FQ.toLowerCase(),sort=$("favSort").value;
+  let rows=favRows().filter(it=>(!FCAT||it.cat===FCAT)&&(!q||[it.title,it.authors,it.venue,(it.tags||[]).join(" "),zhCached(it.title)||""].join(" ").toLowerCase().includes(q)));
+  if(sort==="fav")rows.sort((a,b)=>(FT[b.url]||0)-(FT[a.url]||0));
+  else if(sort==="date")rows.sort((a,b)=>b.date.localeCompare(a.date));
+  else rows.sort((a,b)=>Object.keys(CATS).indexOf(a.cat)-Object.keys(CATS).indexOf(b.cat)||b.date.localeCompare(a.date));
+  return rows;
+}
+function renderFav(){
+  const all=favRows(),rows=favView();
+  $("favTitle").textContent="我的收藏（"+all.length+"）";
+  const cc={};for(const it of all)cc[it.cat]=(cc[it.cat]||0)+1;
+  $("favCats").innerHTML=`<button class="chip" data-fc="" aria-pressed="${!FCAT}">全部 ${all.length}</button>`+Object.keys(CATS).filter(c=>cc[c]).map(c=>`<button class="chip" data-fc="${c}" aria-pressed="${FCAT===c}">${esc(CATS[c][0])} ${cc[c]}</button>`).join("");
+  $("favList").innerHTML=rows.length?rows.map(it=>{const c=CATS[it.cat]||["其他","#777"],z=zhCached(it.title);return `<div class="li">
+    <div class="m"><span class="cat" style="background:${c[1]}">${esc(c[0])}</span>${it.core?'<span class="core">★ 核心</span>':""}<span>${esc(it.date)}</span>${idxOf(it.venue).map(x=>`<span class="idx">${esc(x)}</span>`).join("")}</div>
+    <div class="t">${esc(it.title)}</div>${z?`<div class="z">${esc(z)}</div>`:""}
+    <p>${esc(it.authors||"—")} · <i>${esc(it.venue)}</i></p>
+    <div class="acts"><button data-cp="${esc(it.url)}">复制</button><a href="${esc(it.url)}" target="_blank" rel="noopener">打开原文 ↗</a><button class="rm" data-rm="${esc(it.url)}">移除</button></div></div>`}).join(""):`<p class="ringtxt">${all.length?"没有符合条件的收藏。":"还没有收藏，右滑一张试试。"}</p>`;
+}
+function openFav(){FQ="";FCAT="";$("favQ").value="";renderFav();$("favSheet").classList.add("open")}
 $("favBtn").addEventListener("click",openFav);
-$("favSheet").addEventListener("click",e=>{const b=e.target.closest("[data-rm]");if(b){FAVS.delete(b.dataset.rm);store.set("ccl_favs",[...FAVS]);openFav();build()}});
-$("copyFav").addEventListener("click",async()=>{
-  const txt=favRows().map(it=>`${it.authors} (${it.date.slice(0,4)}). ${it.title}. ${it.venue}. doi: ${doiOf(it)}`).join("\n");
-  if(!txt){toast("收藏是空的");return}
-  try{await navigator.clipboard.writeText(txt);toast("已复制 "+favRows().length+" 条")}catch(e){toast("浏览器不让复制")}
+$("favQ").addEventListener("input",e=>{FQ=e.target.value.trim();renderFav()});
+$("favSort").addEventListener("change",renderFav);
+$("favSheet").addEventListener("click",e=>{
+  const fc=e.target.closest("[data-fc]");if(fc){FCAT=fc.dataset.fc;renderFav();return}
+  const cp=e.target.closest("[data-cp]");if(cp){const it=ITEMS.find(x=>x.url===cp.dataset.cp);if(it)copyText(oneCite(it),"已复制，可以粘到电脑上打开");return}
+  const rm=e.target.closest("[data-rm]");if(rm){const u=rm.dataset.rm;FAVS.delete(u);delete FT[u];store.set("ccl_favs",[...FAVS]);store.set("ccl_fav_time",FT);renderFav();build();toast("已移出收藏");return}
+  const ex=e.target.closest("[data-exp]");if(ex){const rows=favView();if(!rows.length){toast("没有可复制的收藏");return}
+    const k=ex.dataset.exp,txt=k==="cite"?rows.map(oneCite).join("\n\n"):k==="doi"?rows.map(doiOf).join("\n"):rows.map(it=>it.url).join("\n");
+    copyText(txt,"已复制 "+rows.length+" 条"+(k==="doi"?"，在 Zotero 里点「通过标识符添加」粘贴即可":""))}
 });
 function badgeSVG(on,i){const c=on?Object.values(CATS)[i%7][1]:"#999";return `<svg width="38" height="38" viewBox="0 0 38 38"><path d="M19 2l15 8v18l-15 8-15-8V10z" fill="${c}"/><path d="M19 10l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#fff" opacity=".9"/></svg>`}
 function openStats(){
