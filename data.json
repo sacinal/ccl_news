@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:17:55-05:00",
+ "updated": "2026-12-13T00:10:52-05:00",
  "window_note": "每日自动更新 · 保留近一年",
  "items": [
   {
@@ -5249,19 +5249,6 @@
    "added": "2026-11-18"
   },
   {
-   "date": "2025-12-12",
-   "authors": "—",
-   "title": "Metaphor in Web-based Promotional Tourism Discourse: A Quantitative Exploration",
-   "venue": "Online Journal of Humanities – ETAGTSU",
-   "url": "https://doi.org/10.55804/jtsu2346-8149.2025.09.02",
-   "cat": "metaphor",
-   "core": false,
-   "tags": [
-    "旅游话语"
-   ],
-   "added": "2026-11-18"
-  },
-  {
    "date": "2026-08-28",
    "authors": "Li et al.",
    "title": "Embodiment, Metaphor, and Anchoring: The Multimodal Construction Logic of News Value in Teaching Discourse",
@@ -6307,19 +6294,6 @@
    "added": "2026-11-18"
   },
   {
-   "date": "2025-12-12",
-   "authors": "Gelovani et al.",
-   "title": "Conceptual Metaphors of Soul in Philosophical Discourse",
-   "venue": "Online Journal of Humanities – ETAGTSU",
-   "url": "https://doi.org/10.55804/jtsu2346-8149.2025.09.03",
-   "cat": "metaphor",
-   "core": false,
-   "tags": [
-    "概念隐喻"
-   ],
-   "added": "2026-11-18"
-  },
-  {
    "date": "2026-10-22",
    "authors": "Rezazadeh et al.",
    "title": "Conceptual Metaphors of 'Faith' in the Quran",
@@ -7251,19 +7225,6 @@
    "venue": "International Encyclopedia of Language and Linguistics, 3rd ed.",
    "url": "https://doi.org/10.1016/b978-0-323-95504-1.40024-4",
    "cat": "theory",
-   "core": false,
-   "tags": [
-    "转喻"
-   ],
-   "added": "2026-11-18"
-  },
-  {
-   "date": "2025-12-12",
-   "authors": "Barque",
-   "title": "Is metonymy really more regular than metaphor? A first investigation into the French Lexicon",
-   "venue": "Neophilologica",
-   "url": "https://doi.org/10.31261/neo.2025.37.03",
-   "cat": "multi",
    "core": false,
    "tags": [
     "转喻"
@@ -10860,19 +10821,6 @@
    ]
   },
   {
-   "date": "2025-12-12",
-   "added": "2026-11-25",
-   "title": "From Knowledge to Practice: A Critical Discourse Analysis of Teacher-Student Classroom Discourse",
-   "authors": "Sapkota et al.",
-   "venue": "Kalika Journal of Multidisciplinary Research",
-   "url": "https://doi.org/10.3126/kjmr.v3i1.87320",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA"
-   ]
-  },
-  {
    "date": "2026-01-31",
    "added": "2026-11-25",
    "title": "NARRATIVE DISCOURSE AND EXPLOITATION IN KURDISH TRADE ADVERTISING: A CRITICAL DISCOURSE ANALYSIS (CDA)",
@@ -11600,21 +11548,6 @@
    "cat": "adj",
    "core": false,
    "tags": [
-    "社交媒体",
-    "媒体话语"
-   ]
-  },
-  {
-   "date": "2025-12-12",
-   "added": "2026-11-25",
-   "title": "Artificial intelligence and digital Nationalism: A social media discourse analysis",
-   "authors": "Li et al.",
-   "venue": "Technology in Society",
-   "url": "https://doi.org/10.1016/j.techsoc.2025.103197",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "民族主义",
     "社交媒体",
     "媒体话语"
    ]
@@ -13365,20 +13298,6 @@
     "CDA",
     "性别",
     "评价·立场"
-   ]
-  },
-  {
-   "date": "2025-12-12",
-   "added": "2026-11-25",
-   "title": "A Multimodal Critical Discourse analysis of Peter Tosh’s “Mama Africa” album",
-   "authors": "Amenorvi",
-   "venue": "African Music : Journal of the International Library of African Music",
-   "url": "https://doi.org/10.21504/amj.131.2512",
-   "cat": "multi",
-   "core": false,
-   "tags": [
-    "CDA",
-    "多模态"
    ]
   },
   {
@@ -15223,19 +15142,6 @@
    "core": false,
    "tags": [
     "极化"
-   ]
-  },
-  {
-   "date": "2025-12-12",
-   "added": "2026-11-25",
-   "title": "A Discursive Turn in Journalism Studies? A Systematic Review of Discourse Analysis in Leading Journalism Journals",
-   "authors": "Vaarala et al.",
-   "venue": "Journalism Studies",
-   "url": "https://doi.org/10.1080/1461670x.2025.2600439",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "新闻"
    ]
   },
   {
@@ -17885,21 +17791,6 @@
    ]
   },
   {
-   "date": "2025-12-12",
-   "added": "2026-11-25",
-   "title": "Arts as resistance to ethnic cleansing: a multimodal discourse analysis of political cartoons on Trump's Gaza displacement plan",
-   "authors": "Lulu",
-   "venue": "Media International Australia",
-   "url": "https://doi.org/10.1177/1329878x251406239",
-   "cat": "multi",
-   "core": false,
-   "tags": [
-    "多模态",
-    "特朗普",
-    "巴以"
-   ]
-  },
-  {
    "date": "2026-02-12",
    "added": "2026-11-25",
    "title": "Constructing excellence in multilingual education: a corpus-assisted critical discourse study of Scotland’s language education policy",
@@ -19557,21 +19448,6 @@
    "cat": "adj",
    "core": false,
    "tags": [
-    "政治话语"
-   ]
-  },
-  {
-   "date": "2025-12-12",
-   "added": "2026-11-25",
-   "title": "THE ROLE OF DISCURSIVE STRATEGIES IN CONSTRUCTING POLITICAL LEGITIMACY: A CRITICAL DISCOURSE ANALYSIS OF MARYAM NAWAZ SHARIF'S INAUGURAL SPEECH",
-   "authors": "Rahman",
-   "venue": "Zenodo preprint",
-   "url": "https://doi.org/10.5281/zenodo.17910000",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "演讲",
     "政治话语"
    ]
   },
@@ -46288,20 +46164,6 @@
    ]
   },
   {
-   "date": "2025-12-12",
-   "added": "2026-11-25",
-   "title": "'Say no genocide': discursive constructions of violence and identities around Gaza",
-   "authors": "Collins et al.",
-   "venue": "Acta Academica: Critical views on society, culture and politics",
-   "url": "https://doi.org/10.38140/aa.v57i2.10212",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "巴以",
-    "身份"
-   ]
-  },
-  {
    "date": "2026-02-18",
    "added": "2026-11-25",
    "title": "The Discursive Construction of Bulgaria’s Image in Margaret Thatcher’s Public Statements",
@@ -63678,6 +63540,442 @@
     "宣传",
     "杂志",
     "解放运动"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "Pragramatic analysis of metaphor in some burundian epic poems.\"amazina y'ubuhizi\"",
+   "authors": "Simbananiye",
+   "venue": "Thesis / dissertation",
+   "url": "https://doi.org/10.71105/dub.1635",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "史诗",
+    "隐喻",
+    "语用"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "Gendering through songs : an analysis of gender discourse and performativity in selected rundi wedding songs",
+   "authors": "Ininahazwe",
+   "venue": "Thesis / dissertation",
+   "url": "https://doi.org/10.71105/dub.882",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "性别话语",
+    "婚礼歌曲"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-13",
+   "title": "The Mismatch Between Meaning and Message: Cycling Motivations and Advocacy Discourse in a Low-Cycling City",
+   "authors": "Jennings et al.",
+   "venue": "SSRN preprint",
+   "url": "https://doi.org/10.2139/ssrn.7767238",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "倡导话语",
+    "骑行"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-13",
+   "title": "Discord Is Still a Chord: A Mixed-Methods Analysis of Discourse Networks, Brokerage, and the Fiscal Consequences of Fracking Policy in the Delaware River Basin",
+   "authors": "Noh",
+   "venue": "Thesis / dissertation",
+   "url": "https://doi.org/10.54014/f2ta-3rfm",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "话语网络",
+    "政策"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-13",
+   "title": "Framing the Review: Representations and Judgments in Language Models",
+   "authors": "Xu",
+   "venue": "Research Square preprint",
+   "url": "https://doi.org/10.21203/rs.3.rs-11818838/v1",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "框架",
+    "大模型"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-13",
+   "title": "Framing of US Nuclear Policy in the Context of NATO’s Deterrence and Defence Posture Adaptation: a Case Study of the Baltic States (2014–2024). Summary of the Doctoral Thesis",
+   "authors": "Vargulis",
+   "venue": "Thesis / dissertation",
+   "url": "https://doi.org/10.25143/prom-rsu_2026-33_dts",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "核政策",
+    "北约"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-13",
+   "title": "Cross-Platform Sentiment Analysis of Public Policy Discourse on YouTube and TikTok Using TF-IDF and Support Vector Machine",
+   "authors": "Herjuna et al.",
+   "venue": "2026 IEEE International Conference on Innovation and Quality in Engineering and Technology (ICONIQ)",
+   "url": "https://doi.org/10.1109/iconiq71390.2026.11824875",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政策话语",
+    "社交媒体",
+    "情感分析"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "Same Figures, Different Headlines: Metaphor and the Choice of Comparison in UK Net Migration News",
+   "authors": "Aghamaliyeva",
+   "venue": "Acta Globalis Humanitatis et Linguarum",
+   "url": "https://doi.org/10.69760/aghel.026004034",
+   "cat": "metaphor",
+   "core": true,
+   "tags": [
+    "移民",
+    "新闻",
+    "隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "Translating Recurring Metaphors in Literary Fiction: A Critical Review of Human and Large Language Model Translation",
+   "authors": "Imanli",
+   "venue": "Acta Globalis Humanitatis et Linguarum",
+   "url": "https://doi.org/10.69760/aghel.026004030",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "隐喻翻译",
+    "大模型",
+    "文学"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-13",
+   "title": "Discourse Reconstruction and Gender Expression: A Study on the Chinese Translation of Film Titles Involving Female Images",
+   "authors": "He",
+   "venue": "Advances in Social Science, Education and Humanities Research (Atlantis Press)",
+   "url": "https://doi.org/10.2991/978-94-6239-895-5_21",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "性别",
+    "片名翻译"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-13",
+   "title": "Metaphors of Appreciation for Cultural Regeneration: Nurturing the Orchid",
+   "authors": "Ardzejewska et al.",
+   "venue": "Australian Journal of Environmental Education",
+   "url": "https://doi.org/10.1017/aee.2026.10220",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "隐喻",
+    "文化复兴"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "Divided discourse across campuses: Methodological refinement and reciprocity in latrinalia research",
+   "authors": "Marine",
+   "venue": "Discourse Studies",
+   "url": "https://doi.org/10.1177/14614456261510890",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "厕所涂鸦",
+    "方法论"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-13",
+   "title": "Suspicious wealth, dignified poverty: Practical judgements in the Balkan proverbial discourse",
+   "authors": "Tserpes",
+   "venue": "Everyday life in short folklore forms (ZRC SAZU)",
+   "url": "https://doi.org/10.3986/9789610511977_04",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "谚语",
+    "巴尔干"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-13",
+   "title": "From a slip of the tongue to newslore: A proverb variant complex in digital commentary discourse",
+   "authors": "Đorđević Belić et al.",
+   "venue": "Everyday life in short folklore forms (ZRC SAZU)",
+   "url": "https://doi.org/10.3986/9789610511977_15",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "谚语",
+    "网络评论"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-13",
+   "title": "Hadis, Feminism, and Women’s Jogging Attire in Digital Religious Discourse: A Netnographic Study of the Tik Tok Content @heyindzar",
+   "authors": "Almafaza et al.",
+   "venue": "IJoIS: Indonesian Journal of Islamic Studies",
+   "url": "https://doi.org/10.59525/ijois.2188",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "宗教话语",
+    "TikTok",
+    "女性主义"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "The Semantic and Grammatical Notions of Metaphorical and Personified Non-living Entities in English and Odia: A Cross-Linguistic Contrast",
+   "authors": "Dash",
+   "venue": "Indian Journal of Language and Linguistics",
+   "url": "https://doi.org/10.54392/ijll2644",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "拟人",
+    "英语-奥里亚语",
+    "对比"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-13",
+   "title": "FRAMING INTERSECTIONAL IDENTITY IN CHIMAMANDA NGOZI ADICHIES AMERICANAH",
+   "authors": "Jules Kouakou",
+   "venue": "International Journal of Advanced Research",
+   "url": "https://doi.org/10.21474/ijar01/24626",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "身份",
+    "文学"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-13",
+   "title": "The emergence and framing of long-term care on the international level: the United Nations and the European Union in comparison",
+   "authors": "Sternkopf et al.",
+   "venue": "International Journal of Care and Caring",
+   "url": "https://doi.org/10.1332/23978821y2026d000000208",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "长期照护",
+    "国际组织"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "Critical Discourse Analysis of Appraisal Theory in the Political Text of King Charles Iii’s 2026 Address to the United States Congress",
+   "authors": "Jaafar",
+   "venue": "International Journal of Multidisciplinary Research and Growth Evaluation",
+   "url": "https://doi.org/10.54660/.ijmrge.2026.7.5s.338-345",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "评价理论",
+    "CDA",
+    "演讲"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-13",
+   "title": "Effects of Visual Form on Visual Attention and Aesthetic Preference in the Visual Communication of Cultural Heritage: An Eye-Tracking Study of Posters Visualizing Jingmai Mountain Tea Culture",
+   "authors": "Qin et al.",
+   "venue": "Journal of Eye Movement Research",
+   "url": "https://doi.org/10.3390/jemr19060142",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "眼动",
+    "海报",
+    "视觉传播"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-13",
+   "title": "Diversity Discourse in RDS and Responses to the Federal Judicial Questionnaire",
+   "authors": "Lawrence et al.",
+   "venue": "Journal of Law and Social Policy",
+   "url": "https://doi.org/10.60082/0829-3929.1541",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "多元话语",
+    "司法"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "How Do Words and Images Promote Local Tourism? A Multimodal Discourse Analysis of Banyumas Instagram Reels",
+   "authors": "Puspita Sari et al.",
+   "venue": "Language, Technology, and Social Media",
+   "url": "https://doi.org/10.70211/ltsm.3026-7196.855",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "旅游",
+    "Instagram"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-13",
+   "title": "Constructing the Inclusion of Culturally Diverse Students: A Critical Discourse Analysis of Two of Malta’s National Education Documents",
+   "authors": "Chircop",
+   "venue": "Navigating Inclusion Through Empowering Educational Leaders for Diversity (Springer)",
+   "url": "https://doi.org/10.1007/978-3-032-33766-5_15",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "教育政策",
+    "包容"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-13",
+   "title": "ASSESSMENT OF FRAMING OF THE ACADEMIC STAFF UNION OF UNIVERSITIES (ASUU) STRIKE OF 2022 BY SELECTED ONLINE NIGERIAN NEWSPAPERS",
+   "authors": "Dansoho et al.",
+   "venue": "Nigerian Journal of Communication Review",
+   "url": "https://doi.org/10.83969/yj565f85",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻框架",
+    "罢工"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "added": "2026-12-13",
+   "title": "Framing Conflict-Related Misinformation on Social Media: A Documentary Analysis of the March 2025 Kano Reprisal-Attack Rumour on X and Facebook.",
+   "authors": "Suwaid",
+   "venue": "Nigerian Journal of Communication Review",
+   "url": "https://doi.org/10.83969/279rkv12",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "虚假信息",
+    "社交媒体"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "Organising empty signifiers: Bringing political discourse theory into dialogue with social practice theory",
+   "authors": "Böhm et al.",
+   "venue": "Organization",
+   "url": "https://doi.org/10.1177/13505084261512101",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政治话语理论",
+    "空洞能指"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-13",
+   "title": "Humor and Criticism by Paracomika in Political Memes: A Sara Mills Critical Discourse Analysis",
+   "authors": "Frisyi Fitriyani Fauziyah et al.",
+   "venue": "Pragmatik : Jurnal Rumpun Ilmu Bahasa dan Pendidikan",
+   "url": "https://doi.org/10.61132/pragmatik.v4i4.3239",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "表情包",
+    "政治幽默",
+    "CDA"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "MERCURY: Metaphor Evidence Reasoning with Cross-View Consistency and Equivariance-Constrained Calibration",
+   "authors": "Lou et al.",
+   "venue": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+   "url": "https://doi.org/10.1145/3862739.3863243",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "隐喻理解",
+    "多模态",
+    "推理模型"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "title": "Detecting anthropomorphization of artificial intelligence in YouTube discourse using multi-label machine learning",
+   "authors": "Raza et al.",
+   "venue": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-026-83248-1",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "拟人化",
+    "人工智能",
+    "机器学习"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-13",
+   "title": "The dilemma of linguistic ambivalence and linguistic ideologies in the South African higher education sector: Can translanguaging be of benefit?",
+   "authors": "Ndebele",
+   "venue": "South African Journal of African Languages",
+   "url": "https://doi.org/10.1080/02572117.2026.2728996",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "语言意识形态",
+    "超语言"
    ]
   }
  ]
