@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:10:52-05:00",
+ "updated": "2026-12-14T00:12:59-05:00",
  "window_note": "每日自动更新 · 保留近一年",
  "items": [
   {
@@ -6870,21 +6870,6 @@
    "core": false,
    "tags": [
     "谚语",
-    "概念隐喻"
-   ],
-   "added": "2026-11-18"
-  },
-  {
-   "date": "2025-12-13",
-   "authors": "Chen et al.",
-   "title": "Exploring cross-cultural conceptual metaphors in Chinese and English table tennis news discourse",
-   "venue": "Sport in Society",
-   "url": "https://doi.org/10.1080/17430437.2025.2599350",
-   "cat": "metaphor",
-   "core": false,
-   "tags": [
-    "新闻话语",
-    "汉语/中国",
     "概念隐喻"
    ],
    "added": "2026-11-18"
@@ -20450,21 +20435,6 @@
     "CDA",
     "语料库",
     "性别"
-   ]
-  },
-  {
-   "date": "2025-12-13",
-   "added": "2026-11-25",
-   "title": "Legitimation of Climate Change Adaptation Policies in Norway: Intersections Between Societal Planning, Technological-Administrative, and Societal Security Discourses",
-   "authors": "Neby et al.",
-   "venue": "Adapting to Climate Change (Springer)",
-   "url": "https://doi.org/10.1007/978-3-032-07136-1_5",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "气候环境",
-    "合法化",
-    "政策话语"
    ]
   },
   {
@@ -63976,6 +63946,411 @@
    "tags": [
     "语言意识形态",
     "超语言"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "Mapping The Hyena Onto Human Behaviour: A Conceptual Metaphor Analysis Of Xitsonga Proverbial Discourse",
+   "authors": "Maluleke",
+   "venue": "Language Literacy: Journal of Linguistics, Literature, and Language Teaching",
+   "url": "https://doi.org/10.30743/ll.v10i2.14339",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "概念隐喻",
+    "谚语",
+    "动物隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "title": "Peculiarities In Translating Metaphorical Terms With Colour Lexical Units",
+   "authors": "Brazauskaitė-Zubavičienė et al.",
+   "venue": "Language, Individual & Society",
+   "url": "https://doi.org/10.62991/lis1003576",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "隐喻翻译",
+    "颜色词",
+    "术语"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-14",
+   "title": "Conceptual Models and Image Schemas in the Study of Religion: Towards a Grammar of Theorizing",
+   "authors": "Davidsen",
+   "venue": "Religious Belonging and Interreligious Encounters (Brill)",
+   "url": "https://doi.org/10.1163/9789004780408-016",
+   "cat": "theory",
+   "core": false,
+   "tags": [
+    "意象图式",
+    "宗教研究",
+    "理论模型"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "Multimodal Representation Of Kafka And Acheron As Female Characters In Honkai: Star Rail",
+   "authors": "Situmorang et al.",
+   "venue": "Language Literacy: Journal of Linguistics, Literature, and Language Teaching",
+   "url": "https://doi.org/10.30743/ll.v10i2.13932",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "游戏角色",
+    "性别表征"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-14",
+   "title": "Multimodal utterances form the Construction Grammar perspective – the case of Mam tego potąd!",
+   "authors": "Kraśnicka",
+   "venue": "Studia Neofilologiczne. Rozprawy językoznawcze",
+   "url": "https://doi.org/10.16926/sn.2026.22.05",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "构式语法",
+    "手势"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "How Audience Experience Shapes Song Interpretation: An Appraisal And Multimodal Analysis Of Yung Kai’s Blue",
+   "authors": "Dafa'uddin et al.",
+   "venue": "Language Literacy: Journal of Linguistics, Literature, and Language Teaching",
+   "url": "https://doi.org/10.30743/ll.v10i2.14095",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "评价理论",
+    "多模态",
+    "歌曲"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-14",
+   "title": "“Do you eat avocados?”: A multimodal analysis of dominance in conversation on Piers Morgan’s talk show",
+   "authors": "Zhang et al.",
+   "venue": "SocArXiv preprint",
+   "url": "https://doi.org/10.31235/osf.io/exv4c_v1",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "脱口秀",
+    "话语支配"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "added": "2026-12-14",
+   "title": "Beyond the Kebaya Multimodal Representations of Kartini in the Digital Age and Women’s Emancipation on Social Media",
+   "authors": "Nurlaila Tri Kemala",
+   "venue": "International Conference on Culture, Language, and Literature (ICCuLL)",
+   "url": "https://doi.org/10.83943/iccull.v2i1.1333",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "社交媒体",
+    "女性解放"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "Modality Strategies In Sunscreen Advertising: A Sara Mills Critical Discourse Analysis",
+   "authors": "Syahdana et al.",
+   "venue": "Language Literacy: Journal of Linguistics, Literature, and Language Teaching",
+   "url": "https://doi.org/10.30743/ll.v10i2.14461",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "广告",
+    "情态"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "title": "The Rhetoric Of Economic Reforms In Post-Communist Albania: A Critical Discourse Analysis",
+   "authors": "Cani",
+   "venue": "THE MEMBERSHIP OF BULGARIA IN THE EUROPEAN UNION YEARS LATER",
+   "url": "https://doi.org/10.37075/iscwe.2025.54",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "经济改革",
+    "政治修辞"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "Constructing Pre-Owned In Zalando’s German-Language Digital Discourse: A Critical Discourse Analysis",
+   "authors": "Bela et al.",
+   "venue": "Language Literacy: Journal of Linguistics, Literature, and Language Teaching",
+   "url": "https://doi.org/10.30743/ll.v10i2.14458",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "二手消费",
+    "数字话语"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "title": "Refugees as talent: Positive framing, subjectification, and benevolent discrimination",
+   "authors": "Lee et al.",
+   "venue": "Human Relations",
+   "url": "https://doi.org/10.1177/00187267261509499",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "难民",
+    "歧视"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "Subordinate Clauses As Framing Devices In Pinterpolitik’s Instagram Leads",
+   "authors": "Situmorang et al.",
+   "venue": "Language Literacy: Journal of Linguistics, Literature, and Language Teaching",
+   "url": "https://doi.org/10.30743/ll.v10i2.12788",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "从句",
+    "新闻导语"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "The Progressive Framing of a Common Defence Policy by Other Means",
+   "authors": "Wessel",
+   "venue": "European Foreign Affairs Review",
+   "url": "https://doi.org/10.54648/eerr2026044",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "欧盟防务",
+    "政策话语"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "title": "Cultural Ideology in the Representation of Gender Discourse on Social Media through Critical Discourse Analysis of Mubadalah Instagram Content",
+   "authors": "Paramitha et al.",
+   "venue": "Academic Journal of Da'wa and Communication",
+   "url": "https://doi.org/10.22515/ajdc.v7i1.12882",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "性别",
+    "社交媒体"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "title": "Social Media Framing of the Louis Vuitton–Molly Tea Trademark Dispute on Rednote",
+   "authors": "—",
+   "venue": "Journal of Sociology and Ethnology",
+   "url": "https://doi.org/10.23977/jsoce.2026.080302",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "社交媒体",
+    "商标纠纷"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-14",
+   "title": "Digital identity in political discourse: psychological mechanisms of agency and vulnerability",
+   "authors": "Onyshchuk et al.",
+   "venue": "Academic Visions",
+   "url": "https://doi.org/10.66556/2786-586x.61.onyshchuk-o",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政治话语",
+    "数字身份",
+    "能动性"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "Climate Change or Climate Crisis? Multilingual Framing of Environmental Risk and the Governance of Transnational Climate Education",
+   "authors": "Reazul Ahsan et al.",
+   "venue": "International Journal of Transnational Education and Governance (IJTEG)",
+   "url": "https://doi.org/10.83993/ijteg.2026.1.1.116",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "气候危机",
+    "多语"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "Framing Preventable Deaths: Agenda-Setting Dynamics and Network Structures on Platform X Following the Kanjuruhan and Itaewon Tragedies",
+   "authors": "Santoso et al.",
+   "venue": "Jurnal Komunikasi Malaysian Journal of Communication",
+   "url": "https://doi.org/10.17576/jkmjc-2026-4204-13",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "议程设置",
+    "社交媒体"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "title": "Public support for migration policies in new immigration countries: Evidence from framing and conjoint experiments in East Asia",
+   "authors": "Song et al.",
+   "venue": "International Political Science Review",
+   "url": "https://doi.org/10.1177/01925121261496496",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "框架效应",
+    "移民政策",
+    "联合实验"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "Playful Counter-Discourse As A Stance-Taking Practice: Indonesian Responses To Korean Criticism On X",
+   "authors": "Putri et al.",
+   "venue": "Language Literacy: Journal of Linguistics, Literature, and Language Teaching",
+   "url": "https://doi.org/10.30743/ll.v10i2.14219",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "反话语",
+    "立场",
+    "社交媒体"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "title": "The Construction of the Discourse of Madness as Social Criticism in Edan: A Critical Discourse Analysis by Teun A. van Dijk",
+   "authors": "Lephen et al.",
+   "venue": "Dance and Theatre Review",
+   "url": "https://doi.org/10.24821/dtr.v9i02.20824",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "van Dijk",
+    "疯癫话语"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "The Social Media Framing of Artificial Intelligence by ‘Mega-Influencer’ News Outlets: A Longitudinal, Multi-Platform Analysis of Sources, Trends, and Audience Sentiment",
+   "authors": "Bangero et al.",
+   "venue": "Studies in Media and Communication",
+   "url": "https://doi.org/10.11114/smc.v15i1.9606",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "人工智能",
+    "新闻媒体"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "Delegitimation Strategies In Getty Images’ Photojournalistic Representation Of The 2025 Indonesian Parliamentary Allowance Protests: A Multimodal Critical Discourse Analysis",
+   "authors": "Maisaroh et al.",
+   "venue": "Language Literacy: Journal of Linguistics, Literature, and Language Teaching",
+   "url": "https://doi.org/10.30743/ll.v10i2.13992",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态CDA",
+    "去合法化",
+    "新闻摄影"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "title": "From Blame to Institutional Distrust: Decoupling Doctrine from Pesantren in YouTube Discourse on Sexual Violence",
+   "authors": "Rasuki et al.",
+   "venue": "NUMadura: Journal of Islamic Studies, Social and Humanities",
+   "url": "https://doi.org/10.58790/2nmb5q33",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "YouTube",
+    "话语",
+    "制度信任"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "title": "Democratic and undemocratic discourse in encrypted spaces: analyzing authentic WhatsApp messages and user behavior during the 2024 Sri Lankan presidential election",
+   "authors": "Leu et al.",
+   "venue": "Journal of Information Technology & Politics",
+   "url": "https://doi.org/10.1080/19331681.2026.2771964",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政治话语",
+    "WhatsApp",
+    "选举"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "added": "2026-12-14",
+   "title": "Discursive Radicalization: An Exploratory Study Of Othering Within The Political Rhetoric On Migration",
+   "authors": "RAȚIU et al.",
+   "venue": "STYLES OF COMMUNICATION",
+   "url": "https://doi.org/10.31178/sc.18.2.06",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "他者化",
+    "移民",
+    "政治修辞"
    ]
   }
  ]
