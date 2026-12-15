@@ -1,0 +1,54 @@
+FIELD,BASIS,DESCRIPTION
+authfull,,author name
+inst_name,,institution name (large institutions only)
+cntry,,country associated with most recent institution
+np6025,,# papers 1960-2025
+firstyr,,year of first publication
+lastyr,,year of most recent publication
+rank (ns),self-citations excluded,rank based on composite score c
+nc2525 (ns),self-citations excluded,total cites 2025-2025
+h25 (ns),self-citations excluded,h-index as of end-2025
+hm25 (ns),self-citations excluded,hm-index as of end-2025
+nps (ns),self-citations excluded,number of single authored papers
+ncs (ns),self-citations excluded,total cites to single authored papers
+cpsf (ns),self-citations excluded,number of single+first authored papers
+ncsf (ns),self-citations excluded,total cites to single+first authored papers
+npsfl (ns),self-citations excluded,number of single+first+last authored papers
+ncsfl (ns),self-citations excluded,total cites to single+first+last authored papers
+c (ns),self-citations excluded,composite score
+npciting (ns),self-citations excluded,number of distinct citing papers
+cprat (ns),self-citations excluded,ratio of total citations to distinct citing papers
+np6025 cited2525 (ns),self-citations excluded,number of papers 1960-2025 that have been cited at least once
+self%,,self-citation percentage
+rank,all citations,rank based on composite score c
+nc2525,all citations,total cites 2025-2025
+h25,all citations,h-index as of end-2025
+hm25,all citations,hm-index as of end-2025
+nps,all citations,number of single authored papers
+ncs,all citations,total cites to single authored papers
+cpsf,all citations,number of single+first authored papers
+ncsf,all citations,total cites to single+first authored papers
+npsfl,all citations,number of single+first+last authored papers
+ncsfl,all citations,total cites to single+first+last authored papers
+c,all citations,composite score
+npciting,all citations,number of distinct citing papers
+cprat,all citations,ratio of total citations to distinct citing papers
+np6025 cited2525,all citations,number of papers 1960-2025 that have been cited at least once
+np6025_rw,,# papers 1960-2025 marked as Retraction in RWDB
+nc2525_to_rw,,total cites 2025-2025 to papers (by this author) marked as Retraction in RWDB
+nc2525_rw,,total cites 2025-2025 from papers (by any author) marked as Retraction in RWDB
+sm-subfield-1,all citations,top ranked Science-Metrix category (subfield) for author
+sm-subfield-1-frac,all citations,associated category fraction
+sm-subfield-2,all citations,second ranked Science-Metrix category (subfield) for author
+sm-subfield-2-frac,all citations,associated category fraction
+sm-field,all citations,top ranked higher-level Science-Metrix category (field) for author
+sm-field-frac,all citations,associated category fraction
+rank sm-subfield-1,all citations,rank of c within category sm-subfield-1
+rank sm-subfield-1 (ns),self-citations excluded,rank of c (ns) within category sm-subfield-1
+sm-subfield-1 count,,total number of authors within category sm-subfield-1
+cosmo,,1 if at least two countries each reach at least 10% of usable (1-2-country) papers; 0 otherwise
+n_cntry_10pct,,number of countries reaching at least 10% of usable (1-2-country) papers; 0 if none
+cntry_10pct,,"qualifying codes, by paper count descending then code ascending; semicolon separated; blank if none"
+top_cntry_career,,most frequent country among usable papers; ties by code; blank if none
+top_cntry_share,,top country paper count divided by usable papers; blank if none
+cntry_cov,,usable papers divided by all-career ANI author-papers; low coverage makes cosmo unreliable
