@@ -35,7 +35,8 @@
   "10.1017/langcog.2026.10136",
   "10.3390/ani16233905",
   "10.1038/s41598-026-82121-5",
-  "10.1371/journal.pone.0359401"
+  "10.1371/journal.pone.0359401",
+  "10.1177/20563051261504498"
  ],
  "terms": [
   "概念隐喻",
@@ -45,7 +46,8 @@
   "转喻",
   "概念整合（合成空间）",
   "识解",
-  "视角"
+  "视角",
+  "前景与背景（图形与背景）"
  ],
  "datasets": [
   "10.5281/zenodo.19582953",
@@ -74,9 +76,13 @@
  "overviews": [
   "2026-12-15 | 榜单解读 | 全球前 2% 榜单第一期：语言学子领域终身榜前 20 名都在研究什么（已完成；下一期做第二期：榜单上做隐喻、话语和认知语言学的学者）",
   "2026-12-17 | 领域盘点 | 已作废未发布（用户认为收集不全不该做统计类盘点）",
-  "2026-12-18 | 高被引榜 | Metaphor and Symbol 2016—2020 年被引前 10（附 2021—2025 前 5） | OpenAlex，ISSN 1092-6488，2016-01-01—2020-12-31，剔除书评/社论/勘误/编委会后 89 篇，检索日 2026-12-18"
+  "2026-12-18 | 高被引榜 | Metaphor and Symbol 2016—2020 年被引前 10（附 2021—2025 前 5） | OpenAlex，ISSN 1092-6488，2016-01-01—2020-12-31，剔除书评/社论/勘误/编委会后 89 篇，检索日 2026-12-18",
+  "2026-12-19 | 经典老书 | Lakoff & Johnson《Metaphors We Live By》(1980/2003) | 出版社页面目录 + OpenAlex 被引（检索日 2026-12-19）",
+  "2026-12-19 | 关键词专题 | 移民/难民（migration|refugee|immigrant|asylum|migrant） | OpenAlex，Metaphor and Symbol、Metaphor and the Social World、Discourse & Society、Critical Discourse Studies、Journal of Language and Politics，2021-01-01—2025-12-31，type:article，标题+摘要检索，命中 63 篇，检索日 2026-12-19"
  ],
- "classics": [],
+ "classics": [
+  "Lakoff & Johnson, Metaphors We Live By (1980) | 2026-12-19"
+ ],
  "weekly": [],
  "methods": [
   "Cohen's Kappa 编码者信度"
