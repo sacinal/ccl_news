@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:21:09-05:00",
+ "updated": "2026-12-19T00:16:29-05:00",
  "window_note": "每日自动更新 · 保留近一年",
  "items": [
   {
@@ -10556,20 +10556,6 @@
    ]
   },
   {
-   "date": "2025-12-18",
-   "added": "2026-11-25",
-   "title": "THE DISCOURSE OF RACISM AND XENOPHOBIA; A CRITICAL DISCOURSE ANALYSIS",
-   "authors": "Younas et al.",
-   "venue": "Annual Methodological Archive Research Review",
-   "url": "https://doi.org/10.63075/cx32nf44",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "种族"
-   ]
-  },
-  {
    "date": "2026-02-05",
    "added": "2026-11-25",
    "title": "CRITICAL DISCOURSE ANALYSIS OF MEDIA DISCOURSE: POWER, IDEOLOGY, AND REPRESENTATION",
@@ -12450,21 +12436,6 @@
    "tags": [
     "隐喻",
     "政治话语"
-   ]
-  },
-  {
-   "date": "2025-12-18",
-   "added": "2026-11-25",
-   "title": "Cross-Linguistic Delegitimization of Women Leaders in Online Political Discourse",
-   "authors": "Sikorskii et al.",
-   "venue": "Corpus Pragmatics",
-   "url": "https://doi.org/10.1007/s41701-025-00221-5",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "性别",
-    "政治话语",
-    "合法化"
    ]
   },
   {
@@ -19037,21 +19008,6 @@
    "core": false,
    "tags": [
     "政治话语"
-   ]
-  },
-  {
-   "date": "2025-12-18",
-   "added": "2026-11-25",
-   "title": "Critical Discourse Analysis of Norman Fairclough: Representation of Religious Life in the Novel Aku Wong Kafir by Tulus Setiyadi",
-   "authors": "Maharani et al.",
-   "venue": "Zenodo preprint",
-   "url": "https://doi.org/10.5281/zenodo.17972264",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "表征",
-    "宗教"
    ]
   },
   {
@@ -49202,19 +49158,6 @@
    ]
   },
   {
-   "date": "2025-12-18",
-   "added": "2026-11-25",
-   "title": "Eye Tracking Characterization of Algebraic Fraction Simplifications",
-   "authors": "Eccius-Wellmann et al.",
-   "venue": "Education Sciences",
-   "url": "https://doi.org/10.3390/educsci15121710",
-   "cat": "exp",
-   "core": false,
-   "tags": [
-    "眼动"
-   ]
-  },
-  {
    "date": "2026-04-24",
    "added": "2026-11-25",
    "title": "An Eye-Tracking-Based Adaptive Framework for Dyslexia Support",
@@ -66699,6 +66642,1036 @@
     "话语分析",
     "方法",
     "政党"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Metaphor, Mystery, and the Meanings of Monotheism",
+   "authors": "Hart",
+   "venue": "Cambridge (book)",
+   "url": "https://doi.org/10.1017/9781108996143",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "宗教隐喻",
+    "一神论"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "News Framing of School Shootings",
+   "authors": "McCluskey",
+   "venue": "Bloomsbury (book)",
+   "url": "https://doi.org/10.5040/9781978742710",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻框架",
+    "校园枪击"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "International Political Discourse Analysis",
+   "authors": "—",
+   "venue": "Bloomsbury (book)",
+   "url": "https://doi.org/10.5040/9781350595873",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政治话语",
+    "论文集"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-19",
+   "title": "Cue-Dependent Decodability of Epistemic Framing in a Fine-Tuned Language Model",
+   "authors": "Sharmila",
+   "venue": "SSRN preprint",
+   "url": "https://doi.org/10.2139/ssrn.7790699",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "大模型",
+    "认识框架"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Beyond the \"Wicked Stepmother\": Who Failed to Protect the Child? Paternal Neglect and Contested Responsibility in Indonesian Digital Discourse",
+   "authors": "Sardin et al.",
+   "venue": "Research Square preprint",
+   "url": "https://doi.org/10.21203/rs.3.rs-11314997/v1",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "网络话语",
+    "责任归属"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "MetaphorMind: Cross-Lingual Metaphor Detector and Interpreter",
+   "authors": "Kumari et al.",
+   "venue": "Proceedings of IPRECON 2026",
+   "url": "https://doi.org/10.1109/iprecon68617.2026.11828815",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "隐喻检测",
+    "跨语言"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "How does YouTube shape public discourse on gender equality and feminism?",
+   "authors": "Li et al.",
+   "venue": "Advances in Social Behavior Research",
+   "url": "https://doi.org/10.54254/2753-7102/2026.40179",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "YouTube",
+    "性别话语"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Metaphorical Identity Repertoires in Student Graduation Speeches in Elaborating Agency, Achievement, Belonging, and Future Orientation",
+   "authors": "Nguyen et al.",
+   "venue": "Arab World English Journal",
+   "url": "https://doi.org/10.24093/awej/vs.11",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "身份隐喻",
+    "毕业演讲"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "A Multimodal Discourse Analysis of English-Vietnamese Bilingual Commercial Billboards",
+   "authors": "Diep Nguyen et al.",
+   "venue": "Arab World English Journal",
+   "url": "https://doi.org/10.24093/awej/vs.8",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "广告牌"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "added": "2026-12-19",
+   "title": "Mobilizing Manufactured Narratives: How Participatory Propaganda Fuels Transnational Far‐Right Movements in Southeast Asia",
+   "authors": "Aqida",
+   "venue": "Asian Politics & Policy",
+   "url": "https://doi.org/10.1111/aspp.70112",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "宣传",
+    "极右翼"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Incumbent–Opposition Asymmetry in the Framing of Democratic Transgressions",
+   "authors": "Falkvist",
+   "venue": "British Journal of Political Science",
+   "url": "https://doi.org/10.1017/s0007123426101847",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "民主越轨"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-19",
+   "title": "Che Guevara’s Physical and Metaphorical Deterritorializations Across Latin America",
+   "authors": "Amer",
+   "venue": "Cairo Studies in English",
+   "url": "https://doi.org/10.21608/cse.2026.508287.1304",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "文学",
+    "隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "How the Media Narrated the History of Tariffs: A Discourse Analysis of Dongfang zazhi in the Tariff Revision Conference of 1925",
+   "authors": "Chan",
+   "venue": "China and Global History (Brill)",
+   "url": "https://doi.org/10.1163/9789004768604-010",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体叙事",
+    "历史话语"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Epistemic authority under conditions of institutional impartiality: A frame-semantic corpus study of UK parliamentary immigration briefings",
+   "authors": "Sun",
+   "venue": "Discourse Studies",
+   "url": "https://doi.org/10.1177/14614456261511529",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架语义",
+    "移民",
+    "议会"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "“Honduras” as Metaphor",
+   "authors": "Howard",
+   "venue": "Dispatches from the Frontlines (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9780761895763.ch-11",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "国家隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "De/Legitimizing the Hold: An Afropessimist Discourse Analysis of Educational Leaders on Critical Race Theory",
+   "authors": "Miller et al.",
+   "venue": "Educational Evaluation and Policy Analysis",
+   "url": "https://doi.org/10.3102/01623737261509648",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "合法化",
+    "批判种族理论"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "The Multimodal Turn in Humorous Communication. A Case Study of Humour Producers’ Discourse in Estonia and Poland",
+   "authors": "Chłopicki et al.",
+   "venue": "Folklore: Electronic Journal of Folklore",
+   "url": "https://doi.org/10.7592/fejf2026.100.chlopicki_brzozowska",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "幽默"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "A Positive Discourse Analysis of Reader’s Digest Articles: An Eco-Critical Perspective",
+   "authors": "Sharif et al.",
+   "venue": "Global Perspectives on Language, Sustainability, and Pedagogy (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781350612716.ch-006",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "积极话语分析",
+    "生态"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "The growth discourse: from green growth to degrowth",
+   "authors": "Turrini et al.",
+   "venue": "Handbook of Research on Sustainable Lifestyles (Edward Elgar)",
+   "url": "https://doi.org/10.4337/9781035324040.00016",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "增长话语",
+    "可持续"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "added": "2026-12-19",
+   "title": "Community-oriented motivational interviewing does not significantly shift reproductive health discourse in a quasi-experimental field study on TikTok",
+   "authors": "Youngblood et al.",
+   "venue": "Harvard Kennedy School Misinformation Review",
+   "url": "https://doi.org/10.37016/mr-2020-218",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "TikTok",
+    "健康话语"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Metaphor and the Study of Metaphor in the Book of Ezekiel",
+   "authors": "Lyons",
+   "venue": "History in Disguise (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9780567709646.ch-001",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "圣经",
+    "隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Ezekiel 16: A Metaphor of Carnivalesque Lewdness",
+   "authors": "Cook",
+   "venue": "History in Disguise (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9780567709646.ch-004",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "圣经",
+    "隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Crisis and grievance: object-specific threat framing in South Korean conservative media",
+   "authors": "Han",
+   "venue": "Humanities and Social Sciences Communications",
+   "url": "https://doi.org/10.1057/s41599-026-10052-7",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "威胁框架",
+    "保守媒体"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Public Perception of Justice: Media Framing, Emotion, and Legal Misunderstanding",
+   "authors": "Trinh et al.",
+   "venue": "International Handbook of Legal Language and Communication (Springer)",
+   "url": "https://doi.org/10.1007/978-3-031-87993-7_1042-2",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体框架",
+    "司法"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Framing Indigenous Struggles in Terms of Human Rights: Sámi Resistance in Times of Reconciliation",
+   "authors": "Lingaas et al.",
+   "venue": "International Handbook of Legal Language and Communication (Springer)",
+   "url": "https://doi.org/10.1007/978-3-031-87993-7_352-1",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "原住民权利"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "From Headlines to Hostilities: A Critical Discourse Analysis of Media Ideologies in Ghana’s Conflict Zones",
+   "authors": "Asiakman",
+   "venue": "International Journal For Multidisciplinary Research",
+   "url": "https://doi.org/10.36948/ijfmr.2026.v08i06.93801",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "媒体意识形态"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Semantics of Legal Texts in the Media: The Interrelationship of Language and Law in Public Discourse",
+   "authors": "Mamytkanova et al.",
+   "venue": "International Journal for the Semiotics of Law - Revue internationale de Sémiotique juridique",
+   "url": "https://doi.org/10.1007/s11196-026-10620-9",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "法律话语",
+    "媒体"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "added": "2026-12-19",
+   "title": "The Framing of Vaccination News in the Malay News Portal, Harian Metro",
+   "authors": "Ghazali et al.",
+   "venue": "International Journal of Research and Innovation in Social Science",
+   "url": "https://doi.org/10.47772/ijriss.2026.1013com0058",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻框架",
+    "疫苗"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "added": "2026-12-19",
+   "title": "Constructing Wu Yanni’s Identity in China Daily: An Ecological Discourse Analysis of Five Sports Features",
+   "authors": "Yuxi et al.",
+   "venue": "International Journal of Research and Innovation in Social Science",
+   "url": "https://doi.org/10.47772/ijriss.2026.101200218",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "生态话语分析",
+    "身份建构"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Metaphor and Persuasion in President Donald Trump’s and King Charles III’s Ceremonial Speeches",
+   "authors": "Dalpanagioti",
+   "venue": "International Political Discourse Analysis (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781350595873.ch-012",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "仪式演讲",
+    "说服"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "How Were Political Ideologies Legitimized Through Trade Metaphors Under the Presidencies of Jiang Zemin and Bill Clinton (1993–7)?",
+   "authors": "Tan",
+   "venue": "International Political Discourse Analysis (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781350595873.ch-003",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "贸易隐喻",
+    "合法化"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Framing Migration",
+   "authors": "Kazazi",
+   "venue": "International Political Discourse Analysis (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781350595873.ch-006",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "移民框架"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Persuasive Strategies in Political Discourse",
+   "authors": "Sanfilippo",
+   "venue": "International Political Discourse Analysis (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781350595873.ch-009",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政治话语",
+    "说服策略"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Bob Dylan’s Political Discourse Through Protest Song",
+   "authors": "Navarro-Andúgar",
+   "venue": "International Political Discourse Analysis (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781350595873.ch-005",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "抗议歌曲",
+    "政治话语"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "A Sociopragmatic and Critical Discourse Analysis of Donald Trump’s 2025 Second Inaugural Address",
+   "authors": "Macías-Borrego",
+   "venue": "International Political Discourse Analysis (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781350595873.ch-011",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "就职演说"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "At War with Ideology",
+   "authors": "Ordoñana-Guillamón",
+   "venue": "International Political Discourse Analysis (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781350595873.ch-004",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "意识形态"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Democracy dies in conceptual darkness. How the innocuous left‐right metaphor leads to deceptive ideational hierarchies and democratic backsliding",
+   "authors": "Schweitzer",
+   "venue": "Intersections",
+   "url": "https://doi.org/10.17356/ieejsp.v12i1.1416",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "左右隐喻",
+    "民主倒退"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Discourse hierarchy on Gender Equality and Social Inclusion (GESI) for persons with disabilities:",
+   "authors": "Handayani et al.",
+   "venue": "Intersections",
+   "url": "https://doi.org/10.17356/ieejsp.v12i1.1417",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "话语等级",
+    "残障"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Economic Orientations in Algerian Presidential Discourse between 2019 and 2024",
+   "authors": "Balouli",
+   "venue": "Journal of Central and Eastern European African Studies",
+   "url": "https://doi.org/10.12700/jceeas.2026.6.4.539",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "总统话语",
+    "经济"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "(Re)framing Inclusion : A Multimodal Critical Discourse Analysis of Disability Representation in Adaptive Fashion Advertising",
+   "authors": "Ramachandra",
+   "venue": "Journal of Language Studies",
+   "url": "https://doi.org/10.4038/jls.v10i1.63",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态CDA",
+    "广告",
+    "残障"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "The rule of law in Polish discourse (Part II)",
+   "authors": "Zarzycki et al.",
+   "venue": "Językoznawstwo",
+   "url": "https://doi.org/10.25312/j.10873",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "法治话语"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Constructing the image of Serbia in the Russian-language online discourse of Russian migrants",
+   "authors": "Smirnov",
+   "venue": "Językoznawstwo",
+   "url": "https://doi.org/10.25312/j.11101",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "网络话语",
+    "国家形象"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Marco Rubio’s address at MSC 2026 as an example of political discourse",
+   "authors": "Kalista",
+   "venue": "Językoznawstwo",
+   "url": "https://doi.org/10.25312/j.11394",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政治演讲"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Constructing Tharu Identity in Nepali Constitutional and Media Discourse: A Discourse Historical Analysis",
+   "authors": "Sapkota",
+   "venue": "Kalika Journal of Multidisciplinary Research",
+   "url": "https://doi.org/10.3126/kjmr.v4i1.103397",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "DHA",
+    "身份建构"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Demystifying Metaphors",
+   "authors": "—",
+   "venue": "Literature, Intertextuality, and the American Revolution (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9798216536895.ch-01",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "文学",
+    "隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "added": "2026-12-19",
+   "title": "REGULATORY PRESSURE AND DISCURSIVE STRATEGIES IN INDONESIAN SKINCARE ADVERTISING: A COMPARATIVE CRITICAL DISCOURSE ANALYSIS OF SHOPEE INDONESIA",
+   "authors": "Li et al.",
+   "venue": "Mahakarya: Jurnal Mahasiswa Ilmu Budaya",
+   "url": "https://doi.org/10.22515/msjcs.v7i2.15026",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "广告话语"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Media and Public Discourse: The Limits of Feminist Influence",
+   "authors": "Byerly",
+   "venue": "Media Disparity (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781978741805.ch-14",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体话语",
+    "女性主义"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Two Decades of Free Media in the Czech Republic: So What? Remarks on the Discourse of Post–1989 Media Transformation",
+   "authors": "Jirák et al.",
+   "venue": "Media Transformations in the Post-Communist World (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9798216353270.ch-012",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体转型话语"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "added": "2026-12-19",
+   "title": "The attention economy and economic beliefs: Father Coughlin’s economic discourse and the great depression",
+   "authors": "Kaufman et al.",
+   "venue": "New Political Economy",
+   "url": "https://doi.org/10.1080/13563467.2026.2778684",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "经济话语",
+    "广播"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Guns and Value Framing",
+   "authors": "—",
+   "venue": "News Framing of School Shootings (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781978742710.ch-4",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "价值框架",
+    "枪支"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "News Framing, Frame Building and Problem Definitions",
+   "authors": "—",
+   "venue": "News Framing of School Shootings (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781978742710.ch-2",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻框架",
+    "框架建构"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Evaluation of News Discourse, Effects and Lessons",
+   "authors": "—",
+   "venue": "News Framing of School Shootings (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781978742710.ch-10",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻话语",
+    "评估"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Theory and Method: Functional Theory of Political Campaign Discourse",
+   "authors": "—",
+   "venue": "Political Election Debates (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9798216501114.ch-2",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "竞选话语",
+    "功能理论"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "added": "2026-12-19",
+   "title": "Decolonial Discourse in Postcolonial Contexts: How YouTubers Negotiate Audience Tensions, Platform Governance, and State Influence",
+   "authors": "Das et al.",
+   "venue": "Proceedings of the ACM on Human-Computer Interaction",
+   "url": "https://doi.org/10.1145/3859401",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "去殖民话语",
+    "YouTube"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "added": "2026-12-19",
+   "title": "Cultural Narratives and Sentiment Engagement of Game Discourse: Comparing Black Myth: Wukong Discussions on Douyin and TikTok",
+   "authors": "Zhang et al.",
+   "venue": "Proceedings of the ACM on Human-Computer Interaction",
+   "url": "https://doi.org/10.1145/3859399",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "游戏话语",
+    "社交媒体"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Recent Trends in German Integration Discourse",
+   "authors": "Abadi et al.",
+   "venue": "Representations of Islam in the News (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781978743410_chp3",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "融入话语",
+    "德国"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Framing ghar wapsi and Muslim Identity in Indian Print Media",
+   "authors": "Verschooten et al.",
+   "venue": "Representations of Islam in the News (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781978743410_chp14",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体框架",
+    "穆斯林身份"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Muslims in Public and Media Discourse in Western Europe",
+   "authors": "Tsagarousianou",
+   "venue": "Representations of Islam in the News (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781978743410_chp1",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体话语",
+    "穆斯林"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Workers of the Ancestral Earth: Peasants in Legionary and National Socialist Discourse, 1920-1940. A Comparative Study",
+   "authors": "CRAGG",
+   "venue": "Revista Română de istorie a secolului XX",
+   "url": "https://doi.org/10.47743/rrisxx.2026-4-1",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "法西斯话语",
+    "农民"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "The Many Faces of Framing",
+   "authors": "—",
+   "venue": "Searching for Marx in the Occupy Movement (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9798216534044.ch-011",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "社会运动框架"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Metaphor of Insān",
+   "authors": "—",
+   "venue": "Secular Sufism and the Politics of Difference (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9798216484752.ch-001",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "宗教隐喻",
+    "苏菲主义"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "The Shape-Shifting Metaphorical Body of Capital",
+   "authors": "—",
+   "venue": "Shape-Shifting Capital (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9798216500353.ch-004",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "资本隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "The Masquerade Metaphor and the Paradoxes of Sentiment in A Sentimental Journey",
+   "authors": "Lipski",
+   "venue": "Sterne, Tristram, Yorick (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9781611498400.ch-11",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "文学",
+    "隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "MAKING SENSE OF GLOBAL CRISES: HISTORICAL ANALOGIES TO NICOLAE CEAUȘESCU’S ROMANIA IN TWITTER POLITICAL DISCOURSE",
+   "authors": "VEDLICHOVÁ",
+   "venue": "Studia Politica. Romanian Political Science Review",
+   "url": "https://doi.org/10.62229/sprps26-2/2",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "历史类比",
+    "推特政治话语"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "added": "2026-12-19",
+   "title": "A Methodological Proposal for Research into the Linguistic Perception of Reality in Children and Adolescents with Language Communication Disorders: A Cognitive Linguistic Perspective",
+   "authors": "Dłużniewska et al.",
+   "venue": "Studia z Teorii Wychowania",
+   "url": "https://doi.org/10.5604/01.3001.0056.1899",
+   "cat": "theory",
+   "core": false,
+   "tags": [
+    "认知语言学",
+    "方法"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "“Letting go and dancing with the system”: rethinking sustainability transformations through metaphors for complex change",
+   "authors": "Clarke et al.",
+   "venue": "Sustainability Transformations (Edward Elgar)",
+   "url": "https://doi.org/10.4337/9781035339082.00010",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "可持续转型",
+    "隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Partisan Discourse Prior to the Smoking Gun",
+   "authors": "—",
+   "venue": "The American Political Scandal (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9798881824464.ch-3",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "党派话语",
+    "政治丑闻"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Secularization and the Unforgettable Bible: Cognitive dissonance and the SWEDISH CANON in debates on ideology",
+   "authors": "—",
+   "venue": "The Bible as a Political Tool (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9780567728036.ch-005",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "意识形态",
+    "圣经"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "The Geopolitics of Climate Change: Analyzing Environmental Discourse Using a Critical Approach",
+   "authors": "Tredinnick",
+   "venue": "The Geography Teacher",
+   "url": "https://doi.org/10.1080/19338341.2026.2762760",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "环境话语",
+    "地缘政治"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Spaces Occupied, Literal and Metaphorical, in Contemporary Spanish Fiction and Film: 1997–2011",
+   "authors": "Gillespi",
+   "venue": "Toward a Multicultural Configuration of Spain (Bloomsbury)",
+   "url": "https://doi.org/10.5040/9798216541820.ch-11",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "空间隐喻",
+    "小说电影"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Mind and Body as Metaphors",
+   "authors": "—",
+   "venue": "Unraveling the World-Knot (Cambridge)",
+   "url": "https://doi.org/10.1017/9781009772099.004",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "身心隐喻",
+    "哲学"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Discourse of Fear and Anxiety Framing Accounts of Minimization or Refusal of Help in Autobiographical Accounts",
+   "authors": "Wygnańska et al.",
+   "venue": "War in Ukraine: Between Lived Experience and Public Discourse (Brill)",
+   "url": "https://doi.org/10.1163/9789004762053-009",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "恐惧话语",
+    "战争"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "Discourse, Meaning, and Rhetoric Focused on the War",
+   "authors": "—",
+   "venue": "War in Ukraine: Between Lived Experience and Public Discourse (Brill)",
+   "url": "https://doi.org/10.1163/9789004762053-016",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "战争话语",
+    "修辞"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "title": "From Self-Sacrifice to Victory Projection: Thematization of Civic Discourse in Ukraine of the Time of Russia’s Full-Scale War against Ukraine",
+   "authors": "Kostenko et al.",
+   "venue": "War in Ukraine: Between Lived Experience and Public Discourse (Brill)",
+   "url": "https://doi.org/10.1163/9789004762053-010",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "公民话语",
+    "战争"
    ]
   }
  ]
