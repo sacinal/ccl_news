@@ -36,7 +36,14 @@
   "10.3390/ani16233905",
   "10.1038/s41598-026-82121-5",
   "10.1371/journal.pone.0359401",
-  "10.5755/j01.sal.1.48.43076"
+  "10.5755/j01.sal.1.48.43076",
+  "10.1177/17470218261490699",
+  "10.1177/09579265261513156",
+  "10.1515/cog-2026-0080",
+  "10.1017/langcog.2026.10135",
+  "10.1080/10926488.2026.2692363",
+  "10.1080/23273798.2026.2776603",
+  "10.1177/14614456261511529"
  ],
  "terms": [
   "概念隐喻",
@@ -71,19 +78,23 @@
   "10.4324/9781003687528",
   "10.4324/9781042041411",
   "10.5281/zenodo.3735822",
-  "10.17169/langsci.b108.230"
+  "10.17169/langsci.b108.230",
+  "10.5281/zenodo.6855854"
  ],
  "overviews": [
   "2026-12-15 | 榜单解读 | 全球前 2% 榜单第一期：语言学子领域终身榜前 20 名都在研究什么（已完成；下一期做第二期：榜单上做隐喻、话语和认知语言学的学者）",
   "2026-12-17 | 领域盘点 | 已作废未发布（用户认为收集不全不该做统计类盘点）",
   "2026-12-18 | 高被引榜 | Metaphor and Symbol 2016—2020 年被引前 10（附 2021—2025 前 5） | OpenAlex，ISSN 1092-6488，2016-01-01—2020-12-31，剔除书评/社论/勘误/编委会后 89 篇，检索日 2026-12-18",
   "2026-12-19 | 经典老书 | Lakoff & Johnson《Metaphors We Live By》(1980/2003) | 出版社页面目录 + OpenAlex 被引（检索日 2026-12-19）",
-  "2026-12-19 | 关键词专题 | 移民/难民（migration|refugee|immigrant|asylum|migrant） | OpenAlex，Metaphor and Symbol、Metaphor and the Social World、Discourse & Society、Critical Discourse Studies、Journal of Language and Politics，2021-01-01—2025-12-31，type:article，标题+摘要检索，命中 63 篇，检索日 2026-12-19"
+  "2026-12-19 | 关键词专题 | 移民/难民（migration|refugee|immigrant|asylum|migrant） | OpenAlex，Metaphor and Symbol、Metaphor and the Social World、Discourse & Society、Critical Discourse Studies、Journal of Language and Politics，2021-01-01—2025-12-31，type:article，标题+摘要检索，命中 63 篇，检索日 2026-12-19",
+  "2026-12-20 | 榜单解读 | 全球前 2% 榜单第二期：榜单上做隐喻、话语和认知语言学的学者（下一期可做 Communication & Media Studies 子领域） | top2-data 分支 Languages & Linguistics + Communication & Media Studies 终身榜/2025 单年榜，自列约 60 人名单按姓名匹配，找到 43 人，检索日 2026-12-20"
  ],
  "classics": [
   "Lakoff & Johnson, Metaphors We Live By (1980) | 2026-12-19"
  ],
- "weekly": [],
+ "weekly": [
+  "2026-12-20 | 2026-12-13—2026-12-19 | 26 | 22"
+ ],
  "methods": [
   "Cohen's Kappa 编码者信度"
  ]
