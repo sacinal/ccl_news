@@ -46,7 +46,8 @@
   "10.1177/14614456261511529",
   "10.1017/langcog.2025.10055",
   "10.1017/langcog.2026.10100",
-  "10.1017/langcog.2026.10092"
+  "10.1017/langcog.2026.10092",
+  "10.1038/s41598-026-77133-0"
  ],
  "terms": [
   "概念隐喻",
@@ -65,7 +66,9 @@
   "arXiv:2610.13783 (UkrMeme/PTM-UA)",
   "arXiv:2608.10688 (CLIS-ET)",
   "arXiv:2610.17778 (GENDIS)",
-  "arXiv:2608.22446 (HiLeMe)"
+  "arXiv:2608.22446 (HiLeMe)",
+  "arXiv:2605.25461 (MetaphorVU-Bench)",
+  "10.5281/zenodo.25058991 (cjk-shared-idioms)"
  ],
  "tools": [
   "spaCy",
@@ -92,7 +95,8 @@
   "2026-12-19 | 关键词专题 | 移民/难民（migration|refugee|immigrant|asylum|migrant） | OpenAlex，Metaphor and Symbol、Metaphor and the Social World、Discourse & Society、Critical Discourse Studies、Journal of Language and Politics，2021-01-01—2025-12-31，type:article，标题+摘要检索，命中 63 篇，检索日 2026-12-19",
   "2026-12-20 | 榜单解读 | 第二期（隐喻、话语、认知语言学学者）已作废未发布（用户认为不行，要求换题型）",
   "2026-12-20 | 期刊回顾 | Metaphor and the Social World 2026 年卷 已作废未发布（用户认为非 SSCI 小刊，国内读者不认）",
-  "2026-12-20 | 期刊回顾 | Language and Cognition（SSCI）2026 年全部研究论文 | OpenAlex ISSN 1866-9808，2026-01-01—12-31，type:article 79 条，剔除撤稿/补遗/特刊导言后 76 篇，读标题与摘要人工归类，检索日 2026-12-20"
+  "2026-12-20 | 期刊回顾 | Language and Cognition（SSCI）2026 年全部研究论文 | OpenAlex ISSN 1866-9808，2026-01-01—12-31，type:article 79 条，剔除撤稿/补遗/特刊导言后 76 篇，读标题与摘要人工归类，检索日 2026-12-20",
+  "2026-12-21 | 高被引榜 | Cognitive Linguistics 2021—2025 年被引前 10（附 2024—2025 前 5） | OpenAlex，ISSN 0936-5907，2021-01-01—2025-12-31，type:article 99 篇，检索日 2026-12-21"
  ],
  "classics": [
   "Lakoff & Johnson, Metaphors We Live By (1980) | 2026-12-19"
