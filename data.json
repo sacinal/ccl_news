@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:20:39-05:00",
+ "updated": "2026-12-21T00:25:53-05:00",
  "window_note": "每日自动更新 · 保留近一年",
  "items": [
   {
@@ -10867,21 +10867,6 @@
    ]
   },
   {
-   "date": "2025-12-20",
-   "added": "2026-11-25",
-   "title": "Influencer discourse as a dynamic continuum: A corpus-assisted discourse study of representing influencers in Chinese and US newspapers",
-   "authors": "Pei et al.",
-   "venue": "Journalism",
-   "url": "https://doi.org/10.1177/14648849251408885",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "语料库",
-    "新闻",
-    "表征"
-   ]
-  },
-  {
    "date": "2026-04-19",
    "added": "2026-11-25",
    "title": "AI as Discourse Actor: A Critical Discourse Analysis of Transactional and Interactional Functions in Social Media Video Content",
@@ -11099,20 +11084,6 @@
    "tags": [
     "选举",
     "政治话语"
-   ]
-  },
-  {
-   "date": "2025-12-20",
-   "added": "2026-11-25",
-   "title": "The Use of Language in Product Advertising Discourse on Instagram",
-   "authors": "Qoiqotul Hikmah et al.",
-   "venue": "Essence: Journal of English Language Teaching, Linguistics, and Literature",
-   "url": "https://doi.org/10.33367/essence.v2i2.7890",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "社交媒体",
-    "广告"
    ]
   },
   {
@@ -12871,19 +12842,6 @@
    ]
   },
   {
-   "date": "2025-12-20",
-   "added": "2026-11-25",
-   "title": "A CRITICAL DISCOURSE ANALYSIS OF \"WEEP NIGERIA\" AND JA'AFARU'S \"ECONOMIC HARDSHIP IN NIGERIA\"",
-   "authors": "Onyema et al.",
-   "venue": "Zenodo preprint",
-   "url": "https://doi.org/10.5281/zenodo.18000479",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA"
-   ]
-  },
-  {
    "date": "2026-03-02",
    "added": "2026-11-25",
    "title": "POWER AND CLASS IN SORRY WE MISSED YOU: A CRITICAL DISCOURSE ANALYSIS",
@@ -14204,20 +14162,6 @@
    ]
   },
   {
-   "date": "2025-12-20",
-   "added": "2026-11-25",
-   "title": "The “black box” of legitimacy: Public perception and political discourse on EVM and VVPAT in India",
-   "authors": "Kumar",
-   "venue": "International Journal of Political Science and Governance",
-   "url": "https://doi.org/10.33545/26646021.2025.v7.i12c.794",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "政治话语",
-    "合法化"
-   ]
-  },
-  {
    "date": "2026-10-17",
    "added": "2026-11-25",
    "title": "PERSPECTIVES ON LANGUAGE, FRAMING, AND RHETORIC IN MEDIA LITERACY, PSYCHOLINGUISTICS AND CRITICAL DISCOURSE ANALYSIS",
@@ -15177,21 +15121,6 @@
     "多模态",
     "社交媒体",
     "媒体话语"
-   ]
-  },
-  {
-   "date": "2025-12-20",
-   "added": "2026-11-25",
-   "title": "REPRESENTATION OF VIOLENCE AGAINST WOMEN IN PAKISTANI NGO BLOGPOSTS: A FEMINIST CRITICAL DISCOURSE ANALYSIS",
-   "authors": "Iftikhar et al.",
-   "venue": "Zenodo preprint",
-   "url": "https://doi.org/10.5281/zenodo.18896395",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "性别",
-    "表征"
    ]
   },
   {
@@ -16746,19 +16675,6 @@
     "性别",
     "社交媒体",
     "评价·立场"
-   ]
-  },
-  {
-   "date": "2025-12-20",
-   "added": "2026-11-25",
-   "title": "Critical Discourse Analysis of the Song \"im a girl like you\" on Barbie Movies : Princess and the Pauper",
-   "authors": "Nur Luluk Maghfiroh et al.",
-   "venue": "Essence: Journal of English Language Teaching, Linguistics, and Literature",
-   "url": "https://doi.org/10.33367/essence.v2i2.7882",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA"
    ]
   },
   {
@@ -18416,19 +18332,6 @@
    ]
   },
   {
-   "date": "2025-12-20",
-   "added": "2026-11-25",
-   "title": "Critical Discourse Analysis of Pakistani Showbiz Actors’ Talks to Analyze Code Switching as an Effective Strategy of Communication",
-   "authors": "Khan et al.",
-   "venue": "International Research Journal of Arts, Humanities and Social Sciences",
-   "url": "https://doi.org/10.3456/skamg035",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA"
-   ]
-  },
-  {
    "date": "2026-08-26",
    "added": "2026-11-25",
    "title": "The discursive construction of ideological stability: deconstructive analysis of sustainability discourse in the ESG reports of global oil corporations",
@@ -18440,21 +18343,6 @@
    "tags": [
     "气候环境",
     "意识形态"
-   ]
-  },
-  {
-   "date": "2025-12-20",
-   "added": "2026-11-25",
-   "title": "Survival in The Hunger Games: A Comparative Multimodal Critical Discourse Analysis of Met Gala 2024 and Gaza Images",
-   "authors": "Sagheer et al.",
-   "venue": "Zenodo preprint",
-   "url": "https://doi.org/10.5281/zenodo.19257239",
-   "cat": "multi",
-   "core": false,
-   "tags": [
-    "CDA",
-    "多模态",
-    "巴以"
    ]
   },
   {
@@ -19694,20 +19582,6 @@
     "性别",
     "社交媒体",
     "媒体话语"
-   ]
-  },
-  {
-   "date": "2025-12-20",
-   "added": "2026-11-25",
-   "title": "Article Title: Deconstructing Power and Gender: A Foucauldian Discourse Analysis of Biopolitics, Necropolitics, and Sexual Scripts in Feminicide in Puerto Rico.",
-   "authors": "Marrero-LaFontaine",
-   "venue": "The Scholarship Without Borders Journal",
-   "url": "https://doi.org/10.57229/2834-2267.1075",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "性别",
-    "政治话语"
    ]
   },
   {
@@ -46111,19 +45985,6 @@
    ]
   },
   {
-   "date": "2025-12-20",
-   "added": "2026-11-25",
-   "title": "“I like going into town and eating food”: analyzing the discursive construction of rural youth food environments in Canada",
-   "authors": "Ferdinands et al.",
-   "venue": "Journal of Hunger & Environmental Nutrition",
-   "url": "https://doi.org/10.1080/19320248.2025.2606125",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "气候环境"
-   ]
-  },
-  {
    "date": "2026-02-20",
    "added": "2026-11-25",
    "title": "Performing British Online: Discursive Strategies of Identity and Exclusion in Jubilee’s “5 British People vs 1 Fake”",
@@ -49290,20 +49151,6 @@
    ]
   },
   {
-   "date": "2025-12-20",
-   "added": "2026-11-25",
-   "title": "Predicting Air Traffic Controller Workload from Eye-Tracking Data with Machine Learning",
-   "authors": "Lemetti et al.",
-   "venue": "Journal of Open Aviation Science",
-   "url": "https://doi.org/10.59490/joas.2025.8034",
-   "cat": "exp",
-   "core": false,
-   "tags": [
-    "眼动",
-    "预测"
-   ]
-  },
-  {
    "date": "2026-01-01",
    "added": "2026-11-25",
    "title": "Real-time Integration of Acoustic Cues of Lexical Pitch Accents: An Eye Tracking Study",
@@ -49819,20 +49666,6 @@
    ]
   },
   {
-   "date": "2025-12-20",
-   "added": "2026-11-25",
-   "title": "Reviews and Responses for Predicting Air Traffic Controller Workload from Eye-Tracking Data with Machine Learning",
-   "authors": "Lemetti et al.",
-   "venue": "Journal of Open Aviation Science",
-   "url": "https://doi.org/10.59490/joas.2025.8579",
-   "cat": "exp",
-   "core": false,
-   "tags": [
-    "眼动",
-    "预测"
-   ]
-  },
-  {
    "date": "2026-02-26",
    "added": "2026-11-25",
    "title": "GazeXPErT: An Expert Eye-tracking Dataset for Interpretable and Explainable AI in Oncologic FDG-PET/CT Scans",
@@ -50056,21 +49889,6 @@
    "tags": [
     "眼动",
     "儿童"
-   ]
-  },
-  {
-   "date": "2025-12-20",
-   "added": "2026-11-25",
-   "title": "Do bilinguals avoid ambiguity or minimise processing effort? Insights from an online eye-tracking study in spoken Mandarin",
-   "authors": "Liu et al.",
-   "venue": "PsyArXiv preprint",
-   "url": "https://doi.org/10.31234/osf.io/dhe3j_v2",
-   "cat": "exp",
-   "core": false,
-   "tags": [
-    "眼动",
-    "二语·双语",
-    "句子加工"
    ]
   },
   {
@@ -68018,6 +67836,244 @@
     "具身认知",
     "语言加工",
     "综述"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "title": "Critical Discourse Analysis of Academic Integrity and Equal Opportunity in IKRG’s Higher Education",
+   "authors": "Abdulqahar et al.",
+   "venue": "Academic Journal of International University of Erbil",
+   "url": "https://doi.org/10.63841/iue34110",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "批评话语分析",
+    "学术诚信",
+    "高等教育"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "title": "A Critical Multimodal Discourse Analysis of Social Justice in Iraqi Kurdistan English Textbooks",
+   "authors": "Arkawazi",
+   "venue": "Academic Journal of International University of Erbil",
+   "url": "https://doi.org/10.63841/iue34267",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态话语",
+    "教科书",
+    "社会公正"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "title": "Visual Aesthetics, Attention and Emotion in Advertising: An Eye-Tracking Study of Generation Z",
+   "authors": "Štefko et al.",
+   "venue": "Communication Today",
+   "url": "https://doi.org/10.34135/communicationtoday.2026.vol.17.no.2.3",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "眼动",
+    "广告",
+    "Z世代"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "title": "Introduction: Generative AI as object, condition and method of analysis–new trajectories for critical discourse studies",
+   "authors": "KhosraviNik et al.",
+   "venue": "Discourse & Society",
+   "url": "https://doi.org/10.1177/09579265261512772",
+   "cat": "theory",
+   "core": false,
+   "tags": [
+    "生成式AI",
+    "批评话语研究",
+    "特刊导言"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "title": "Transscholaring on Xiaohongshu: multilingual and multimodal scholarly communication as mediated discourse",
+   "authors": "Wang et al.",
+   "venue": "Discourse, Context & Media",
+   "url": "https://doi.org/10.1016/j.dcm.2026.101084",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "学术传播",
+    "小红书"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "added": "2026-12-21",
+   "title": "Self-Censorship as a Discursive Achievement in Spanish Professional Comedy",
+   "authors": "Latorre García et al.",
+   "venue": "Folklore: Electronic Journal of Folklore",
+   "url": "https://doi.org/10.7592/fejf2026.100.latorre_barahona",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "自我审查",
+    "喜剧",
+    "话语建构"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "title": "Framing compliance risks in congressional discourse: a grounded theory analysis of TikTok’s U.S. congressional hearings",
+   "authors": "Zhao et al.",
+   "venue": "Humanities and Social Sciences Communications",
+   "url": "https://doi.org/10.1057/s41599-026-10497-w",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "国会听证",
+    "TikTok"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "title": "‘Good’ girls get vaccinated: A critical discourse analysis of the Gauteng Department of Health’s social media messaging, and related public comments, about the human papillomavirus vaccine",
+   "authors": "Munro et al.",
+   "venue": "Journal of Health Psychology",
+   "url": "https://doi.org/10.1177/13591053261517405",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "批评话语分析",
+    "疫苗",
+    "社交媒体"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "title": "Representing Prehistoric Cultures in History Textbooks: A Comparative Discourse Analysis of Indonesia and Malaysia",
+   "authors": "Nur Syafarudin et al.",
+   "venue": "Jurnal Kependidikan : Jurnal Hasil Penelitian dan Kajian Kepustakaan di Bidang Pendidikan, Pengajaran, dan Pembelajaran",
+   "url": "https://doi.org/10.33394/jk.v12i4.23192",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "表征",
+    "历史教科书",
+    "比较"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "title": "Metonymic Thinking All the Way Down: From Discourse to the Lexicon, and Beyond",
+   "authors": "—",
+   "venue": "NEXUS",
+   "url": "https://doi.org/10.63182/nexus-2026-2.2.06",
+   "cat": "theory",
+   "core": false,
+   "tags": [
+    "转喻",
+    "转喻思维"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "added": "2026-12-21",
+   "title": "“Depraved” or “Deserving”? Moral Attribution, Mediatized Stigma, and the Discursive Construction of Older Adults With HIV/AIDS on Chinese Social Media",
+   "authors": "Han et al.",
+   "venue": "Qualitative Health Research",
+   "url": "https://doi.org/10.1177/10497323261498607",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "话语建构",
+    "污名",
+    "社交媒体"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "added": "2026-12-21",
+   "title": "Belonging by Contrast: The European Council's Discursive Construction of Greece and Türkiye in the Eastern Mediterranean",
+   "authors": "Türkeş-Kılıç et al.",
+   "venue": "Revista de Estudios Internacionales Mediterráneos",
+   "url": "https://doi.org/10.15366/reim2026.41.009",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "话语建构",
+    "欧洲理事会",
+    "身份"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "title": "The \"Burning\" Metaphor (Āditta) in Saṃyutta Nikāya 22.61: A Semantic Analysis of the Five Aggregates and the Path to Liberation",
+   "authors": "Tedjasukmana",
+   "venue": "STRATEGISH Journal",
+   "url": "https://doi.org/10.64538/strategish.v1i3.165",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "隐喻",
+    "佛经",
+    "宗教文本"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "title": "A New Perspective in Cognitive Linguistics – Goldberg’s Construction Grammar",
+   "authors": "Xu",
+   "venue": "Scientific Journal Of Humanities and Social Sciences",
+   "url": "https://doi.org/10.54691/edasyp88",
+   "cat": "theory",
+   "core": false,
+   "tags": [
+    "构式语法",
+    "Goldberg"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "title": "Modeling China–U.S. Policy Commentary as a Multilayer Discursive System",
+   "authors": "Han et al.",
+   "venue": "Systems",
+   "url": "https://doi.org/10.3390/systems14121656",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政策评论",
+    "话语系统",
+    "中美关系"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "title": "Media Framing",
+   "authors": "Aubrey et al.",
+   "venue": "The Handbook of Women and Health Communication (Wiley)",
+   "url": "https://doi.org/10.1002/9781394339785.ch13",
+   "cat": "theory",
+   "core": false,
+   "tags": [
+    "媒体框架",
+    "健康传播",
+    "手册章节"
    ]
   }
  ]
