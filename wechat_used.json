@@ -53,7 +53,8 @@
   "10.3389/flang.2026.1879834",
   "10.1093/applin/amag117",
   "10.1016/j.acorp.2026.100204",
-  "10.1007/s41701-026-00235-7"
+  "10.1007/s41701-026-00235-7",
+  "10.1177/09593535221102689"
  ],
  "terms": [
   "概念隐喻",
@@ -65,7 +66,8 @@
   "识解",
   "视角",
   "前景与背景（图形与背景）",
-  "近化（proximization）"
+  "近化（proximization）",
+  "指示空间理论（DST）"
  ],
  "datasets": [
   "10.5281/zenodo.19582953",
@@ -107,7 +109,8 @@
   "2026-12-20 | 期刊回顾 | Language and Cognition（SSCI）2026 年全部研究论文 | OpenAlex ISSN 1866-9808，2026-01-01—12-31，type:article 79 条，剔除撤稿/补遗/特刊导言后 76 篇，读标题与摘要人工归类，检索日 2026-12-20",
   "2026-12-21 | 高被引榜 | Cognitive Linguistics 2021—2025 年被引前 10（附 2024—2025 前 5） | OpenAlex，ISSN 0936-5907，2021-01-01—2025-12-31，type:article 99 篇，检索日 2026-12-21",
   "2026-12-22 | 关键词专题 | AI（artificial intelligence/ChatGPT/large language model(s)/generative AI/chatbot(s)） | OpenAlex，Discourse & Society、Critical Discourse Studies、Journal of Language and Politics、Discourse Studies、Discourse & Communication、Discourse, Context & Media、Social Semiotics、Metaphor and Symbol，2021-01-01—2026-12-21，type:article，标题+摘要检索，命中 37 篇，以 AI 为主要对象 32 篇，检索日 2026-12-22",
-  "2026-12-23 | 经典老书 | Lakoff《Don't Think of an Elephant!》(2004/2014 新版) | CiNii 书目 + Van Wymeersch 2016 书评（章节）+ OpenAlex 被引与引用文献（W631469306，cites 2370 条），检索日 2026-12-23"
+  "2026-12-23 | 经典老书 | Lakoff《Don't Think of an Elephant!》(2004/2014 新版) | CiNii 书目 + Van Wymeersch 2016 书评（章节）+ OpenAlex 被引与引用文献（W631469306，cites 2370 条），检索日 2026-12-23",
+  "2026-12-24 | 圣诞专题 | 2020 年疫情圣诞广告中的家庭关系建构（Pownall, Eyles-Smith & Talbot 2022, Feminism & Psychology，精读式介绍） | OpenAlex：journals.json 中 42 本 SSCI/AHCI 期刊 title_and_abstract.search:christmas；另 title.search:christmas|xmas + 话语/广告/语用等关键词、is_oa:true、type:article（168 条），检索日 2026-12-24；备选：del Saz Rubio 2023 首相圣诞推文不礼貌回复、Janczyło 2025 王室圣诞致辞"
  ],
  "classics": [
   "Lakoff & Johnson, Metaphors We Live By (1980) | 2026-12-19",
