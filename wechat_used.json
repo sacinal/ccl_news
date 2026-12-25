@@ -54,7 +54,22 @@
   "10.1093/applin/amag117",
   "10.1016/j.acorp.2026.100204",
   "10.1007/s41701-026-00235-7",
-  "10.1057/s41599-026-09167-8"
+  "10.1057/s41599-026-09167-8",
+  "10.1371/journal.pone.0356147",
+  "10.1177/0267323105058253",
+  "10.1038/35050160",
+  "10.1038/s41591-021-01487-3",
+  "10.1093/elt/ccm080",
+  "10.1177/09579265211013118",
+  "10.1515/cog-2016-0015",
+  "10.1017/langcog.2016.6",
+  "10.4148/1051-0834.1282",
+  "10.1093/pubmed/fdn114",
+  "10.30958/ajmmc.11-3-3",
+  "10.1080/15377850802008335",
+  "10.1017/s0025100300006666",
+  "10.1016/j.wocn.2005.08.001",
+  "10.1186/s12874-016-0200-9"
  ],
  "terms": [
   "概念隐喻",
@@ -110,7 +125,8 @@
   "2026-12-21 | 高被引榜 | Cognitive Linguistics 2021—2025 年被引前 10（附 2024—2025 前 5） | OpenAlex，ISSN 0936-5907，2021-01-01—2025-12-31，type:article 99 篇，检索日 2026-12-21",
   "2026-12-22 | 关键词专题 | AI（artificial intelligence/ChatGPT/large language model(s)/generative AI/chatbot(s)） | OpenAlex，Discourse & Society、Critical Discourse Studies、Journal of Language and Politics、Discourse Studies、Discourse & Communication、Discourse, Context & Media、Social Semiotics、Metaphor and Symbol，2021-01-01—2026-12-21，type:article，标题+摘要检索，命中 37 篇，以 AI 为主要对象 32 篇，检索日 2026-12-22",
   "2026-12-23 | 经典老书 | Lakoff《Don't Think of an Elephant!》(2004/2014 新版) | CiNii 书目 + Van Wymeersch 2016 书评（章节）+ OpenAlex 被引与引用文献（W631469306，cites 2370 条），检索日 2026-12-23",
-  "2026-12-24 | 圣诞专题（关键词专题） | 标题含 Christmas/Xmas 的语言学与传播学论文：80 篇研究的主题归类（节日致辞最多） | OpenAlex，title.search:christmas|xmas，type:article，2000-01-01—2026-12-24，primary_topic 子领域 Linguistics and Language(3310)/Communication(3315)，命中 127 条，人工剔除 47 条后 80 篇，检索日 2026-12-24；备选：del Saz Rubio 2023 首相节日推文不礼貌回复、Janczyło 2025 王室圣诞致辞"
+  "2026-12-24 | 圣诞专题（关键词专题） | 标题含 Christmas/Xmas 的语言学与传播学论文：80 篇研究的主题归类（节日致辞最多） | OpenAlex，title.search:christmas|xmas，type:article，2000-01-01—2026-12-24，primary_topic 子领域 Linguistics and Language(3310)/Communication(3315)，命中 127 条，人工剔除 47 条后 80 篇，检索日 2026-12-24；备选：del Saz Rubio 2023 首相节日推文不礼貌回复、Janczyło 2025 王室圣诞致辞",
+  "2026-12-25 | 圣诞专题（高被引榜） | 标题或摘要提到 Christmas 的语言学与传播学论文被引前 10（圣诞在其中的角色：语料、例句、发现、双关等） | OpenAlex，title_and_abstract.search:christmas|xmas，type:article，2000-01-01—2026-12-24，primary_topic 子领域 3310/3315，命中 334 条，剔除作者名误命中、无摘要无法核实、无关与非英文后取前 10（第 10 名并列，共 11 篇），检索日 2026-12-25"
  ],
  "classics": [
   "Lakoff & Johnson, Metaphors We Live By (1980) | 2026-12-19",
@@ -120,6 +136,7 @@
   "2026-12-20 | 2026-12-13—2026-12-19 | 26 | 22"
  ],
  "methods": [
-  "Cohen's Kappa 编码者信度"
+  "Cohen's Kappa 编码者信度",
+  "多人标注与 Krippendorff's α"
  ]
 }
