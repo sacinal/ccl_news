@@ -69,7 +69,19 @@
   "10.1080/15377850802008335",
   "10.1017/s0025100300006666",
   "10.1016/j.wocn.2005.08.001",
-  "10.1186/s12874-016-0200-9"
+  "10.1186/s12874-016-0200-9",
+  "10.1017/cnj.2026.10057",
+  "10.1177/0957926510395440",
+  "10.1207/s15516709cog1201_2",
+  "10.1515/ip-2026-0078",
+  "10.1515/ip-2026-0168",
+  "10.1515/ip-2025-8006",
+  "10.1017/s0025100320000213",
+  "10.13064/ksss.2024.16.4.043",
+  "10.1080/09296174.2020.1737483",
+  "10.58803/jclr.v3i2.108",
+  "10.1075/pbns.160.13sau",
+  "10.32996/smjc.2026.4.1.1"
  ],
  "terms": [
   "概念隐喻",
@@ -82,7 +94,8 @@
   "视角",
   "前景与背景（图形与背景）",
   "近化（proximization）",
-  "指示空间理论（DST）"
+  "指示空间理论（DST）",
+  "力动态（force dynamics）"
  ],
  "datasets": [
   "10.5281/zenodo.19582953",
@@ -126,7 +139,9 @@
   "2026-12-22 | 关键词专题 | AI（artificial intelligence/ChatGPT/large language model(s)/generative AI/chatbot(s)） | OpenAlex，Discourse & Society、Critical Discourse Studies、Journal of Language and Politics、Discourse Studies、Discourse & Communication、Discourse, Context & Media、Social Semiotics、Metaphor and Symbol，2021-01-01—2026-12-21，type:article，标题+摘要检索，命中 37 篇，以 AI 为主要对象 32 篇，检索日 2026-12-22",
   "2026-12-23 | 经典老书 | Lakoff《Don't Think of an Elephant!》(2004/2014 新版) | CiNii 书目 + Van Wymeersch 2016 书评（章节）+ OpenAlex 被引与引用文献（W631469306，cites 2370 条），检索日 2026-12-23",
   "2026-12-24 | 圣诞专题（关键词专题） | 标题含 Christmas/Xmas 的语言学与传播学论文：80 篇研究的主题归类（节日致辞最多） | OpenAlex，title.search:christmas|xmas，type:article，2000-01-01—2026-12-24，primary_topic 子领域 Linguistics and Language(3310)/Communication(3315)，命中 127 条，人工剔除 47 条后 80 篇，检索日 2026-12-24；备选：del Saz Rubio 2023 首相节日推文不礼貌回复、Janczyło 2025 王室圣诞致辞",
-  "2026-12-25 | 圣诞专题（高被引榜） | 标题或摘要提到 Christmas 的语言学与传播学论文被引前 10（圣诞在其中的角色：语料、例句、发现、双关等） | OpenAlex，title_and_abstract.search:christmas|xmas，type:article，2000-01-01—2026-12-24，primary_topic 子领域 3310/3315，命中 334 条，剔除作者名误命中、无摘要无法核实、无关与非英文后取前 10（第 10 名并列，共 11 篇），检索日 2026-12-25"
+  "2026-12-25 | 圣诞专题（高被引榜） | 标题或摘要提到 Christmas 的语言学与传播学论文被引前 10（圣诞在其中的角色：语料、例句、发现、双关等） | OpenAlex，title_and_abstract.search:christmas|xmas，type:article，2000-01-01—2026-12-24，primary_topic 子领域 3310/3315，命中 334 条，剔除作者名误命中、无摘要无法核实、无关与非英文后取前 10（第 10 名并列，共 11 篇），检索日 2026-12-25",
+  "2026-12-26 | 期刊画像 | Intercultural Pragmatics（SSCI/AHCI）：官网定位与投稿要点 + 2026 年 26 篇研究论文归类 | 官网 2026-12-26；OpenAlex ISSN 1612-295X，type:article 按年分组，2026-01-01—12-31 共 31 条（article 26），检索日 2026-12-26",
+  "2026-12-26 | 圣诞专题（一张图看懂） | 领导人圣诞致辞研究的六条路线（语音、计量、功能语用、话语修辞、多模态、翻译） | OpenAlex，title_and_abstract.search 13 个致辞短语，2000-01-01—2026-12-26，命中 210，研究类 187，人工筛选 59，英文 25，检索日 2026-12-26"
  ],
  "classics": [
   "Lakoff & Johnson, Metaphors We Live By (1980) | 2026-12-19",
