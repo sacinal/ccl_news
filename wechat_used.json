@@ -98,7 +98,23 @@
   "10.1016/j.pragma.2026.12.001",
   "10.1177/14614456261506087",
   "10.1093/applin/amt018",
-  "10.1075/ijlcr.19001.gab"
+  "10.1075/ijlcr.19001.gab",
+  "10.1017/langcog.2026.10121",
+  "10.1093/applin/amac018",
+  "10.1093/applin/amad065",
+  "10.1093/applin/amab032",
+  "10.1093/applin/amac033",
+  "10.1093/applin/amae025",
+  "10.1093/applin/amac069",
+  "10.1093/applin/amae052",
+  "10.1093/applin/amab068",
+  "10.1093/applin/amac035",
+  "10.1093/applin/amac066",
+  "10.1093/applin/amaf045",
+  "10.1093/applin/amaf049",
+  "10.1093/applin/amaf043",
+  "10.1093/applin/amae092",
+  "10.1093/applin/amaf057"
  ],
  "terms": [
   "概念隐喻",
@@ -122,7 +138,8 @@
   "arXiv:2610.17778 (GENDIS)",
   "arXiv:2608.22446 (HiLeMe)",
   "arXiv:2605.25461 (MetaphorVU-Bench)",
-  "10.5281/zenodo.25058991 (cjk-shared-idioms)"
+  "10.5281/zenodo.25058991 (cjk-shared-idioms)",
+  "framingbench/framingbench (Hugging Face; LLMs Struggle to Rank Products Robustly)"
  ],
  "tools": [
   "spaCy",
@@ -161,7 +178,8 @@
   "2026-12-26 | 期刊画像 | Intercultural Pragmatics（SSCI/AHCI）：官网定位与投稿要点 + 2026 年 26 篇研究论文归类 | 官网 2026-12-26；OpenAlex ISSN 1612-295X，type:article 按年分组，2026-01-01—12-31 共 31 条（article 26），检索日 2026-12-26",
   "2026-12-26 | 圣诞专题（一张图看懂） | 领导人圣诞致辞研究的六条路线（语音、计量、功能语用、话语修辞、多模态、翻译） | OpenAlex，title_and_abstract.search 13 个致辞短语，2000-01-01—2026-12-26，命中 210，研究类 187，人工筛选 59，英文 25，检索日 2026-12-26",
   "2026-12-27 | 经典回看 | Thibodeau & Boroditsky (2011) Metaphors We Think With：五个实验与后续质疑、重复、元分析 | OpenAlex cites:W2033778615，1344 条引用记录（cited_by_count 1459），检索日 2026-12-27",
-  "2026-12-27 | 一张图看懂（机构） | 兰卡斯特大学语言学与英语语言系 38 位教师的研究方向 + 公开资源 | 官网人员页与个人主页，筛选讲师及以上 38 人，查阅日 2026-12-27"
+  "2026-12-27 | 一张图看懂（机构） | 兰卡斯特大学语言学与英语语言系 38 位教师的研究方向 + 公开资源 | 官网人员页与个人主页，筛选讲师及以上 38 人，查阅日 2026-12-27",
+  "2026-12-28 | 高被引榜 | Applied Linguistics 2021—2025 年被引前 10（附 2025 年前 5） | OpenAlex，ISSN 0142-6001，2021-01-01—2025-12-31，type:article 382 篇，检索日 2026-12-28（原拟 Journal of Pragmatics，前 10 中 3 篇无摘要而改）"
  ],
  "classics": [
   "Lakoff & Johnson, Metaphors We Live By (1980) | 2026-12-19",
