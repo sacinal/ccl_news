@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:34:27-05:00",
+ "updated": "2026-12-28T00:46:33-05:00",
  "window_note": "每日自动更新 · 保留近一年",
  "items": [
   {
@@ -11316,20 +11316,6 @@
    ]
   },
   {
-   "date": "2025-12-27",
-   "added": "2026-11-25",
-   "title": "Digital delegitimization: Biden representations in the astroturfing discourse of the RuNet",
-   "authors": "Mukhambetova et al.",
-   "venue": "Media, War & Conflict",
-   "url": "https://doi.org/10.1177/17506352251403052",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "合法化",
-    "表征"
-   ]
-  },
-  {
    "date": "2026-07-23",
    "added": "2026-11-25",
    "title": "\"A Critical Discourse Analysis of Self-representation in Selected Novels\"",
@@ -12412,19 +12398,6 @@
    ]
   },
   {
-   "date": "2025-12-27",
-   "added": "2026-11-25",
-   "title": "Interpersonal Meaning in Instagram Captions: a Discourse Analysis of the Instagram Account @kopikenangan.id",
-   "authors": "Zakiyah",
-   "venue": "Journal of Social Research",
-   "url": "https://doi.org/10.55324/josr.v5i1.2967",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "社交媒体"
-   ]
-  },
-  {
    "date": "2026-01-23",
    "added": "2026-11-25",
    "title": "A Longitudinal Analysis of Legitimizing Sustainability: Executive and Institutional Discourse as Strategic Communication",
@@ -12983,20 +12956,6 @@
     "性别",
     "政治话语",
     "框架"
-   ]
-  },
-  {
-   "date": "2025-12-27",
-   "added": "2026-11-25",
-   "title": "ACritical Discourse Analysis of women’s Empowerment in Henrik Ibsen’s A Doll’s House",
-   "authors": "Turki",
-   "venue": "Journal of AlMaarif University College",
-   "url": "https://doi.org/10.51345/.v36i4.1195.g610",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "性别"
    ]
   },
   {
@@ -16488,19 +16447,6 @@
    ]
   },
   {
-   "date": "2025-12-27",
-   "added": "2026-11-25",
-   "title": "The promise of learner subjectification in authentic learning: A critical discourse analysis of learner agency in EdTech masterplans",
-   "authors": "Woo et al.",
-   "venue": "Policy Futures in Education",
-   "url": "https://doi.org/10.1177/14782103251411708",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA"
-   ]
-  },
-  {
    "date": "2026-01-26",
    "added": "2026-11-25",
    "title": "Keyboard Warriors and Peace-makers",
@@ -18835,21 +18781,6 @@
     "CDA",
     "语料库",
     "性别"
-   ]
-  },
-  {
-   "date": "2025-12-27",
-   "added": "2026-11-25",
-   "title": "Securitization of Migration In Turkish Newspapers (2015-2024): A Discourse Analysis Post-9/11 Within The Framework of The Copenhagen School",
-   "authors": "Kalkan Esen",
-   "venue": "Toplum ve Kültür Araştırmaları Dergisi",
-   "url": "https://doi.org/10.48131/jscs.1756954",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "移民",
-    "新闻",
-    "教育"
    ]
   },
   {
@@ -71198,6 +71129,239 @@
    "tags": [
     "隐喻",
     "速查"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "added": "2026-12-28",
+   "title": "Critical Discourse Analysis on Instagram Posts on @eye.on.palestine about Scabies in Israeli Prisons",
+   "authors": "Luthfiah et al.",
+   "venue": "Assuthur: Jurnal Pendidikan Bahasa Arab",
+   "url": "https://doi.org/10.58194/as.v5i2.3862",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "批评话语分析",
+    "Instagram",
+    "监狱报道"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "added": "2026-12-28",
+   "title": "Representation of Language, Authority, and Culture in Arabic Language Learning Content on TikTok Cairo Arabic Center: Fairclough's Critical Discourse Analysis",
+   "authors": "Rahmani et al.",
+   "venue": "Assuthur: Jurnal Pendidikan Bahasa Arab",
+   "url": "https://doi.org/10.58194/as.v5i2.3702",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "Fairclough",
+    "TikTok",
+    "表征"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "added": "2026-12-28",
+   "title": "Worship Boundaries In Qur’an 109 (Al-Kāfirūn): A Faircloughian Critical Discourse Analysis",
+   "authors": "Abdul Jabbar Hilmi Syarief et al.",
+   "venue": "Assuthur: Jurnal Pendidikan Bahasa Arab",
+   "url": "https://doi.org/10.58194/as.v5i2.3769",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "Fairclough",
+    "宗教文本"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "added": "2026-12-28",
+   "title": "On Grammatical Metaphor in Business English Negotiation",
+   "authors": "Mao et al.",
+   "venue": "BRAND. Broad Research in Accounting, Negotiation, and Distribution",
+   "url": "https://doi.org/10.70594/brand/9.1/1",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "语法隐喻",
+    "商务英语",
+    "谈判"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "added": "2026-12-28",
+   "title": "Constructing Moral Journalism Discourse: Multimodal Design of @sediksi’s Instagram Carousels on Kanjuruhan",
+   "authors": "Nurfajriani et al.",
+   "venue": "Berkala Ilmiah Pendidikan",
+   "url": "https://doi.org/10.51214/bip.v7i1.2500",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "Instagram",
+    "新闻话语"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "added": "2026-12-28",
+   "title": "Organic Farming Discourse on X/Twitter: A Computational Analysis of Hindi Posts (2014–2025)",
+   "authors": "Khan et al.",
+   "venue": "Indian Journal of Extension Education",
+   "url": "https://doi.org/10.48165/ijee.2027.63135",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "社交媒体话语",
+    "计算分析"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "added": "2026-12-28",
+   "title": "Sentiment Classification and Temporal Trend Analysis of Climate Change Discourse on Twitter Using BERT",
+   "authors": "Jothi et al.",
+   "venue": "JOIV : International Journal on Informatics Visualization",
+   "url": "https://doi.org/10.62527/joiv.10.6-2.5935",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "气候话语",
+    "Twitter",
+    "BERT"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "added": "2026-12-28",
+   "title": "Constructing Unity through Shared Memory: A Discourse-Historical Analysis of King Charles III’s Address to the U.S. Congress",
+   "authors": "Almaaroof et al.",
+   "venue": "Journal of Al-Farahidi's Arts",
+   "url": "https://doi.org/10.25130/jfa.conf.11.2.17",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "话语历史分析",
+    "政治演讲",
+    "集体记忆"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "added": "2026-12-28",
+   "title": "Digital Official Discourse and its Implications Political Persuasion : An Analytical Linguistic Study",
+   "authors": "Abdulrahman",
+   "venue": "Journal of Al-Farahidi's Arts",
+   "url": "https://doi.org/10.25130/jfa.conf.11.2.18",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "官方话语",
+    "政治说服"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "added": "2026-12-28",
+   "title": "Medicalization and Commodification in Anti-Aging Advertising: A Multimodal Critical Discourse Analysis",
+   "authors": "Yasin et al.",
+   "venue": "Journal of Social Horizons",
+   "url": "https://doi.org/10.66925/jsh9a2wwr59",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态CDA",
+    "广告",
+    "抗衰老"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "added": "2026-12-28",
+   "title": "Critical Discourse Analysis of Selected Poems from Gabriel Bassey Egbe’s Laughter from the River",
+   "authors": "Ayeni",
+   "venue": "Languag(e)ing, Literacies and Humanity (Veritas University Press Limited)",
+   "url": "https://doi.org/10.66809/vejoh.book.2026.01.ch24",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "批评话语分析",
+    "诗歌"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "added": "2026-12-28",
+   "title": "Linguistic Reflections of Sexism in Everyday Spoken Discourse",
+   "authors": "Ogunsiji",
+   "venue": "Languag(e)ing, Literacies and Humanity (Veritas University Press Limited)",
+   "url": "https://doi.org/10.66809/vejoh.book.2026.01.ch25",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "性别歧视",
+    "日常话语"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "added": "2026-12-28",
+   "title": "Qur'anic Authority and Public Policy Framing in Nusron Wahid's Interpretation of QS. Quraysh [106]: 4",
+   "authors": "Lathiefah et al.",
+   "venue": "QiST: Journal of Quran and Tafseer Studies",
+   "url": "https://doi.org/10.23917/qist.v5i3.20850",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政策框架",
+    "宗教权威"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "added": "2026-12-28",
+   "title": "Framing Conflict through Propaganda Filters: A Comparative Analysis of USA and Pakistani Media Coverage of the Afghanistan and Russia-Ukraine Wars",
+   "authors": "Alam",
+   "venue": "Responsible Education Learning and Teaching in Emerging Economies",
+   "url": "https://doi.org/10.26710/relate.v8i1.4222",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体框架",
+    "战争报道",
+    "宣传模型"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "added": "2026-12-28",
+   "title": "Visual Imagery Ability Predicts Neural Sensitivity to Metaphoric Gestures in L2 Speech Comprehension",
+   "authors": "Yan et al.",
+   "venue": "The Proceedings of the Annual Convention of the Japanese Psychological Association",
+   "url": "https://doi.org/10.4992/pacjpa.90.0_1008",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "隐喻手势",
+    "二语理解",
+    "神经"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "added": "2026-12-28",
+   "title": "Islamic Education, Pancasila, and National Consensus: A Historical Genealogy of Anti-Pancasila Discourse",
+   "authors": "Hidayat",
+   "venue": "Al-Mudarris (Jurnal Ilmiah Pendidikan Islam)",
+   "url": "https://doi.org/10.23971/mdr.v9i4.12505",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政治话语",
+    "谱系分析"
    ]
   }
  ]
