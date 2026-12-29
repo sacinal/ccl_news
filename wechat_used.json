@@ -153,10 +153,11 @@
   "10.48659/2x9w-rk64",
   "10.3115/980845.980860",
   "10.4324/9781003289746-23",
-  "10.1093/applin/amw028",
-  "10.1080/10410236.2020.1844989",
-  "10.1080/10926488.2024.2429988",
-  "10.17185/duepublico/83830"
+  "10.31513/linguistica.2018.v14n1a18646",
+  "10.3390/languages4020022",
+  "10.1075/cf.00034.lan",
+  "10.1075/hcp.73.01lan",
+  "10.1075/hcp.81.02lan"
  ],
  "terms": [
   "概念隐喻",
@@ -225,12 +226,11 @@
   "2026-12-28 | 高被引榜 | Applied Linguistics 2021—2025 年被引前 10（附 2025 年前 5） | OpenAlex，ISSN 0142-6001，2021-01-01—2025-12-31，type:article 382 篇，检索日 2026-12-28（原拟 Journal of Pragmatics，前 10 中 3 篇无摘要而改）",
   "2026-12-28 | 期刊盘点（用户点名） | SSCI 语言学类 193 本全名单：方向、出版社、2025 发文量、一刊多标、话语期刊归类 | Master Journal List 公开检索（SSCI + Linguistics，196 条，JCR SSCI Linguistics 193 本）+ OpenAlex 2025 type:article，检索日 2026-12-28",
   "2026-12-28 | 关键词专题（用户点名） | 为什么有人说话听起来像吵架：说话方式与（不）礼貌、\"凶\"的感知 | OpenAlex，SSCI 语言学类 193 本，1990—2026，标题+摘要两组检索式，合并 130 篇，人工保留 38 篇，检索日 2026-12-28；同日改为综述体，补充普通话研究（OpenAlex 不限期刊补检）",
-  "2026-12-29 | 经典老书 | Semino《Metaphor in Discourse》(2008)：章节地图、三个核心概念、后续\"隐喻框架\"研究 | 剑桥官网目录与第 1 章试读 + OpenAlex W364675936（被引 1949，cites 1789 条），检索日 2026-12-29"
+  "2026-12-29 | 语言学家（新栏目，取代经典老书；替换已撤下的 Semino 经典老书稿） | Ronald W. Langacker：生平、学术三阶段、核心主张、荣誉、31 位博士生与访学者、与中国、现状 | UCSD 个人主页简历/著作/讲座目录 + Pinheiro 2018 访谈 + OpenAlex A5018950644，检索日 2026-12-29"
  ],
  "classics": [
   "Lakoff & Johnson, Metaphors We Live By (1980) | 2026-12-19",
-  "Lakoff, Don't Think of an Elephant! (2004; The ALL NEW 2014) | 2026-12-23",
-  "Semino, Metaphor in Discourse (2008) | 2026-12-29"
+  "Lakoff, Don't Think of an Elephant! (2004; The ALL NEW 2014) | 2026-12-23"
  ],
  "weekly": [
   "2026-12-20 | 2026-12-13—2026-12-19 | 26 | 22",
@@ -239,5 +239,8 @@
  "methods": [
   "Cohen's Kappa 编码者信度",
   "多人标注与 Krippendorff's α"
+ ],
+ "linguists": [
+  "Ronald W. Langacker | 2026-12-29"
  ]
 }
