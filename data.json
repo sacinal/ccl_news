@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:39:29-05:00",
+ "updated": "2026-12-30T00:45:31-05:00",
  "window_note": "每日自动更新 · 保留近一年",
  "items": [
   {
@@ -4903,21 +4903,6 @@
     "新闻话语",
     "语料库",
     "汉语/中国"
-   ],
-   "added": "2026-11-18"
-  },
-  {
-   "date": "2025-12-29",
-   "authors": "El Moene",
-   "title": "Between Economic Failure and Success: A Corpus-Assisted Eco-Critical Analysis of Climate Change Framing in Moroccan News",
-   "venue": "Corpus Pragmatics",
-   "url": "https://doi.org/10.1007/s41701-025-00222-4",
-   "cat": "metaphor",
-   "core": false,
-   "tags": [
-    "新闻话语",
-    "气候话语",
-    "语料库"
    ],
    "added": "2026-11-18"
   },
@@ -11085,19 +11070,6 @@
    ]
   },
   {
-   "date": "2025-12-29",
-   "added": "2026-11-25",
-   "title": "LINGUISTIC REFLECTION OF STYLISTIC DEVICES IN MEDIA DISCOURSE",
-   "authors": "Madatova",
-   "venue": "Advanced Linguistics",
-   "url": "https://doi.org/10.20535/.2025.16.344047",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "媒体话语"
-   ]
-  },
-  {
    "date": "2026-03-16",
    "added": "2026-11-25",
    "title": "Acculturation in Modern and Contemporary Arabic Critical Discourse",
@@ -11393,19 +11365,6 @@
    "core": false,
    "tags": [
     "媒体话语"
-   ]
-  },
-  {
-   "date": "2025-12-29",
-   "added": "2026-11-25",
-   "title": "Interaction of Language Means in the Formation of Credibility in Political Discourse",
-   "authors": "Alexiyevets",
-   "venue": "Advanced Linguistics",
-   "url": "https://doi.org/10.20535/.2025.16.344115",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "政治话语"
    ]
   },
   {
@@ -13001,21 +12960,6 @@
    ]
   },
   {
-   "date": "2025-12-29",
-   "added": "2026-11-25",
-   "title": "Metaphorization of Power and Conflict in Political Discourse (Based on Emmanuel Macron’s Speeches)",
-   "authors": "Moisiuk",
-   "venue": "Advanced Linguistics",
-   "url": "https://doi.org/10.20535/.2025.16.342984",
-   "cat": "metaphor",
-   "core": false,
-   "tags": [
-    "隐喻",
-    "战争冲突",
-    "演讲"
-   ]
-  },
-  {
    "date": "2026-01-01",
    "added": "2026-11-25",
    "title": "Elevated Discourse Analysis - The Role of the Media Ethicist in Human Ecological Recovery",
@@ -13332,21 +13276,6 @@
     "CDA",
     "性别",
     "媒体话语"
-   ]
-  },
-  {
-   "date": "2025-12-29",
-   "added": "2026-11-25",
-   "title": "A Critical Discourse Analysis of Contrasting Perspectives in Newspaper Coverage of the Israel-Palestine Conflict",
-   "authors": "Ghavidel Sedigh et al.",
-   "venue": "Anadolu Üniversitesi Sosyal Bilimler Dergisi",
-   "url": "https://doi.org/10.18037/ausbd.1666953",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "巴以",
-    "战争冲突"
    ]
   },
   {
@@ -16562,21 +16491,6 @@
    ]
   },
   {
-   "date": "2025-12-29",
-   "added": "2026-11-25",
-   "title": "Converging Narratives on the European Green Deal: Polarised Homogeneity in Central European MEPs’ Facebook Discourse",
-   "authors": "Walewicz",
-   "venue": "Politics in Central Europe",
-   "url": "https://doi.org/10.2478/pce-2025-0021",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "气候环境",
-    "社交媒体",
-    "极化"
-   ]
-  },
-  {
    "date": "2026-04-23",
    "added": "2026-11-25",
    "title": "Revealing Gender Inequality and Cisheteropatriarchy in Japan’s New Civics and Society Textbooks: A Feminist Discourse Analysis",
@@ -16726,20 +16640,6 @@
    "core": false,
    "tags": [
     "合法化"
-   ]
-  },
-  {
-   "date": "2025-12-29",
-   "added": "2026-11-25",
-   "title": "DISCURSIVELY CONSTITUTING DEMOCRATIC POWER: A SOCIO-COGNITIVE CRITICAL DISCOURSE ANALYSIS OF ZOHRAN MAMDANI’S VICTORY SPEECH",
-   "authors": "Sajad Ali et al.",
-   "venue": "Journal of Applied Linguistics and TESOL (JALT)",
-   "url": "https://doi.org/10.63878/jalt1624",
-   "cat": "cda",
-   "core": false,
-   "tags": [
-    "CDA",
-    "演讲"
    ]
   },
   {
@@ -17605,20 +17505,6 @@
    ]
   },
   {
-   "date": "2025-12-29",
-   "added": "2026-11-25",
-   "title": "Guardians of Grammar, Gatekeepers of Gender: A Critical Discourse Analysis of the Académie Française’s Report on the Feminization of Professional Titles",
-   "authors": "Intamart",
-   "venue": "Discourses on Culture",
-   "url": "https://doi.org/10.2478/doc-2025-0020",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "性别"
-   ]
-  },
-  {
    "date": "2026-08-10",
    "added": "2026-11-25",
    "title": "Words That Divide A Cross-Cultural and Computational Analysis of Linguistic Stereotypes, Generalizations, and Clichés in Global News Discourse",
@@ -17914,20 +17800,6 @@
    ]
   },
   {
-   "date": "2025-12-29",
-   "added": "2026-11-25",
-   "title": "The “Other” through the eyes of the host: a discourse analysis of American and German YouTube users’ reactions to migration and immigrant issues",
-   "authors": "Saglik",
-   "venue": "Comparative Migration Studies",
-   "url": "https://doi.org/10.1186/s40878-025-00507-2",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "移民",
-    "社交媒体"
-   ]
-  },
-  {
    "date": "2026-01-04",
    "added": "2026-11-25",
    "title": "An Ecolinguistic Analysis of Advertising Discourse: How Framing Techniques Replace Natural Products With Marketed Narratives in Saudi Arabia",
@@ -18114,20 +17986,6 @@
    "core": false,
    "tags": [
     "社交媒体"
-   ]
-  },
-  {
-   "date": "2025-12-29",
-   "added": "2026-11-25",
-   "title": "Gendered oppression and textual power: A critical discourse analysis of online gender-based violence in the RK case on IDNTimes.com",
-   "authors": "Shifa Putri Agdelia et al.",
-   "venue": "Digital Theory, Culture & Society",
-   "url": "https://doi.org/10.61126/dtcs.v3i2.117",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "性别"
    ]
   },
   {
@@ -18338,19 +18196,6 @@
    "tags": [
     "CDA",
     "意识形态"
-   ]
-  },
-  {
-   "date": "2025-12-29",
-   "added": "2026-11-25",
-   "title": "Comparative Multimodal Discourse Analysis of Functional Roles of Technology in Barbie 2023",
-   "authors": "Lau",
-   "venue": "Journal of Advanced Research in Women’s Studies",
-   "url": "https://doi.org/10.33422/jarws.v3i2.1114",
-   "cat": "multi",
-   "core": false,
-   "tags": [
-    "多模态"
    ]
   },
   {
@@ -19888,21 +19733,6 @@
    ]
   },
   {
-   "date": "2025-12-29",
-   "added": "2026-11-25",
-   "title": "Analyze the Construction of Gendered Identities and the Discursive Representations of Masculinity and Misogyny in Pakistani Television Dramas through a Critical Discourse Framework and Their Impact on Societal Norms and Audience Perceptions",
-   "authors": "Sadia Hassan et al.",
-   "venue": "Social Science Review Archives",
-   "url": "https://doi.org/10.70670/sra.v3i4.1423",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "性别",
-    "身份"
-   ]
-  },
-  {
    "date": "2026-10-20",
    "added": "2026-11-25",
    "title": "Discursive Strategies in the Self-Construction of the Guangdong-Hong Kong-Macao Greater Bay Area’s International Image: A Corpus-Based Critical Discourse Study of <i>China Daily</i>",
@@ -19915,21 +19745,6 @@
     "CDA",
     "语料库",
     "中国"
-   ]
-  },
-  {
-   "date": "2025-12-29",
-   "added": "2026-11-25",
-   "title": "LINGUISTIC AND IDEOLOGICAL CONSTRUCTIONS OF HONOUR, SHAME, AND MODESTY IN PAKISTANI ENGLISH-LANGUAGE NEWSPAPERS: A CORPUS-ASSISTED SOCIOLINGUISTIC AND CRITICAL DISCOURSE ANALYSIS OF GENDERED PATRIARCHAL SOCIALIZATION ANALYSIS",
-   "authors": "Anam",
-   "venue": "Zenodo preprint",
-   "url": "https://doi.org/10.5281/zenodo.18080738",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "语料库",
-    "性别"
    ]
   },
   {
@@ -28267,21 +28082,6 @@
    "core": false,
    "tags": [
     "话语分析"
-   ]
-  },
-  {
-   "date": "2025-12-29",
-   "added": "2026-11-25",
-   "title": "Contrastive Analysis of Media Framing in German, Arabic, Spanish, and French: A Corpus-Based Study of Migration Discourse in Translated News Articles",
-   "authors": "Asali-van der Wal et al.",
-   "venue": "Studies in Media and Communication",
-   "url": "https://doi.org/10.11114/smc.v14i2.8162",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "语料库",
-    "移民",
-    "新闻"
    ]
   },
   {
@@ -45037,19 +44837,6 @@
    "tags": [
     "俄乌",
     "新闻"
-   ]
-  },
-  {
-   "date": "2025-12-29",
-   "added": "2026-11-25",
-   "title": "Reproducing Media and Information Literacy in the Encyclicals of Pope Francis: A Discursive Strategy Analysis",
-   "authors": "University of the Philippines Open University et al.",
-   "venue": "Religion and Social Communication",
-   "url": "https://doi.org/10.62461/jdr111026",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "媒体话语"
    ]
   },
   {
@@ -72410,6 +72197,448 @@
     "互文性",
     "父权",
     "幽默"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Schema-driven vs function-driven metaphor analysis of art reception narratives",
+   "authors": "Olszewska et al.",
+   "venue": "Studia Linguistica",
+   "url": "https://doi.org/10.19195/0137-1169.45.6",
+   "cat": "theory",
+   "core": false,
+   "tags": [
+    "隐喻分析方法",
+    "叙事"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "title": "Teaching in multilingual classrooms: a metaphor analysis of Czech pedagogical materials for teachers",
+   "authors": "Rycheva",
+   "venue": "Cogent Education",
+   "url": "https://doi.org/10.1080/2331186x.2026.2772189",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "教育话语",
+    "隐喻分析"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Managing Risk Through Metaphor: A Genre‐Based Analysis of Occupational Health and Safety Discourse in Corporate Sustainability Reporting",
+   "authors": "Li et al.",
+   "venue": "International Journal of Applied Linguistics",
+   "url": "https://doi.org/10.1111/ijal.70476",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "企业话语",
+    "风险",
+    "体裁分析"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Metaphor, Persuasion and Access in Nigerian Political Speeches: Designing a Replicable Study of English Political Rhetoric and Its Library Record",
+   "authors": "Igbokwe et al.",
+   "venue": "American Journal of Arts and Human Science",
+   "url": "https://doi.org/10.54536/ajahs.v5i4.9104",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "政治演讲",
+    "尼日利亚",
+    "说服"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Metaphors our minds work by: On motivation of multimodal color metaphors of emotions in animated film “Inside Out” (2015)",
+   "authors": "Żak et al.",
+   "venue": "Studia Linguistica",
+   "url": "https://doi.org/10.19195/0137-1169.45.9",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "情绪隐喻",
+    "动画电影",
+    "颜色"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Translating Metaphors in Oncology Papers: Assessing Newmark’s Approach to English–Chinese Translation",
+   "authors": "Tang",
+   "venue": "International Journal of Public Health and Medical Research",
+   "url": "https://doi.org/10.62051/ijphmr.v6n11.04",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "隐喻翻译",
+    "医学文本",
+    "英汉"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "title": "Dualism in Metaphors of Mental Health Issues: Are There Associations with Disorder Symptomatology?",
+   "authors": "Maja et al.",
+   "venue": "Metaphor and Symbol",
+   "url": "https://doi.org/10.1080/10926488.2026.2742142",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "心理健康",
+    "二元论"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "title": "To Infinity and Beyond: Metaphorical Conceptualizations of Outer Space in Popular Science Books",
+   "authors": "Törmä et al.",
+   "venue": "Metaphor and Symbol",
+   "url": "https://doi.org/10.1080/10926488.2026.2765537",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "科普",
+    "太空",
+    "概念化"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "title": "THE REPRESENTATION OF LONDON TOURISM IN EDUCATIONAL VIDEOS: A MULTIMODAL DISCOURSE ANALYSIS",
+   "authors": "Puspita Sari et al.",
+   "venue": "Sabbhata Yatra: Jurnal Pariwisata dan Budaya",
+   "url": "https://doi.org/10.53565/sabbhatayatra.v7i2.3021",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态话语分析",
+    "旅游",
+    "教育视频"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Cognitive-pragmatic View of Metaphtonymy Representation in English Binomials",
+   "authors": "Korolyov",
+   "venue": "Preprint",
+   "url": "https://doi.org/10.2139/ssrn.7831341",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "隐转喻",
+    "二项式",
+    "认知语用"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Transgender Identity In Arab Users’ Facebook Comments: A Critical Discourse Analysis",
+   "authors": "Ab Rashid et al.",
+   "venue": "Journal of Homosexuality",
+   "url": "https://doi.org/10.1080/00918369.2026.2785096",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "社交媒体",
+    "跨性别",
+    "身份"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Decolonising News Agenda-Setting: A Critical Discourse Analysis of the Adetshina Saga",
+   "authors": "Moyo",
+   "venue": "Journal of African Linguistic Anthropology",
+   "url": "https://doi.org/10.47298/jafala.v4-i2-a2",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻议程",
+    "去殖民",
+    "CDA"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "A Critical Ecolinguistic Study of the Faculty’s Vision and Mission at Mulawarman University",
+   "authors": "Halimah et al.",
+   "venue": "Jurnal Riseta Soshum",
+   "url": "https://doi.org/10.70392/jrs.v3i2.39",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "生态语言学",
+    "机构话语"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Ideological Framing in Indonesian Online News: A Critical Discourse Analysis on Labuan Bajo’s Tourism Development in The Jakarta Post",
+   "authors": "Enga",
+   "venue": "LINGUAVERSE: Journal of English Studies",
+   "url": "https://doi.org/10.58330/linguaverse.v1i2.14",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻框架",
+    "意识形态",
+    "旅游开发"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Framing Human Trafficking",
+   "authors": "Rister",
+   "venue": "The Journal of Public Interest Communications",
+   "url": "https://doi.org/10.32473/jpic.v10.i3.p3",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "人口贩卖"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "title": "Presidential Crisis Rhetoric and Federal Intervention: Framing Tinubu’s 2025 Rivers State Emergency Broadcast",
+   "authors": "Inobemhe et al.",
+   "venue": "Al-i’lam - Journal of Contemporary Islamic Communication and Media",
+   "url": "https://doi.org/10.33102/jcicom.vol6no2.165",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "危机修辞",
+    "尼日利亚",
+    "总统讲话"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "title": "Pragmatics of existence: Constructing existential threat through pragmatic acts and framing in selected YouTube news headlines",
+   "authors": "Olutayo et al.",
+   "venue": "Crisis and Risk Communication",
+   "url": "https://doi.org/10.1080/29986907.2026.2773518",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻标题",
+    "框架",
+    "语用"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Who securitises European defence? Institutional differentiation in EU security discourse, 2000–2024",
+   "authors": "Ahmedoglu",
+   "venue": "European Security",
+   "url": "https://doi.org/10.1080/09662839.2026.2779111",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "安全化",
+    "欧盟",
+    "防务"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Language Framing in Media Messaging and Its Implications for Conflict Escalation in Adamawa and Taraba State, Nigeria.",
+   "authors": "Abba et al.",
+   "venue": "MODIBBO ADAMA INTERNATIONAL JOURNAL OF MANAGEMENT AND SOCIAL SCIENCES",
+   "url": "https://doi.org/10.64290/maijomas.v1i2.79",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体框架",
+    "冲突",
+    "尼日利亚"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Framing Male Gender-Based Violence in Tanzanian Print Media: a Comparative Content Analysis of Mwananchi and Habari Leo",
+   "authors": "Kasuga et al.",
+   "venue": "Greener Journal of Journalism, Advertisement and Mass Communication",
+   "url": "https://doi.org/10.15580/gjjamc.2026.1.113026195",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻框架",
+    "性别暴力",
+    "坦桑尼亚"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "I’m just asking questions: unpacking the functions of conspiracy rhetoric in populist discourse",
+   "authors": "Sawyer et al.",
+   "venue": "Contemporary Politics",
+   "url": "https://doi.org/10.1080/13569775.2026.2779215",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "民粹",
+    "阴谋论修辞"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Constructing Political Legitimacy through TikTok Influencer Discourse in the 2024 NTT Regional Elections",
+   "authors": "Dini et al.",
+   "venue": "Glosains: Jurnal Sains Global Indonesia",
+   "url": "https://doi.org/10.59784/glosains.v7i6.1096",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "合法化",
+    "TikTok",
+    "选举"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Language and Discourse of Otherness among Karen Students in Thai Cooperative Education Contexts",
+   "authors": "Techa et al.",
+   "venue": "Discourses on Culture",
+   "url": "https://doi.org/10.2478/doc-2026-0018",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "他者化",
+    "身份",
+    "教育"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "INTERNATIONAL MEDIA FRAMING IN COVERING ISRAEL-PALESTINE CONFLICT’S ESCALATION: OCTOBER 2023 – JULY 2025",
+   "authors": "Sukmadewi et al.",
+   "venue": "Intermestic: Journal of International Studies",
+   "url": "https://doi.org/10.24198/intermestic.v11n1.4",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻框架",
+    "巴以冲突"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Digital health communication: a critical discourse analysis of private digital healthcare providers’ communication on obesity and weight-loss medication",
+   "authors": "Eriksson et al.",
+   "venue": "Scandinavian Journal of Primary Health Care",
+   "url": "https://doi.org/10.1080/02813432.2026.2780629",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "健康传播",
+    "批评话语分析"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "title": "Unveiling Bugis-Malay Through Cultural Promotion on Tiktok: A Multimodal Discourse Analysis",
+   "authors": "Ungku Mohd Nordin et al.",
+   "venue": "LSP International Journal",
+   "url": "https://doi.org/10.11113/lspi.v13.26978",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "TikTok",
+    "多模态话语分析",
+    "文化推广"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "title": "AGENCY, MODALITY, AND THE NATURALIZATION OF POLITICAL “TRUTHS”: A CRITICAL DISCOURSE ANALYSIS OF DONALD TRUMP’S JANUARY 6, 2026 SPEECH",
+   "authors": "Kieu et al.",
+   "venue": "VNU Journal of Foreign Studies",
+   "url": "https://doi.org/10.63023/2525-2445/jfs.ulis.5878",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "特朗普",
+    "情态",
+    "合法化"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "The Rhetoric of Hashtags in the Saudi Ministry of Culture’s Discourse on X: A Multimodal Rhetorical Study of Saudi Founding Day, Saudi National Day, and World Arabic Language Day",
+   "authors": "Salman",
+   "venue": "Dragoman Journal",
+   "url": "https://doi.org/10.63132/ati.2026.therhe.6032",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "话题标签",
+    "多模态修辞",
+    "沙特"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "Identification of Explicit and Implicit Emotional Meaning in Children with and without Neurodevelopmental Disorders: A Visual-World Eye-Tracking Study",
+   "authors": "Ahufinger et al.",
+   "venue": "Journal of Child Language",
+   "url": "https://doi.org/10.1017/s0305000926101159",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "眼动",
+    "视觉情境范式",
+    "儿童"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "title": "No Reliable Online Effect of Semantic Radical–Category Consistency in Incidental Chinese Novel Word Learning Under Postponed Context: Eye-Movement Evidence",
+   "authors": "Xu et al.",
+   "venue": "Behavioral Sciences",
+   "url": "https://doi.org/10.3390/bs0004709583",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "眼动",
+    "词汇学习",
+    "汉字部件"
    ]
   }
  ]
