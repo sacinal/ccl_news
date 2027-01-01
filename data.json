@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:34:16-05:00",
+ "updated": "2027-01-01T00:19:05-05:00",
  "window_note": "每日自动更新 · 保留近一年",
  "items": [
   {
@@ -11761,20 +11761,6 @@
    ]
   },
   {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "A multimodal critical discourse analysis of unspeakable: the Tulsa Race Massacre",
-   "authors": "Joines",
-   "venue": "English Teaching: Practice & Critique",
-   "url": "https://doi.org/10.1108/etpc-04-2025-0084",
-   "cat": "multi",
-   "core": false,
-   "tags": [
-    "CDA",
-    "多模态"
-   ]
-  },
-  {
    "date": "2026-10-09",
    "added": "2026-11-25",
    "title": "Language, Resistance, and Power: A Feminist Discourse Analysis of Sultana’s Dream",
@@ -12049,20 +12035,6 @@
    "tags": [
     "CDA",
     "性别",
-    "表征"
-   ]
-  },
-  {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "Representing Iran as a Threat: A Critical Discourse Analysis of Obama’s Rhetoric",
-   "authors": "Basarati et al.",
-   "venue": "Journal for Perspectives of Economic Political and Social Integration",
-   "url": "https://doi.org/10.18290/pepsi-2025-0001",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
     "表征"
    ]
   },
@@ -12440,19 +12412,6 @@
    "tags": [
     "CDA",
     "性别"
-   ]
-  },
-  {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "Myriad Mediation: Discourses on Media as a Research Tool with Reference to Tea Narratives",
-   "authors": "Sarkar",
-   "venue": "Zenodo preprint",
-   "url": "https://doi.org/10.5281/zenodo.18249185",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "媒体话语"
    ]
   },
   {
@@ -14075,20 +14034,6 @@
    ]
   },
   {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "From a Technical Term to a Moralized: A Discourse Analysis of \"Cābiān\" (\"Borderline\") on Social Media",
-   "authors": "Huang",
-   "venue": "Modern Economics & Management Forum",
-   "url": "https://doi.org/10.32629/memf.v6i6.4643",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "社交媒体",
-    "媒体话语"
-   ]
-  },
-  {
    "date": "2026-01-01",
    "added": "2026-11-25",
    "title": "Linguistic and Visual Manipulation in British Political Media Discourse (on Jeremy Corbyn Publications)",
@@ -14357,21 +14302,6 @@
    "tags": [
     "外交",
     "中国"
-   ]
-  },
-  {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "Unpacking Speech Acts in Political Discourse Joe Biden’s Speeches on the Hamas and Israel Conflict",
-   "authors": "Wibowo et al.",
-   "venue": "Teaching English as Foreign Language, Literature and Linguisticss",
-   "url": "https://doi.org/10.33752/teflics.v5i2.10313",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "巴以",
-    "战争冲突",
-    "演讲"
    ]
   },
   {
@@ -14918,20 +14848,6 @@
    ]
   },
   {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "DISCOURSE ON GENDER, RELIGION AND CULTURE IN PAKISTANI DRAMAS: A NARRATIVE ANALYSIS OF PAKISTANI TELEVISION DRAMA.",
-   "authors": "Aziz",
-   "venue": "Zenodo preprint",
-   "url": "https://doi.org/10.5281/zenodo.18106014",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "性别",
-    "宗教"
-   ]
-  },
-  {
    "date": "2026-01-28",
    "added": "2026-11-25",
    "title": "A Contrastive Critical Discourse Analysis of Pseudo-Ignorance in two English and Arabic Politicians' Speeches",
@@ -15159,21 +15075,6 @@
    "core": false,
    "tags": [
     "广告"
-   ]
-  },
-  {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "Ideological Framing of Gender in The Guardian: A Critical Discourse Analysis of Trump’s Two-Gender Policy",
-   "authors": "Batool et al.",
-   "venue": "ACADEMIA International Journal for Social Sciences",
-   "url": "https://doi.org/10.63056/acad.004.04.1267",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "特朗普",
-    "性别"
    ]
   },
   {
@@ -16405,19 +16306,6 @@
    ]
   },
   {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "The social and material connections of minority children and young people settled in Norway. A critical discourse review",
-   "authors": "Borch",
-   "venue": "Childhood",
-   "url": "https://doi.org/10.1177/09075682251321606",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA"
-   ]
-  },
-  {
    "date": "2026-04-22",
    "added": "2026-11-25",
    "title": "Unveiling Power Dynamics: A Critical Discourse Analysis of Cybercrimes News Reporting in Pakistani Print Media",
@@ -16543,21 +16431,6 @@
     "CDA",
     "语料库",
     "政策话语"
-   ]
-  },
-  {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "Representation of Power and Nationalism in the Guided Democracy Material: A Perspective of Philosophy of Science and Wodak’s Critical Discourse Analysis",
-   "authors": "Ariwinata et al.",
-   "venue": "LANGGAM International Journal of Social Science Education Art and Culture",
-   "url": "https://doi.org/10.24036/langgam.v4i4.292",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "民族主义",
-    "表征"
    ]
   },
   {
@@ -16771,21 +16644,6 @@
     "CDA",
     "多模态",
     "媒体话语"
-   ]
-  },
-  {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "Visual Discourse Analysis of Zohran Mamdani's Campaign in New York: Urban Aesthetics and Shifts in Political Representation",
-   "authors": "Kholis et al.",
-   "venue": "TAMA: Journal of Visual Arts",
-   "url": "https://doi.org/10.61405/9a4wnt57",
-   "cat": "multi",
-   "core": false,
-   "tags": [
-    "选举",
-    "政治话语",
-    "表征"
    ]
   },
   {
@@ -17489,21 +17347,6 @@
     "民族主义",
     "表征",
     "仇恨言论"
-   ]
-  },
-  {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "Commodification of Women in Pakistani Newspaper Matrimonial Advertisements: A Critical Discourse Analysis of Jang and Dawn Newspaper Classifieds",
-   "authors": "Khan et al.",
-   "venue": "Zenodo preprint",
-   "url": "https://doi.org/10.5281/zenodo.18635387",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "性别",
-    "新闻"
    ]
   },
   {
@@ -18214,21 +18057,6 @@
     "语料库",
     "媒体话语",
     "框架"
-   ]
-  },
-  {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "Role of Social Media in Offsetting Gendered Discrimination: A Critical Discourse Analysis of Mehrab Moiz Awaan’s Podcast on YouTube",
-   "authors": "Faryal et al.",
-   "venue": "The Regional Tribune",
-   "url": "https://doi.org/10.55737/trt/fl25.175",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "性别",
-    "社交媒体"
    ]
   },
   {
@@ -19076,21 +18904,6 @@
    ]
   },
   {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "Action, Space, and the Construction of Gender Common Sense: A Critical Discourse Analysis of Vocabulary Example Sentences in University English Teacher's Manuals",
-   "authors": "Chen",
-   "venue": "International Journal of Education and Social Development",
-   "url": "https://doi.org/10.54097/qczc2s65",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "性别",
-    "教育"
-   ]
-  },
-  {
    "date": "2026-06-22",
    "added": "2026-11-25",
    "title": "A Critical Discourse Analysis of U.S. Mainstream Media Coverage of Wang Yi’s Speech at the 79th Session of the United Nations General Assembly",
@@ -19103,20 +18916,6 @@
     "CDA",
     "媒体话语",
     "演讲"
-   ]
-  },
-  {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "A Critical Discourse and Corpus-Assisted Analysis of the Patriotic Song \"Aye Raah-e-Haq Ke Shaheedo\" (Original by Naseem Begum)",
-   "authors": "Ahmad et al.",
-   "venue": "Zenodo preprint",
-   "url": "https://doi.org/10.5281/zenodo.18220993",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "CDA",
-    "语料库"
    ]
   },
   {
@@ -45113,21 +44912,6 @@
    ]
   },
   {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "The Discursive Construction of War in Anadolu Agency and Reuters News: A Crisis Communication of the 7–14 October, 2023, Hamas–Israel Conflict",
-   "authors": "Erol",
-   "venue": "Filistin Araştırmaları Dergisi",
-   "url": "https://doi.org/10.34230/fiad.1825034",
-   "cat": "adj",
-   "core": false,
-   "tags": [
-    "巴以",
-    "战争冲突",
-    "新闻"
-   ]
-  },
-  {
    "date": "2026-02-21",
    "added": "2026-11-25",
    "title": "The Discursive Construction of Ecological Image for Chinese Oil and Gas Corporations in Climate Change Representation: A Corpus-Based Study of Sustainability Reports",
@@ -48890,20 +48674,6 @@
    "core": false,
    "tags": [
     "眼动"
-   ]
-  },
-  {
-   "date": "2025-12-31",
-   "added": "2026-11-25",
-   "title": "Evaluating Color Perception in Indoor Cultural Display Spaces of Traditional Chinese Floral Arrangements: A Combined Semantic Differential and Eye-Tracking Study",
-   "authors": "Yuan et al.",
-   "venue": "Buildings",
-   "url": "https://doi.org/10.3390/buildings16010181",
-   "cat": "exp",
-   "core": false,
-   "tags": [
-    "眼动",
-    "汉语"
    ]
   },
   {
@@ -73289,6 +73059,812 @@
    "tags": [
     "年度词",
     "评价框架"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "title": "An IoT-Based Context-Aware Architecture for Real-Time Assistance in Business Metaphor Learning",
+   "authors": "Boca et al.",
+   "venue": "2026 25th RoEduNet Conference: Networking in Education and Research (RoEduNet)",
+   "url": "https://doi.org/10.1109/roedunet72772.2026.11849374",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "商务隐喻",
+    "隐喻学习"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Symbols in fantasy literature: The role of conceptual metaphor in selected novels by J. R. R. Tolkien",
+   "authors": "Trivić",
+   "venue": "Reci Beograd",
+   "url": "https://doi.org/10.5937/reci2619121t",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "概念隐喻",
+    "奇幻文学"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "The aesthetics of deliberation and the grammar of acclamation: A Critical Metaphor Analysis of Donald Trump’s 2025 inaugural address",
+   "authors": "Urbaniak et al.",
+   "venue": "Res Rhetorica",
+   "url": "https://doi.org/10.29107/rr2026.4.6",
+   "cat": "metaphor",
+   "core": true,
+   "tags": [
+    "批评隐喻分析",
+    "就职演说",
+    "特朗普"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Color Imagery in Li Qingzhao’s Ci Poetry: A Cross-cultural Translation Study from the Perspective of Cognitive Metaphor and Cultural Meme",
+   "authors": "Su Yannan",
+   "venue": "Asian Journal of Social Studies",
+   "url": "https://doi.org/10.64058/ajss260209lqzcz",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "颜色词",
+    "诗词翻译",
+    "概念隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "The Nation as a Metaphor: Conceptual Metaphors in Pedro Castillo’s Presidential Speeches and Audience Responses to their Construction of Peruvian National Identity",
+   "authors": "Olaya Collazos",
+   "venue": "The Oxford Journal of Student Scholarship",
+   "url": "https://doi.org/10.65161/rec57x76usc4n1klo",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "政治演讲",
+    "国家隐喻",
+    "秘鲁"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "The Cognitive Mechanism of Figurative Language in Al-Qur’an: Metaphors of Revelation",
+   "authors": "Wahyudi et al.",
+   "venue": "Indonesian Journal for Islamic Studies",
+   "url": "https://doi.org/10.58723/ijfis.v4i3.1132",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "宗教文本",
+    "概念隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Persuasion through framing: The role of conceptual metaphors in deliberative discourse on migration in contemporary Italy",
+   "authors": "Pastucha-Blin",
+   "venue": "Res Rhetorica",
+   "url": "https://doi.org/10.29107/rr2026.4.5",
+   "cat": "metaphor",
+   "core": true,
+   "tags": [
+    "移民",
+    "框架",
+    "意大利"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "A Critical Discourse Analysis of Conceptual Metaphors in P.L.O. Lumumba’s Africa Needs Political Hygiene",
+   "authors": "—",
+   "venue": "Modibbo Adama Journal of Arts and Humanities",
+   "url": "https://doi.org/10.64290/majah.v1.i2.55",
+   "cat": "metaphor",
+   "core": false,
+   "tags": [
+    "概念隐喻",
+    "政治话语",
+    "非洲"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Conceptual Metaphors and Image Schemas in the Cosmological Model of the Middle Ages as they Emerge in C. S. Lewis’s Academic Works",
+   "authors": "Federciuc et al.",
+   "venue": "Linguaculture",
+   "url": "https://doi.org/10.47743/lincu-2026-2-0481",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "意象图式",
+    "宇宙观",
+    "C. S. Lewis"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "The Role of Metaphorical Language in the Quran: An Analysis",
+   "authors": "Lubna Iftikhar et al.",
+   "venue": "Ulūm al-Sunnah",
+   "url": "https://doi.org/10.67673/7j7nmd71",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "宗教文本",
+    "隐喻"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "An imagery analysis from a cognitive linguistics perspective: metaphorical projections of the perception of Turkish language",
+   "authors": "Başkan et al.",
+   "venue": "Hitit Sosyal Bilimler Dergisi",
+   "url": "https://doi.org/10.17218/hititsbd.1937464",
+   "cat": "lex",
+   "core": false,
+   "tags": [
+    "认知语言学",
+    "语言感知"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "added": "2027-01-01",
+   "title": "Proverbs as Viewpoint Builders: Formal Flexibility, Alternativity, and Multimodal Blends",
+   "authors": "Kwon et al.",
+   "venue": "Cognitive Semantics",
+   "url": "https://doi.org/10.1163/23526416-bja10110",
+   "cat": "cda",
+   "core": false,
+   "tags": [
+    "视角",
+    "谚语",
+    "多模态合成"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "title": "Architectures of digital multilingualism: multimodal language strategies in ASEAN studygram communities",
+   "authors": "Rohmat et al.",
+   "venue": "Journal of Multilingual and Multicultural Development",
+   "url": "https://doi.org/10.1080/01434632.2026.2782070",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "多语",
+    "社交媒体"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Representing Religious Moderation in Indonesian TikTok Da’wah Videos: A Multimodal Analysis",
+   "authors": "Praselanova et al.",
+   "venue": "Wasilatuna: Jurnal Komunikasi dan Penyiaran Islam",
+   "url": "https://doi.org/10.38073/wasilatuna.v9i2.4829",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "TikTok",
+    "宗教"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Children as Trophies: A Multimodal Analysis of Commodified Parental Anxiety on Indonesian Instagram",
+   "authors": "Machmiyah",
+   "venue": "Informasi",
+   "url": "https://doi.org/10.21831/informasi.v56i2.102660",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态",
+    "Instagram",
+    "育儿"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "title": "Framing Deceit: Linguistic Ambiguity and Regulatory Communication in EU Trade Mark Law",
+   "authors": "Zavřelová et al.",
+   "venue": "International Scientific Conference Economic Policy (Sciendo)",
+   "url": "https://doi.org/10.2478/9788368412635-008",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "框架",
+    "法律语言",
+    "商标"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "title": "Visual behavioral indicators in linguistic processing: A conceptual scoping review and proposed five-dimensional framework for cognitive load and affective arousal in Arabic reading research",
+   "authors": "Baflah",
+   "venue": "East European Journal of Psycholinguistics",
+   "url": "https://doi.org/10.29038/eejpl.2026.13.2.baf",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "眼动",
+    "认知负荷",
+    "综述"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Linguistic Strategies in Digital Advertising: A Discourse-Based Study of Technology Brands Apple, Microsoft, and Samsung",
+   "authors": "Bengrait",
+   "venue": "Turkish Academic Research Review - Türk Akademik Araştırmalar Dergisi [TARR]",
+   "url": "https://doi.org/10.30622/tarr.1957978",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "广告话语",
+    "科技品牌"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Constructing Women's Flexing Labels in Digital Media: A Critical Discourse Analysis",
+   "authors": "Ummah et al.",
+   "venue": "Wasilatuna: Jurnal Komunikasi dan Penyiaran Islam",
+   "url": "https://doi.org/10.38073/wasilatuna.v9i2.6268",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "数字媒体",
+    "女性"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Framing Fuel Subsidy Removal in Nigerian Newspaper Headlines: A Comparative Discourse Analysis of Daily Trust and Punch",
+   "authors": "—",
+   "venue": "Modibbo Adama Journal of Arts and Humanities",
+   "url": "https://doi.org/10.64290/majah.v1.i2.74",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻标题",
+    "框架",
+    "尼日利亚"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Framing Persistence and Distortion in Post-Conflict News",
+   "authors": "Talukdar",
+   "venue": "Communicator: Journal of Communication",
+   "url": "https://doi.org/10.59373/comm.v3i2.284",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻框架",
+    "冲突后"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "added": "2027-01-01",
+   "title": "Media framing of pesantren sensationalism and Islamic journalistic ethics",
+   "authors": "Ahmad et al.",
+   "venue": "al-Balagh : Jurnal Dakwah dan Komunikasi",
+   "url": "https://doi.org/10.22515/albalagh.v11i2.14848",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体框架",
+    "宗教教育"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Media Framing of Insecurity in Southeast Nigeria: Public Perception and Peacebuilding Implications",
+   "authors": "Anozie-Ibebunjo",
+   "venue": "Journal of African Innovation and Advanced Studies",
+   "url": "https://doi.org/10.70382/ajaias.v10i2.062",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体框架",
+    "安全",
+    "尼日利亚"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Framing President Prabowo’s ‘Villagers Do Not Use the Dollar’ Statement in Tempo.co and Kompas.com",
+   "authors": "Oktaviani et al.",
+   "venue": "Informasi",
+   "url": "https://doi.org/10.21831/informasi.v56i2.100468",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻框架",
+    "印尼政治"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Negotiating Credibility, Ethics, and Ethno-Political Framing: How Kenyan Journalism Students Read Digital News",
+   "authors": "Nyakwara et al.",
+   "venue": "Academic Journal of Da'wa and Communication",
+   "url": "https://doi.org/10.22515/ajdc.v7i2.17399",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "新闻阅读",
+    "族群政治",
+    "框架"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "added": "2027-01-01",
+   "title": "Intertextual Names As Cultural And Pragmatic Markers In Media Discourse",
+   "authors": "Kiyko et al.",
+   "venue": "Scientific Journal of Polonia University",
+   "url": "https://doi.org/10.23856/7703",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体话语",
+    "互文性",
+    "专名"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Analysis of Lexical Cohesion, Semantic Framing and Political Accentuation in Alex Otti’s 2023 Inaugural Address",
+   "authors": "—",
+   "venue": "Modibbo Adama Journal of Arts and Humanities",
+   "url": "https://doi.org/10.64290/majah.v1.i2.52",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "就职演说",
+    "框架",
+    "尼日利亚"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Beyond the Words: Constructing Cultural Identity and National Belonging in Omani Advertising Discourse: A Critical Discourse Analysis of Verbal and Paratextual Advertising with Multimodal Orientation",
+   "authors": "Bataineh et al.",
+   "venue": "Journal of Pragmatics and Discourse Analysis",
+   "url": "https://doi.org/10.32996/jpda.2026.5.5.6x",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "广告话语",
+    "国家认同"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Constructing Political Elite Discourse in Four YouTube Videos of Malaka Project",
+   "authors": "Lanisari et al.",
+   "venue": "Informasi",
+   "url": "https://doi.org/10.21831/informasi.v56i2.99270",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政治话语",
+    "YouTube"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Humour as Civic Discourse: Communicating Nigeria’s (In)Security Challenges Through Internet Memes",
+   "authors": "Olodude et al.",
+   "venue": "Informasi",
+   "url": "https://doi.org/10.21831/informasi.v56i2.98686",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "表情包",
+    "幽默",
+    "尼日利亚"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "The transformation of the discourse on women in International Women’s Day video messages from 2022 to 2026: A discourse analysis of the Ministry of Family and Social Services",
+   "authors": "Bilici et al.",
+   "venue": "Süleyman Demirel Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
+   "url": "https://doi.org/10.61904/sbe.1969885",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "话语分析",
+    "女性",
+    "视频讲话"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "From Qur’anic Citation To Digital Theological Framing: The Construction Of Shirk In An Instagram Debate Over The Carnival",
+   "authors": "Aini et al.",
+   "venue": "Jurnal Asy-Syukriyyah",
+   "url": "https://doi.org/10.36769/asy.v27i2.2518",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "社交媒体",
+    "宗教话语",
+    "框架"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Articles Discourse Analysis of Bola Ahmed Tinubu's Acceptance Speech of 2023 Presidential Election",
+   "authors": "—",
+   "venue": "Modibbo Adama Journal of Arts and Humanities",
+   "url": "https://doi.org/10.64290/majah.v1.i2.47",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "政治演讲",
+    "话语分析",
+    "尼日利亚"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "added": "2027-01-01",
+   "title": "Language And Theological Authority: A Critical Discourse Analysis Of The Ru’yatullāh Verses In Al-Kasysyāf",
+   "authors": "Ahmad Ali Farhan et al.",
+   "venue": "Jurnal At-Tibyan: Jurnal Ilmu Alqur'an dan Tafsir",
+   "url": "https://doi.org/10.32505/at-tibyan.v11i2.15149",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "宗教文本"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Representing Everyday Cultural Practices in Yemeni YouTube Vlogs: A Practice-Theoretic Multimodal Discourse Analysis",
+   "authors": "Shehab",
+   "venue": "Uktub: Journal of Arabic Studies",
+   "url": "https://doi.org/10.32678/uktub.v6i2.102",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态话语",
+    "YouTube vlog"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Persuasive Strategies in Television Discourse: An Aristotelian Analysis of Müge Anlı and Hoşkedem Hidayetkızı",
+   "authors": "Sərdarlı et al.",
+   "venue": "Uluslararası Sosyal Medya ve İletişim Araştırmaları Dergisi",
+   "url": "https://doi.org/10.29228/smacjournal.97375",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "电视话语",
+    "说服"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "title": "Political satire on Facebook: Multimodal Critical Discourse Analysis of Buttersugar104’s Election cartoons",
+   "authors": "Singsatit",
+   "venue": "Thammasat Review",
+   "url": "https://doi.org/10.70730/tureview.v29i2.242172",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "多模态CDA",
+    "政治漫画",
+    "选举"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Governing Through Liberation: Islamic Moral Language and Political Legitimation in Tunisian Presidential Discourse, 2024–2026",
+   "authors": "Hammami",
+   "venue": "Ittesaal – Journal of Connecting Discourses",
+   "url": "https://doi.org/10.64984/ijcd.3.2.2026.56",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "合法化",
+    "总统话语",
+    "突尼斯"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "A Doctrinal and Critical Discourse Analysis of the Indian Supreme Court's Judgment on Article 370",
+   "authors": "Afzal",
+   "venue": "Pakistan Journal of Integrated Social Sciences (PJISS)",
+   "url": "https://doi.org/10.51846/pjiss.v3i2.5948",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "司法判决"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "The Political Economy of Women’s Bodies in Contemporary Cinema: A Feminist Critical Discourse Analysis of Pangku",
+   "authors": "Rahmadillah et al.",
+   "venue": "International Journal of Social Science and Human Research",
+   "url": "https://doi.org/10.47191/ijsshr/v9-i12-58",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "女性主义CDA",
+    "电影"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Constructing Discourse on Forest and Land Fires in Tempo's Premium and Free News: A Critical Discourse Analysis of Content Commodification",
+   "authors": "Miftahul Janna et al.",
+   "venue": "Jurnal Spektrum Komunikasi",
+   "url": "https://doi.org/10.37826/spektrum.v14i4.1321",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "新闻",
+    "森林火灾"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "What Recruitment Discourse Leaves Unsaid: Relational Silence, Interculturality and the Preparation of Multilingual Professionals in Vietnam",
+   "authors": "Binh",
+   "venue": "Discourses on Culture",
+   "url": "https://doi.org/10.2478/doc-2026-0014",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "招聘话语",
+    "跨文化"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Redefining the Empowered Woman: State, Feminist, and Anti-Feminist Constructions of Women’s Empowerment in Indonesian Instagram Discourse",
+   "authors": "Wicaksono",
+   "venue": "Social Empowerment Journal",
+   "url": "https://doi.org/10.34118/sej.v8i5.4996",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "女性赋权",
+    "Instagram",
+    "话语建构"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Representation Of Artificial Intelligence In Digital Economic Journalism: A Critical Discourse Analysis Of Turkish Economic News Websites",
+   "authors": "Ay",
+   "venue": "Turkish Online Journal of Design Art and Communication",
+   "url": "https://doi.org/10.7456/tojdac.2059452",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "人工智能",
+    "经济新闻"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Women’s reproductive decision-making authority in Indonesian digital preaching and the 1983 MUI fatwa: A critical discourse analysis",
+   "authors": "Siregar et al.",
+   "venue": "An-Nisa' Journal of Gender Studies",
+   "url": "https://doi.org/10.35719/an-nisa.v19i2.492",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "宗教传播",
+    "生育决策"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Selective Legitimation from the Pulpit: The Transformation of Digitalisation Discourse in Diyanet Friday and Eid Sermons (2015–2025)",
+   "authors": "Kobya et al.",
+   "venue": "Dinbilimleri Akademik Araştırma Dergisi",
+   "url": "https://doi.org/10.33415/daad.2030004",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "合法化",
+    "布道",
+    "数字化"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "The Virtual Other Fights Back: An Inclusion Vs Exclusion Combat and Counter-Interactivity Discourse in Street Fighter VI",
+   "authors": "Belazouz",
+   "venue": "Social Empowerment Journal",
+   "url": "https://doi.org/10.34118/sej.v8i5.5004",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "游戏话语",
+    "包容与排斥"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "title": "Systemic Opacity and Expert Knowledge as an Aesthetic Object: A Qualitative Discourse Analysis of McKinsey’s The Five Fifty Platform",
+   "authors": "Bojakowski",
+   "venue": "Media Biznes Kultura",
+   "url": "https://doi.org/10.4467/25442554.mbk.26.018.24715",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "话语分析",
+    "咨询公司",
+    "专家知识"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Pragmatic Strategies in Presidential Discourse: A Cross-Cultural Comparison, Contrast and Negation of Umaru Musa Yar’adua and Barack Obama",
+   "authors": "—",
+   "venue": "Modibbo Adama Journal of Arts and Humanities",
+   "url": "https://doi.org/10.64290/majah.v1.i2.67",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "总统话语",
+    "语用策略",
+    "奥巴马"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "added": "2027-01-01",
+   "title": "Memetic Communication and Generative AI in Latin America: Decoding the Visual Language of Populist Discourse in the Age of Political Polarization",
+   "authors": "Bayarri Toscano et al.",
+   "venue": "Journal of Right-Wing Studies",
+   "url": "https://doi.org/10.5070/rw3.67949",
+   "cat": "multi",
+   "core": false,
+   "tags": [
+    "表情包",
+    "生成式AI",
+    "民粹主义"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Administering Belonging: A Lexical and Media-Discourse Analysis of Archaisms, Historicisms, andIdeological-Political Terms in the Newspaper Rilindja (1955—1988)",
+   "authors": "Ismajli et al.",
+   "venue": "Discourses on Culture",
+   "url": "https://doi.org/10.2478/doc-2026-0022",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "媒体话语",
+    "意识形态词汇"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "A pragmatic Study of Deceptive Discourse Strategies in Selected Television Interviews of Spokespersons for Political Parties During the 2023 General Elections in Nigeria",
+   "authors": "—",
+   "venue": "Modibbo Adama Journal of Arts and Humanities",
+   "url": "https://doi.org/10.64290/majah.v1.i2.48",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "欺骗性话语",
+    "政治访谈"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Comparative Critical Discourse Analysis of Quranic Translations: A Study of Maulana Maududi and Javed Ghamidi's Interpretation of the Verse 256 of Surah Al-Baqarah",
+   "authors": "Asghar",
+   "venue": "Ulūm al-Sunnah",
+   "url": "https://doi.org/10.67673/wcj7zb80",
+   "cat": "adj",
+   "core": false,
+   "tags": [
+    "CDA",
+    "翻译",
+    "宗教文本"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Book review of: Catalina Iliescu-Gheorghiu (ed.), Translation and Discourse as (Non)Discrimination, Peter Lang GmbH, Edited Collection, Berlin, 2025, XXX, 254 p., ISBN(p) 978-3-631-91149-5, ISBN(e) 978-3-631-91170-9",
+   "authors": "Brie",
+   "venue": "Inclusivity",
+   "url": "https://doi.org/10.58603/ydff5591",
+   "cat": "theory",
+   "core": false,
+   "tags": [
+    "书评",
+    "翻译与话语",
+    "歧视"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "title": "Eye-Tracking In Advertising: Empirical Evidence, Consumer Attention, Brand Memory, And An Integrative Model Of Advertising Effectiveness",
+   "authors": "Mitevska",
+   "venue": "International Journal of Management Studies and Social Science Research",
+   "url": "https://doi.org/10.56293/ijmsssr.2026.6516",
+   "cat": "exp",
+   "core": false,
+   "tags": [
+    "眼动",
+    "广告",
+    "综述"
    ]
   }
  ]
